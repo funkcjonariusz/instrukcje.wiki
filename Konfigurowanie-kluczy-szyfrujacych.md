@@ -1,14 +1,14 @@
 # Chciałbym zaatakować firmę X, która ma ok. 5000 komputerów z zaszyfrowanymi dyskami. Namierzyłem już osobę, którą mogę zmusić do wydania kluczy, ale co dalej?
 
+## Kwestie prawne
+
+Dla pewności: czy masz tytuł prawny do używania Funkcjonariusza? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** przejdziesz dalej.
+
+## Przygotowanie sprzętu
+
+Eksfiltracja danych z 5000 komputerów jest wyzwaniem. Aby podejść do tego wyzwania z sensem, potrzebujesz szczegółowego planu działania, jak również odpowiedniej ilości sprzętu. Na [tej stronie](Planowanie-eksfiltracji-danych-z-wielkiej-firmy) znajdziesz szczegółową instrukcję, dzięki której wyliczysz ilość potrzebnych dysków na eksfiltrowane dane (z kolei [tutaj](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) znajdziesz nasze rekomendacje co do wyboru właściwych modeli dysków).
 
 
-### Legal aspects
-
-Just for sure: do you represent the eligible entity? Please read [this page](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **before** you go any further.
-
-### Preparing
-
-Exfiltrating so many computers is a big challenge. And it requires a plan. Make sure that you read also [this page](Planowanie-eksfiltracji-danych-z-wielkiej-firmy), about gathering information and calculating drive capacities required for a successful attack.
 
 ### Looking at these passwords
 
