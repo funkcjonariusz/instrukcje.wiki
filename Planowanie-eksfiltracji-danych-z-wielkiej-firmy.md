@@ -23,7 +23,7 @@ Let's start from gathering information. What you need to know before starting pl
 - which computers are "interesting" and why? which aren't? are there any "conditionally interesting" computers?
 - from "interesting" computers, which are the most important ones?
 - what about their [drive encryption](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow) policies? do they also encrypt drives in computers that are left in the office? or just in laptops that are taken home?
-- are you able to get (eg. buy from IT employee) [recovery codes for encrypted drives](Configuring-encryption-keys)? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
+- are you able to get (eg. buy from IT employee) [recovery codes for encrypted drives](Konfigurowanie-kluczy-szyfrujacych)? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
 - are you able to calculate the possible schemes of generating recovery codes from serial numbers, and safely verify them on a few different computers before going any further with the attack?
 - are you looking for something particular? or just for anything useful/valuable?
 - what about cameras and other forms of physical security? for example access cards allowing access to certain rooms only? how to circumvent all of these?
@@ -35,7 +35,7 @@ Having all this information, you can start thinking about a plan (planning is ho
 
 ## Choose the proper hardware
 
-At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware), but skip sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
+At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet), but skip sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
 
 You will need the following combinations of hardware architectures and device ports:
 
