@@ -16,7 +16,7 @@ Funkcjonariusz wspiera [4 najbardziej istotne metody szyfrowania](https://github
 
 ## Jak firmy przechowują klucze szyfrujące i jak je pozyskać?
 
-W firmach operujących setkami lub tysiącami komputerów, standardem jest zarządzanie użytkownikami i samymi komputerami za pomocą Microsoft [Active Directory](https://pasja-informatyki.pl/sieci-komputerowe/active-directory-wstep/) (czyli za pomocą tzw. domeny), bardzo często obudowanego narzędziami wspomagającymi zarządzanie grupowe typu ManageEngine, wzmacniającymi bezpieczeństwo typu CyberArk, i innymi.
+W firmach operujących setkami lub tysiącami komputerów, standardem jest zarządzanie użytkownikami i samymi komputerami za pomocą Microsoft [Active Directory](https://pasja-informatyki.pl/sieci-komputerowe/active-directory-wstep/) (czyli za pomocą tzw. domeny), bardzo często obudowanego narzędziami wspomagającymi zarządzanie grupowe typu [ManageEngine](https://www.manageengine.com/pl/service-desk/), wzmacniającymi bezpieczeństwo typu CyberArk, i innymi.
 
 Czasami zamiast Active Directory, używane są inne systemy tzw. usług katalogowych. Jednak niezależnie od używanego w danej firmie systemu, możesz się spodziewać, że proces zarządzania kluczami szyfrującymi jest w pełni zautomatyzowany. A zatem:
 
@@ -35,12 +35,14 @@ Funkcjonariusz wspiera 4 metody szyfrowania - wygląd klucza w każdej z nich je
 - [VeraCrypt](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(VeraCrypt)) - tu kluczem może być hasło użytkownika, zawartość podanego pliku, lub jedno i drugie (Funkcjonariusz w tej chwili nie obsługuje tych plików) - hasło to nie jest nigdzie automatycznie przesyłane, a sam VeraCrypt jest stosowany raczej indywidualnie (gdzie użytkownik sam sobie szyfruje powierzony mu komputer), niż grupowo w firmach
 - [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS)) - kluczem jest hasło użytkownika lub zawartość podanego pliku (jedno lub drugie, z czego Funkcjonariusz obsługuje tylko hasła), przy czym LUKS posiada 8 osobnych slotów, do których można przypisać różne hasła lub pliki
 
+Hasła tworzone samodzielnie przez użytkownika, w przeciwieństwie do kluczy odzyskiwania, mogą mieć całkowicie różną postać, np.:
 
-User generated passwords can take many forms, eg.:
-- `August!2021` - such patterns mean, that users are probably forced to change their passwords periodically
+- `August!2021` - tego typu hasła sugerują, że firma narzuca pracownikom częste zmiany haseł
 - `MyVCBootPassword123`
 - `R3c0ve4y_p@sSw0rd`
-- `mStVIozEkbCTq1KYqElbkkd3TKQGpRak` - long and totally random passwords mean, that most probably these are not boot-level passwords, at least not for physical machines
+- `mStVIozEkbCTq1KYqElbkkd3TKQGpRak` - długie i całkowicie losowe ciągi znaków sugerują, dwie rzeczy: po pierwsze że pracownik najprawdopodobniej używa menedżera haseł (indywidualnego lub grupowego), a po drugie, najprawdopodobniej nie jest to hasło do dysku (gdyż podczas uruchamiania komputera menedżer haseł nie jest jeszcze dostępny, a hasło w takiej postaci jest bardzo trudne i czasochłonne do wpisania ręcznie - ewentualnie może to być hasło do dysku maszyny wirtualnej, uruchamianej z poziomu Windows)
+
+
 
 ### What data do you have exactly?
 
