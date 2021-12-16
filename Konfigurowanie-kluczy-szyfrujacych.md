@@ -4,9 +4,29 @@
 
 Dla pewności: czy masz tytuł prawny do używania Funkcjonariusza? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** przejdziesz dalej.
 
-## Przygotowanie sprzętu
+## Niezbędny sprzęt
 
-Eksfiltracja danych z 5000 komputerów jest wyzwaniem. Aby podejść do tego wyzwania z sensem, potrzebujesz szczegółowego planu działania, jak również odpowiedniej ilości sprzętu. Na [tej stronie](Planowanie-eksfiltracji-danych-z-wielkiej-firmy) znajdziesz szczegółową instrukcję, dzięki której wyliczysz ilość potrzebnych dysków na eksfiltrowane dane (z kolei [tutaj](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) znajdziesz nasze rekomendacje co do wyboru właściwych modeli dysków).
+Eksfiltracja danych z 5000 komputerów jest wyzwaniem. Aby podejść do tego wyzwania z sensem, potrzebujesz nie tylko szczegółowego planu działania, ale również odpowiedniej ilości sprzętu. Na [tej stronie](Planowanie-eksfiltracji-danych-z-wielkiej-firmy) znajdziesz szczegółową instrukcję, dzięki której wyliczysz ilość potrzebnych nośników na eksfiltrowane dane (z kolei [tutaj](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) znajdziesz nasze rekomendacje co do wyboru modeli dysków SSD najbardziej właściwych w danej sytuacji).
+
+## Szyfrowanie dysków - wstęp
+
+Szyfrowanie dysków twardych staje się z roku na rok coraz bardziej popularne. Szczególnie od roku 2018, gdy zaczęło obowiązywać RODO, szyfrowanie dysków w większych firmach stało się de facto standardem dla laptopów i innych urządzeń mobilnych, zabezpieczanych w ten sposób na wypadek kradzieży urządzenia.
+
+Funkcjonariusz wspiera [4 najbardziej istotne metody szyfrowania](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow). Oczywiście samo "wsparcie" nie wystarczy - aby możliwa była eksfiltracja danych z zaszyfrowanego dysku, potrzebujesz kluczy szyfrujących (najczęściej w postaci hasła, lub tzw. klucza odzyskiwania). Funkcjonariusz zapewnia pełną automatyzację obsługi takich kluczy (np. automatyczne wyszukanie klucza pasującego do danego dysku), ale **Twoją rolą jest dostarczenie kluczy**.
+
+## Jak firmy przechowują klucze szyfrujące i jak je pozyskać?
+
+W firmach operujących setkami lub tysiącami komputerów, standardem jest zarządzanie użytkownikami i samymi komputerami za pomocą Microsoft Active Directory (czyli za pomocą tzw. domeny), bardzo często obudowanego narzędziami wspomagającymi zarządzanie grupowe typu ManageEngine, wzmacniającymi bezpieczeństwo typu CyberArk, i innymi.
+
+Czasami zamiast Active Directory, używane są inne systemy tzw. usług katalogowych. Jednak niezależnie od używanego w danej firmie systemu, możesz się spodziewać, że proces zarządzania kluczami szyfrującymi jest w pełni zautomatyzowany. A zatem:
+
+- kluczy tych nie znajdziesz na papierze ani w Excelu
+- są zaszyte w jakiejś bazie danych i niemal na pewno dostęp do nich jest logowany
+- dostęp do nich ma bardzo ograniczona grupa pracowników (często są to pracownicy zespołów typu [ServiceDesk](https://blog.conlea.pl/service-desk-w-itil))
+
+Ograniczenia te sprawiają, że nawet jeśli zdołasz znaleźć pracownika z dostępem do takiej bazy i odpowiednio go "zmotywować", wyciągnięcie takiej bazy kluczy będzie najczęściej długotrwałe i ryzykowne. Przygotowując atak na dużą firmę, powinieneś wziąć go pod uwagę jako jedno z największych zagrożeń dla całego planu.
+
+
 
 
 
