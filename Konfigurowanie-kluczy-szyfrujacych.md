@@ -48,13 +48,15 @@ Hasła tworzone samodzielnie przez użytkownika, w przeciwieństwie do kluczy od
    - pracownik najprawdopodobniej używa menedżera haseł (indywidualnego lub grupowego)
    - najprawdopodobniej nie jest to hasło do dysku (gdyż podczas uruchamiania komputera menedżer haseł nie jest jeszcze dostępny, a hasło w takiej postaci jest bardzo trudne i czasochłonne do wpisania ręcznie - ewentualnie może to być hasło do dysku maszyny wirtualnej, uruchamianej z poziomu Windows)
 
+## Nie kupuj kota w worku
+
+Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania lub haseł, zweryfikuj 3 aspekty:
+
+1. **Czy te hasła/klucze pasują do którejś z [metod szyfrowania](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow#wspierane-typy-partycji-i-systemy-plik%C3%B3w) obsługiwanych przez Funkcjonariusza?** Jeśli nie, będą bezużyteczne, albo w najlepszym wypadku ich obsługę trzeba będzie samodzielnie zaimplementować.
 
 
-### What data do you have exactly?
 
-When buying drive encryption keys (passwords), you need to verify 3 aspects:
 
-1. **Do these passwords match any of Drive Badger's supported encryption schemes and [partition types](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow#wspierane-typy-partycji-i-systemy-plik%C3%B3w)?** If not - such passwords will be useless for Drive Badger, or possibly will require implementation of some custom logic.
 
 2. **How these passwords look like?** And what additional data do you have with them? For example:
 	- do they look like Bitlocker or Apple FileVault recovery keys? (see above)
