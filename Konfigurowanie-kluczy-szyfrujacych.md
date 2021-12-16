@@ -26,7 +26,7 @@ Czasami zamiast Active Directory, używane są inne systemy tzw. usług katalogo
 
 Ograniczenia te sprawiają, że nawet jeśli zdołasz znaleźć pracownika z dostępem do takiej bazy i odpowiednio go "zmotywować", to sam proces wyciągania kluczy z takiej bazy będzie najczęściej długotrwały i ryzykowny. Przygotowując atak na dużą firmę, powinieneś wziąć go pod uwagę jako jedno z największych zagrożeń dla całego planu.
 
-## Jak wyglądają klucze szyfrujące?
+## Jak rozpoznać typ klucza szyfrującego?
 
 Funkcjonariusz wspiera 4 metody szyfrowania - wygląd klucza w każdej z nich jest inny:
 
