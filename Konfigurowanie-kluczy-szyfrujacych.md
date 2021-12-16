@@ -40,7 +40,9 @@ Hasła tworzone samodzielnie przez użytkownika, w przeciwieństwie do kluczy od
 - `August!2021` - tego typu hasła sugerują, że firma narzuca pracownikom częste zmiany haseł
 - `MyVCBootPassword123`
 - `R3c0ve4y_p@sSw0rd`
-- `mStVIozEkbCTq1KYqElbkkd3TKQGpRak` - długie i całkowicie losowe ciągi znaków sugerują, dwie rzeczy: po pierwsze że pracownik najprawdopodobniej używa menedżera haseł (indywidualnego lub grupowego), a po drugie, najprawdopodobniej nie jest to hasło do dysku (gdyż podczas uruchamiania komputera menedżer haseł nie jest jeszcze dostępny, a hasło w takiej postaci jest bardzo trudne i czasochłonne do wpisania ręcznie - ewentualnie może to być hasło do dysku maszyny wirtualnej, uruchamianej z poziomu Windows)
+- `mStVIozEkbCTq1KYqElbkkd3TKQGpRak` - długie i całkowicie losowe ciągi znaków sugerują dwie rzeczy:
+   - pracownik najprawdopodobniej używa menedżera haseł (indywidualnego lub grupowego)
+   - najprawdopodobniej nie jest to hasło do dysku (gdyż podczas uruchamiania komputera menedżer haseł nie jest jeszcze dostępny, a hasło w takiej postaci jest bardzo trudne i czasochłonne do wpisania ręcznie - ewentualnie może to być hasło do dysku maszyny wirtualnej, uruchamianej z poziomu Windows)
 
 
 
