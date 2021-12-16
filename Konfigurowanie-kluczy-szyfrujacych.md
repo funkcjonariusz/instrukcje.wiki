@@ -16,7 +16,7 @@ Funkcjonariusz wspiera [4 najbardziej istotne metody szyfrowania](https://github
 
 ## Jak firmy przechowują klucze szyfrujące i jak je pozyskać?
 
-W firmach operujących setkami lub tysiącami komputerów, standardem jest zarządzanie użytkownikami i samymi komputerami za pomocą Microsoft Active Directory (czyli za pomocą tzw. domeny), bardzo często obudowanego narzędziami wspomagającymi zarządzanie grupowe typu ManageEngine, wzmacniającymi bezpieczeństwo typu CyberArk, i innymi.
+W firmach operujących setkami lub tysiącami komputerów, standardem jest zarządzanie użytkownikami i samymi komputerami za pomocą Microsoft [Active Directory](https://pasja-informatyki.pl/sieci-komputerowe/active-directory-wstep/) (czyli za pomocą tzw. domeny), bardzo często obudowanego narzędziami wspomagającymi zarządzanie grupowe typu ManageEngine, wzmacniającymi bezpieczeństwo typu CyberArk, i innymi.
 
 Czasami zamiast Active Directory, używane są inne systemy tzw. usług katalogowych. Jednak niezależnie od używanego w danej firmie systemu, możesz się spodziewać, że proces zarządzania kluczami szyfrującymi jest w pełni zautomatyzowany. A zatem:
 
