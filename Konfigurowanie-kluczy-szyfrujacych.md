@@ -24,20 +24,17 @@ Czasami zamiast Active Directory, używane są inne systemy tzw. usług katalogo
 - są zaszyte w jakiejś bazie danych i niemal na pewno dostęp do nich jest logowany
 - dostęp do nich ma bardzo ograniczona grupa pracowników (często są to pracownicy zespołów typu [ServiceDesk](https://blog.conlea.pl/service-desk-w-itil))
 
-Ograniczenia te sprawiają, że nawet jeśli zdołasz znaleźć pracownika z dostępem do takiej bazy i odpowiednio go "zmotywować", wyciągnięcie takiej bazy kluczy będzie najczęściej długotrwałe i ryzykowne. Przygotowując atak na dużą firmę, powinieneś wziąć go pod uwagę jako jedno z największych zagrożeń dla całego planu.
+Ograniczenia te sprawiają, że nawet jeśli zdołasz znaleźć pracownika z dostępem do takiej bazy i odpowiednio go "zmotywować", to sam proces wyciągania kluczy z takiej bazy będzie najczęściej długotrwały i ryzykowny. Przygotowując atak na dużą firmę, powinieneś wziąć go pod uwagę jako jedno z największych zagrożeń dla całego planu.
 
+## Jak wyglądają klucze szyfrujące?
 
+Funkcjonariusz wspiera 4 metody szyfrowania - wygląd klucza w każdej z nich jest inny:
 
+- [Bitlocker](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(Bitlocker)) - operuje na dwóch typach kluczy: haśle użytkownika (przy prawidłowo wdrożonym Bitlockerze, zna je tylko i wyłącznie użytkownik) oraz tzw. kluczu odzyskiwania, który jest przesyłany do AD i wygląda następująco: `123456-123456-123456-123456-123456-123456-123456-123456`
+- [Apple FileVault](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(FileVault)) - podobnie jak Bitlocker, operuje na hasłach znanych tylko przez użytkownika oraz kluczach odzyskiwania, które wyglądają następująco: `ABCD-1234-5678-90AB-CDEF-1234`
+- [VeraCrypt](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(VeraCrypt)) - tu kluczem może być hasło użytkownika, zawartość podanego pliku, lub jedno i drugie (Funkcjonariusz w tej chwili nie obsługuje tych plików) - hasło to nie jest nigdzie automatycznie przesyłane, a sam VeraCrypt jest stosowany raczej indywidualnie (gdzie użytkownik sam sobie szyfruje powierzony mu komputer), niż grupowo w firmach
+- [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS)) - kluczem jest hasło użytkownika lub zawartość podanego pliku (jedno lub drugie, z czego Funkcjonariusz obsługuje tylko hasła), przy czym LUKS posiada 8 osobnych slotów, do których można przypisać różne hasła lub pliki
 
-
-### Looking at these passwords
-
-Currently Drive Badger supports the following drive encryption schemes:
-
-- [Bitlocker](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(Bitlocker)) - with recovery keys looking like this: `123456-123456-123456-123456-123456-123456-123456-123456`
-- [Apple FileVault](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(FileVault)) - with recovery keys looking like this: `ABCD-1234-5678-90AB-CDEF-1234`, or user generated passwords
-- [VeraCrypt](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(VeraCrypt)) - with user generated passwords
-- [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS)) - with user generated passwords
 
 User generated passwords can take many forms, eg.:
 - `August!2021` - such patterns mean, that users are probably forced to change their passwords periodically
