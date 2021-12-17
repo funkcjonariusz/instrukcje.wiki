@@ -62,7 +62,7 @@ Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania 
 
 Pamiętaj że numery seryjne dysków twardych różnych producentów mają [bardzo różną formę](https://www.tenforums.com/tutorials/87131-find-serial-number-hard-drive-windows.html):
 
-<img src="https://www.tenforums.com/attachments/tutorials/140225d1497891783-find-serial-number-hard-drive-windows-drives_serial_number_command.jpg" width="400">
+<img src="https://www.tenforums.com/attachments/tutorials/140225d1497891783-find-serial-number-hard-drive-windows-drives_serial_number_command.jpg" width="550">
 
 
 
