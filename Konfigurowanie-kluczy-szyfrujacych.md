@@ -60,8 +60,9 @@ Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania 
 - czy wyglądają jako kody PIN?
 - czy są do nich jakoś przypisane jakieś nazwy plików, numery seryjne czegokolwiek, albo jakieś inne dane? jeśli tak, to czy te dodatkowe dane zawierają coś, co wygląda na numer seryjny dysku twardego?
 
+Pamiętaj że numery seryjne dysków twardych różnych producentów mają [bardzo różną formę](https://www.tenforums.com/tutorials/87131-find-serial-number-hard-drive-windows.html):
 
-<img src="https://www.tenforums.com/attachments/tutorials/140225d1497891783-find-serial-number-hard-drive-windows-drives_serial_number_command.jpg">
+<img src="https://www.tenforums.com/attachments/tutorials/140225d1497891783-find-serial-number-hard-drive-windows-drives_serial_number_command.jpg" width="400">
 
 
 
