@@ -54,6 +54,14 @@ Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania 
 
 1. **Czy te hasła/klucze pasują do którejś z [metod szyfrowania](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow#wspierane-typy-partycji-i-systemy-plik%C3%B3w) obsługiwanych przez Funkcjonariusza?** Jeśli nie, będą bezużyteczne, albo w najlepszym wypadku ich obsługę trzeba będzie samodzielnie zaimplementować.
 
+2. **Jak te hasła/klucze wyglądają?** I czy są to same hasła, czy też są powiązane z innymi danymi? A jeśli tak, jakimi? Przede wszystkim:
+- czy wyglądają jak klucze odzyskiwania Bitlockera lub Apple FileVault?
+- czy wyglądają jak hasła tworzone przez samych użytkowników? jeśli tak, to czy dostrzegasz w nich jakieś schematy?
+- czy wyglądają jako kody PIN?
+- czy są do nich jakoś przypisane jakieś nazwy plików, numery seryjne czegokolwiek, albo jakieś inne dane? jeśli tak, to czy te dodatkowe dane zawierają coś, co wygląda na numer seryjny dysku twardego?
+
+
+<img src="https://www.tenforums.com/attachments/tutorials/140225d1497891783-find-serial-number-hard-drive-windows-drives_serial_number_command.jpg">
 
 
 
