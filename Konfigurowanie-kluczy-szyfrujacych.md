@@ -67,11 +67,6 @@ Pamiętaj że numery seryjne dysków twardych różnych producentów mają [bard
 
 
 
-2. **How these passwords look like?** And what additional data do you have with them? For example:
-	- do they look like Bitlocker or Apple FileVault recovery keys? (see above)
-	- do they look like user generated passwords?
-	- do they look like PIN codes?
-	- do they have any references to file names or device serial numbers? or just references, without actual passwords?
 
 Bitlocker or Apple FileVault recovery keys are the best option: they are generated once and stay unchanged forever - unlike user generated passwords, which are changed sometimes.
 
