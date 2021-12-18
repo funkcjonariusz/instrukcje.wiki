@@ -74,6 +74,7 @@ Pamiętaj że numery seryjne dysków twardych różnych producentów mają bardz
 - `S1XWJ1KS928872` (Samsung)
 - `4C530001311104105165` (SanDisk)
 - `OCZ-481V7ELJU81890TW` (OCZ)
+- `P02012409004` (Plextor)
 
 W przypadku kluczy odzyskiwania do Bitlockera lub Apple FileVault jesteś w o tyle lepszej sytuacji, że:
 - są one generowane raz i najczęściej nie są już nigdy zmieniane (w przeciwieństwie do haseł, które użytkownik może zmieniać w dowolnym momencie, a czasem nawet bywa do tego zmuszany) - a co za tym idzie, nie ma ryzyka, że kupowane dane są już zwyczajnie nieaktualne
@@ -116,13 +117,19 @@ Stosując tego typu techniki, zamiast np. 5240 kluczy Bitlocker do przetestowani
 
 Generalnie, **im więcej wiesz o atakowanej firmie, tym krótsze listy haseł jesteś w stanie przygotować.**
 
+## Porządkowanie i wgrywanie kluczy na dyski z Funkcjonariuszem
+
+Gdy zebrałeś już całą potencjalnie przydatną wiedzę o firmie i wszedłeś w posiadanie listy haseł/kluczy, czas na konfigurację dysków z Funkcjonariuszem.
+
+[Ten artykuł](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow#przechowywanie-kluczy) szczegółowo opisuje, w jaki sposób Funkcjonariusz przechowuje i obsługuje klucze:
+- przypisane do konkretnego dysku twardego
+- nieprzypisane
+
+Jeśli masz jakieś klucze skojarzone z konkretnymi dyskami, możesz je skonfigurować za pomocą skryptu `save-drive-encryption-key.sh`, albo bezpośrednio wgrać pliki w odpowiednim formacie do [katalogu z kluczami](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow#miejsce-przechowywania-kluczy).
 
 
-### Structuring and uploading keys
 
-When you reach to the point, when you have all available knowledge about obtained encryption keys, it's time to configure them on Drive Badger devices.
 
-According to [this article](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow), Drive Badger supports 2 types of keys: assigned to drives, and unassigned. Let's start wth these.
 
 Check the list and, looking at their length and structure, split them into Bitlocker, FileVault, LUKS, VeraCrypt, and possibly other keys/passwords, putting them into proper files - of course not literally into just 4 files, but as many files as you need, according to the above breakdown:
 
