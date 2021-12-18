@@ -18,13 +18,19 @@ Funkcjonariusz wspiera [4 najbardziej istotne metody szyfrowania](https://github
 
 W firmach operujących setkami lub tysiącami komputerów, standardem jest zarządzanie użytkownikami i samymi komputerami za pomocą Microsoft [Active Directory](https://pasja-informatyki.pl/sieci-komputerowe/active-directory-wstep/) (czyli za pomocą tzw. domeny), bardzo często obudowanego narzędziami wspomagającymi zarządzanie grupowe typu [ManageEngine](https://www.manageengine.com/pl/service-desk/), wzmacniającymi bezpieczeństwo typu CyberArk, i innymi.
 
+Środowisko Active Directory jest najbardziej oczywistym miejscem składowania kluczy odzyskiwania do dysków zaszyfrowanych Bitlockerem (klucze te są standardowo replikowane do [AD DS](https://docs.microsoft.com/en-us/windows/security/information-protection/bitlocker/prepare-your-organization-for-bitlocker-planning-and-policies) podczas instalacji nowych komputerów). Klucze te można potem znaleźć w pliku `ntds.dit`, który znajduje się na każdym tzw. kontrolerze domeny (DC, Domain Controller) - a serwery z tą rolą, z uwagi na swoją krytyczność najczęściej nie mają zaszyfrowanych dysków.
+
+Plik `ntds.dit` jest główną bazą danych całego środowiska AD i jako taki, jest [chroniony przed bezpośrednim dostępem](https://programmerall.com/article/97622231488/), a w konsekwencji kradzieżą. Nie oznaczy to jednak, że nie da się [dostać do jego zawartości](https://stealthbits.com/blog/extracting-password-hashes-from-the-ntds-dit-file/). Można np. odzyskać jego kopię z Volume Shadow Copy, albo wykonać jego zrzut poleceniem `ntdsutil`. A mając już kopię tego pliku, można wyciągnąć z niego hasła FVE Bitlockera [tym skryptem](https://github.com/gtworek/PSBits/blob/master/Misc/ExtractFVEPasswordsFromNTDS.ps1).
+
 Czasami zamiast Active Directory, używane są inne systemy tzw. usług katalogowych. Jednak niezależnie od używanego w danej firmie systemu, możesz się spodziewać, że proces zarządzania kluczami szyfrującymi jest w pełni zautomatyzowany. A zatem:
 
 - kluczy tych nie znajdziesz na papierze ani w Excelu
 - są zaszyte w jakiejś bazie danych i niemal na pewno dostęp do nich jest logowany
-- dostęp do nich ma bardzo ograniczona grupa pracowników (często są to pracownicy zespołów typu [ServiceDesk](https://blog.conlea.pl/service-desk-w-itil))
+- dostęp do nich ma bardzo ograniczona grupa pracowników
 
-Ograniczenia te sprawiają, że nawet jeśli zdołasz znaleźć pracownika z dostępem do takiej bazy i odpowiednio go "zmotywować", to sam proces wyciągania kluczy z takiej bazy będzie najczęściej długotrwały i ryzykowny. Przygotowując atak na dużą firmę, powinieneś wziąć go pod uwagę jako jedno z największych zagrożeń dla całego planu.
+Zespoły mające dostęp do takich baz mogą się różnie nazywać, w zależności od organizacji całego IT w firmie - np. w firmach opartych na [ITIL](https://blog.conlea.pl/czym-jest-itil-wszystko-o-zarzadzaniu-uslugami-it) będzie to [ServiceDesk](https://blog.conlea.pl/service-desk-w-itil), gdzie indziej może to być Helpdesk, IT Support, Centrum Usług Wspólnych (Shared Services Center).
+
+Powyższe ograniczenia sprawiają, że nawet jeśli zdołasz znaleźć pracownika z dostępem do takiej bazy i odpowiednio go "zmotywować", to sam proces zdobywania takiej bazy będzie najczęściej albo długotrwały (jeśli ma pozostać niezauważony), albo mocno ryzykowny. Przygotowując atak na dużą firmę, powinieneś wziąć to pod uwagę jako jedno z zagrożeń dla całego planu.
 
 ## Jak rozpoznać typ klucza szyfrującego?
 
@@ -71,7 +77,7 @@ Pamiętaj że numery seryjne dysków twardych różnych producentów mają bardz
 
 W przypadku kluczy odzyskiwania do Bitlockera lub Apple FileVault jesteś w o tyle lepszej sytuacji, że:
 - są one generowane raz i najczęściej nie są już nigdy zmieniane (w przeciwieństwie do haseł, które użytkownik może zmieniać w dowolnym momencie, a czasem nawet bywa do tego zmuszany) - a co za tym idzie, nie ma ryzyka, że kupowane dane są już zwyczajnie nieaktualne
-- jest większa szansa, że są one generowane w ustandaryzowany, czy wręcz zautomatyzowany sposób, a następnie wiązane w jakimś systemie z konkretnym pracownikiem, komputerem, czy dyskiem (w przeciwieństwie do VeraCrypta i LUKS, które częściej są zakładane samodzielnie przez użytkowników, w związku z czym najczęściej ciężko w ich przypadku o jakikolwiek spójny rejestr kluczy przypisanych do sprzętu)
+- jest większa szansa, że są one generowane w ustandaryzowany, czy wręcz zautomatyzowany sposób, a następnie wiązane w jakimś systemie z konkretnym pracownikiem, [środkiem trwałym](https://poradnikprzedsiebiorcy.pl/-ewidencja-srodkow-trwalych), komputerem, czy dyskiem (w przeciwieństwie do VeraCrypta i LUKS, które częściej są zakładane samodzielnie przez użytkowników, w związku z czym najczęściej ciężko w ich przypadku o jakikolwiek spójny rejestr kluczy przypisanych do sprzętu)
 
 Funkcjonariusz na chwilę obecną (grudzień 2021) nie obsługuje żadnych kluczy sprzętowych:
 - modułów TPM
@@ -89,18 +95,6 @@ Możesz załadować na dysk z Funkcjonariuszem same hasła, bez jakichkolwiek do
 
 
 
-
-### How do companies store this kind of data
-
-Most companies, if they have any electronic registries of drive encryption passwords:
-- store **recovery keys** (if possible for given encryption scheme) rather than user generated passwords (as it is harder for user to break something, and due to privacy reasons)
-- store them along with references to **computer serial number** (factory generated, or provided by local IT departments - eg. Dell Asset Tag), rather than drive serial number
-
-IT departments responsible for storing such data may be called Helpdesk, Service Desk, IT Support, Shared Services Center etc., depending on the philosophy, around which that particular company is built (eg. ITIL, ISO/IEC 27001 etc.).
-
-**The most obvious registry of Bitlocker recovery keys, is Microsoft Active Directory environment**, particularly <tt>ntds.dit</tt> file. It can be found on all Domain Controller servers, and since it's the master database of the whole AD environment, it is protected from direct access and thus stealing it too quickly. However, obtaining this file is [not impossible](https://stealthbits.com/blog/extracting-password-hashes-from-the-ntds-dit-file/), eg. you can recover it from Volume Shadow Copy. And when you got a copy of <tt>ntds.dit</tt> file, you can extract Bitlocker FVE passwords use [this script](https://github.com/gtworek/PSBits/blob/master/Misc/ExtractFVEPasswordsFromNTDS.ps1).
-
-Lists directly containing drive serial numbers are very rare (maybe except some servicing protocols etc.) - however if the company is buying branded IT equipment (eg. Dell, HP, possibly others), then invoices can contain the most important serial numbers for each bought equipment part.
 
 ### The last resort
 
