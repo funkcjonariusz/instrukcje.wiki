@@ -138,15 +138,13 @@ Natomiast w przypadku pozostałych (nieskojarzonych) kluczy:
 - [`veracrypt.keys`](https://github.com/drivebadger/keys-veracrypt-demo)
 - [`luks.keys`](https://github.com/drivebadger/keys-luks-demo)
 
-3. Przemyśl, które grupy kluczy można ze sobą bezpiecznie połączyć (tj. tak aby nie wydłużać niepotrzebnie procesu skanowania haseł).
+3. Przemyśl, które grupy kluczy można ze sobą bezpiecznie połączyć (tj. tak aby obniżyć koszty zakupu dysków, ale nie wydłużać niepotrzebnie procesu skanowania haseł).
 
 4. Przygotuj odpowiednią liczbę dysków z Funkcjonariuszem. Po zakończeniu [podstawowej instalacji](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Instalacja) Funkcjonariusza, [zainstaluj wybrane repozytoria prywatne](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja#instalacja-repozytorium-prywatnego), które mają znaleźć się na danym urządzeniu, zgodnie z wcześniej przygotowanym podziałem.
 
+## Zabezpieczenia przeciwko nieuczciwym wspólnikom
 
 
-
-
-### Protections against untrustworthy attack operators
 
 Choosing the right people for the attack operator role is beyond the scope of this page. However, the below advices can help you reduce impact of choosing the wrong person:
 
