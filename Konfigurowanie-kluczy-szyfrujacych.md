@@ -54,7 +54,7 @@ Hasła tworzone samodzielnie przez użytkownika, w przeciwieństwie do kluczy od
    - pracownik najprawdopodobniej używa menedżera haseł (indywidualnego lub grupowego)
    - najprawdopodobniej nie jest to hasło do dysku (gdyż podczas uruchamiania komputera menedżer haseł nie jest jeszcze dostępny, a hasło w takiej postaci jest bardzo trudne i czasochłonne do wpisania ręcznie - ewentualnie może to być hasło do dysku maszyny wirtualnej, uruchamianej z poziomu Windows)
 
-## Nie kupuj kota w worku
+## Jak ustalić realną wartość kupowanych haseł?
 
 Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania lub haseł, zweryfikuj 3 aspekty:
 
@@ -93,10 +93,7 @@ Natomiast kody PIN najczęściej służą do odblokowania właściwego klucza w 
 
 Możesz załadować na dysk z Funkcjonariuszem same hasła, bez jakichkolwiek dodatkowych danych - wtedy jednak dla każdego zaszyfrowanego dysku Funkcjonariusz będzie musiał po kolei sprawdzić wszystkie załadowane hasła (gdy już zdoła to hasło dopasować, przypisze je do dysku na przyszłość - ale musi to być robione dla każdego dysku i hasła osobno). Ma to sens, jeśli udało Ci się pozyskać np. 10 czy 30 haseł do kluczowych komputerów, ale już mając np. 1600 haseł do wypróbowania na 1600 zaszyfrowanych komputerach, będzie to kompletnie niepraktyczne czasowo.
 
-
-
-
-### The last resort
+## Co jeśli nie jesteś w stanie zdobyć haseł przypisanych do konkretnych dysków?
 
 If you don't have enough data to assign each password to particular drive, you can still try to **reduce** the number of passwords to search on each exfiltrated computer, by breaking the big list into smaller pieces using the information that you have - not into individual computers, but into:
 - professions
