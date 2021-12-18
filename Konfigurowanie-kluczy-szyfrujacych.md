@@ -95,24 +95,28 @@ Możesz załadować na dysk z Funkcjonariuszem same hasła, bez jakichkolwiek do
 
 ## Co jeśli nie jesteś w stanie zdobyć haseł przypisanych do konkretnych dysków?
 
-If you don't have enough data to assign each password to particular drive, you can still try to **reduce** the number of passwords to search on each exfiltrated computer, by breaking the big list into smaller pieces using the information that you have - not into individual computers, but into:
-- professions
-- departments
-- buildings (or cities)
-- computer brands
-- dates when these computers were bought or serviced (or are scheduled for replacement)
-- individual configurations or computer stores (eg. some computer store gets only smallest computer configurations from vendors, and replaces RAM and SSD with some particular brand)
-- and so on
+Jeśli nie jesteś w stanie pozyskać kluczy połączonych z konkretnymi dyskami twardymi, nadal możesz próbować **ograniczać ilość kluczy do przetestowania** na każdym z eksfiltrowanych komputerów, poprzez podział posiadanej listy kluczy na mniejsze kawałki w oparciu o takie informacje, jakie udało Ci się nt. tych kluczy zdobyć - np. w oparciu o:
 
-Then instead of having eg. 5240 unknown Bitlocker passwords, you can have:
-- 21 passwords for VIP computers
-- 48 passwords for administration users across all buildings (these would be hard for further splitting, but you will probably exfiltrate mostly just 1-2 computers at single location, so it shouldn't be a problem)
-- 24 passwords for HR/payroll computers
-- 74 passwords for HR/soft computers, including 18 in a single room, and 56 "HR Business Partners" across all buildings and departments (again 1-2 computers at single location, so scanning ~50 passwords on each computer shouldn't be a problem)
-- 173 passwords for software developers, including 96 hired before 2019 with older generation laptops, and 77 since 2019 (this is too many for effective attack, so keep looking for more information that would allow further splitting)
-- etc.
+- zawody/stanowiska pracy
+- działy
+- budynki (albo miasta)
+- marki komputerów
+- daty związane z poszczególnymi komputerami (zakupu, serwisowania, zaplanowanej wymiany itp.)
+- cechy charakterystyczne związane z konkretnymi dostawcami (np. popularny sklep X-Kom.pl sprzedaje komputery w różnych wariantach, różniących się wielkością RAM i dysku twardego, do większych konfiguracji dokładając prawie zawsze RAM marki GoodRAM, oraz dyski SSD ADATA lub Patriot)
+- standard komputera (np. firma wymienia i rotuje laptopy co 2 lata, gdzie pierwsze 2 lata komputer spędza w zarządzie, potem kolejne 2 lata u programistów, a kolejne w obsłudze klienta - jest to jak najbardziej realny przykład z dużej polskiej firmy)
 
-In general, **the more details you get about your target company before the attack, the shorter passwords lists to scan on each computer.**
+Stosując tego typu techniki, zamiast np. 5240 kluczy Bitlocker do przetestowania na każdym komputerze, możesz mieć np.:
+
+- 21 kluczy do komputerów VIP (zarządu, właścicieli, innych strategicznie ważnych osób)
+- 48 kluczy do komputerów pracowników działu administracji we wszystkich siedzibach (i nawet jeśli trudno je będzie dalej dzielić, to w jednym budynku najprawdopodobniej będziesz eksfiltrował 1-2 takie komputery, więc dużo kluczy nie stanowi problemu)
+- 24 klucze do komputerów pracowników "twardego" HR (tych od wynagrodzeń)
+- 74 klucze do komputerów pracowników "miękkiego" HR - w tym 18 w głównym dziale i 56 "HR Business Partnerów" rozsianych po wszystkich budynkach i działach (a więc znowu po 1-2 komputery w jednym miejscu, więc skanowanie ponad 50 kluczy nie stanowi problemu)
+- 173 klucze do komputerów programistów, w tym 96 zatrudnionych przed 2019 z laptopami poprzedniej generacji i 77 po 2019 (te liczby są już trochę zbyt duże do efektywnego czasowo ataku, ale mając więcej informacji możesz próbować dalej dzielić te listy coraz mniejsze kawałki)
+- itd.
+
+Generalnie, **im więcej wiesz o atakowanej firmie, tym krótsze listy haseł jesteś w stanie przygotować.**
+
+
 
 ### Structuring and uploading keys
 
