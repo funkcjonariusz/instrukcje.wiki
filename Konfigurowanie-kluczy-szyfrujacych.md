@@ -62,10 +62,10 @@ Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania 
 
 Pamiętaj że numery seryjne dysków twardych różnych producentów mają bardzo różną formę, np.:
 
-- WD-WXB1HB4WRMM5 (Western Digital)
-- S1XWJ1KS928872 (Samsung)
-- 4C530001311104105165 (SanDisk)
-- OCZ-481V7ELJU81890TW (OCZ)
+- `WD-WXB1HB4WRMM5` (Western Digital)
+- `S1XWJ1KS928872` (Samsung)
+- `4C530001311104105165` (SanDisk)
+- `OCZ-481V7ELJU81890TW` (OCZ)
 
 W przypadku kluczy odzyskiwania do Bitlockera lub Apple FileVault jesteś w o tyle lepszej sytuacji, że:
 - są one generowane raz i najczęściej nie są już nigdy zmieniane (w przeciwieństwie do haseł, które użytkownik może zmieniać w dowolnym momencie, a czasem nawet bywa do tego zmuszany) - a co za tym idzie, nie ma ryzyka, że kupowane dane są już zwyczajnie nieaktualne
