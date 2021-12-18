@@ -62,8 +62,8 @@ Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania 
 
 Pamiętaj że numery seryjne dysków twardych różnych producentów mają bardzo różną formę, np.:
 
-- `WD-WXB1HB4WRMM5` (Western Digital)
-- `3WGMWHCJ` (Western Digital, linia produktów HGST)
+- `WD-WXB1HB4WRMM5` (Western Digital, dyski konsumenckie i USB)
+- `3WGMWHCJ` (Western Digital, dyski serwerowe i linia produktów HGST)
 - `5NK0071W` (Seagate)
 - `S1XWJ1KS928872` (Samsung)
 - `4C530001311104105165` (SanDisk)
@@ -83,11 +83,12 @@ Funkcjonariusz na chwilę obecną (grudzień 2021) nie obsługuje żadnych klucz
 
 Natomiast kody PIN najczęściej służą do odblokowania właściwego klucza w [module TPM](https://support.microsoft.com/pl-pl/topic/co-to-jest-modu%C5%82-tpm-705f241d-025d-4470-80c5-4feeb24fa1ee) - więc Funkcjonariusz nie będzie w stanie ich wykorzystać.
 
+3. **Z jakimi konkretnie danymi te hasła/klucze są powiązane?** Czy w praktyce jesteś w stanie odtworzyć powiązania z konkretnymi dyskami twardymi?
+
+Możesz załadować na dysk z Funkcjonariuszem same hasła, bez jakichkolwiek dodatkowych danych - wtedy jednak dla każdego zaszyfrowanego dysku Funkcjonariusz będzie musiał po kolei sprawdzić wszystkie załadowane hasła (gdy już zdoła to hasło dopasować, przypisze je do dysku na przyszłość - ale musi to być robione dla każdego dysku i hasła osobno). Ma to sens, jeśli udało Ci się pozyskać np. 10 czy 30 haseł do kluczowych komputerów, ale już mając np. 1600 haseł do wypróbowania na 1600 zaszyfrowanych komputerach, będzie to kompletnie niepraktyczne czasowo.
 
 
-3. **Are these passwords assigned to particular computers or drives, or is it just the raw list of passwords?**
 
-If you have only passwords, then Drive Badger will need to check all of them on each computer separately. Once found, password will be assigned to encrypted drive, but again, on each Drive Badger drive separately. This is perfectly fine, if you have eg. 10 or 30 passwords. But if you have eg. 1600 passwords to check against 1600 devices, it starts to be painful.
 
 ### How do companies store this kind of data
 
