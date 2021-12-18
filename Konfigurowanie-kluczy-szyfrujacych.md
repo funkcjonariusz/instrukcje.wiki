@@ -131,28 +131,20 @@ Natomiast w przypadku pozostałych (nieskojarzonych) kluczy:
 
 1. Przyjrzyj się im i podziel je na klucze odzyskiwania do Bitlockera i Apple FileVault, oraz hasła LUKS, VeraCrypt i [inne wg tego opisu](#jak-rozpozna%C4%87-typ-klucza-szyfruj%C4%85cego). Poszczególne grupy kluczy zapisuj w osobnych plikach.
 
-2. Przyjrzyj się przykładowym repozytoriom konfiguracyjnym. Następnie na ich podstawie stwórz dla poszczególnych grup kluczy [prywatne repozytoria](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja#instalacja-repozytorium-prywatnego) zawierające pliki:
+2. Przyjrzyj się przykładowym repozytoriom konfiguracyjnym. Następnie na ich podstawie, dla poszczególnych grup kluczy utwórz prywatne repozytoria zawierające pliki o nazwach:
 
 - [`bitlocker.keys`](https://github.com/drivebadger/keys-bitlocker-demo)
 - [`filevault.keys`](https://github.com/drivebadger/keys-filevault-demo)
 - [`veracrypt.keys`](https://github.com/drivebadger/keys-veracrypt-demo)
 - [`luks.keys`](https://github.com/drivebadger/keys-luks-demo)
 
+3. Przemyśl, które grupy kluczy można ze sobą bezpiecznie połączyć (tj. tak aby nie wydłużać niepotrzebnie procesu skanowania haseł).
+
+4. Przygotuj odpowiednią liczbę dysków z Funkcjonariuszem. Po zakończeniu [podstawowej instalacji](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Instalacja) Funkcjonariusza, [zainstaluj wybrane repozytoria prywatne](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja#instalacja-repozytorium-prywatnego), które mają znaleźć się na danym urządzeniu, zgodnie z wcześniej przygotowanym podziałem.
 
 
-Next, you should put these files into Git repositories:
 
-- create as many private Git repositories as required (one file per repository, and follow the structure of demo repositories linked above)
-- using `/opt/drivebadger/internal/git/key.sh` script create ssh keys named after created repositories
-- register generated public keys as deployment keys for associated repositories
-- look at the end of `/opt/drivebadger/internal/git/pull.sh` script, at first `git pull` command (with variables):
-    - assemble the similar `git clone` commands for your repositories
-    - clone them into `/opt/drivebadger/config` directory on all your Drive Badger devices
 
-**Once done properly, you'll be able to pull all future changes just by executing `/opt/drivebadger/update.sh` script.** You can test it now by executing it and:
-
-- if it asks you for password, or print something like "Permission denied", then you did something wrong with deployment key(s)
-- it it just prints "Already up to date." for each repository, your Drive Badger device is ready
 
 ### Protections against untrustworthy attack operators
 
