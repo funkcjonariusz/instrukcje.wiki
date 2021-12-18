@@ -57,27 +57,31 @@ Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania 
 2. **Jak te hasła/klucze wyglądają?** I czy są to same hasła, czy też są powiązane z innymi danymi? A jeśli tak, jakimi? Przede wszystkim:
 - czy wyglądają jak klucze odzyskiwania Bitlockera lub Apple FileVault?
 - czy wyglądają jak hasła tworzone przez samych użytkowników? jeśli tak, to czy dostrzegasz w nich jakieś schematy?
-- czy wyglądają jako kody PIN?
+- czy wyglądają jako kody PIN? (np. `1234`, `123456`)
 - czy są do nich jakoś przypisane jakieś nazwy plików, numery seryjne czegokolwiek, albo jakieś inne dane? jeśli tak, to czy te dodatkowe dane zawierają coś, co wygląda na numer seryjny dysku twardego?
 
-Pamiętaj że numery seryjne dysków twardych różnych producentów mają [bardzo różną formę](https://www.tenforums.com/tutorials/87131-find-serial-number-hard-drive-windows.html):
+Pamiętaj że numery seryjne dysków twardych różnych producentów mają bardzo różną formę, np.:
 
-<img src="https://www.tenforums.com/attachments/tutorials/140225d1497891783-find-serial-number-hard-drive-windows-drives_serial_number_command.jpg" width="550">
+- WD-WXB1HB4WRMM5 (Western Digital)
+- S1XWJ1KS928872 (Samsung)
+- 4C530001311104105165 (SanDisk)
+- OCZ-481V7ELJU81890TW (OCZ)
 
 W przypadku kluczy odzyskiwania do Bitlockera lub Apple FileVault jesteś w o tyle lepszej sytuacji, że:
 - są one generowane raz i najczęściej nie są już nigdy zmieniane (w przeciwieństwie do haseł, które użytkownik może zmieniać w dowolnym momencie, a czasem nawet bywa do tego zmuszany) - a co za tym idzie, nie ma ryzyka, że kupowane dane są już zwyczajnie nieaktualne
 - jest większa szansa, że są one generowane w ustandaryzowany, czy wręcz zautomatyzowany sposób, a następnie wiązane w jakimś systemie z konkretnym pracownikiem, komputerem, czy dyskiem (w przeciwieństwie do VeraCrypta i LUKS, które częściej są zakładane samodzielnie przez użytkowników, w związku z czym najczęściej ciężko w ich przypadku o jakikolwiek spójny rejestr kluczy przypisanych do sprzętu)
 
+Funkcjonariusz na chwilę obecną (grudzień 2021) nie obsługuje żadnych kluczy sprzętowych:
+- modułów TPM
+- kluczy U2F (Yubikey, Google Titan itd.)
+- kart inteligentnych (smart card)
+- urządzeń biometrycznych
+- modułów HSM
+- kluczy plikowych połączonych z hasłami (ich wsparcie jest planowane na 2022)
+
+Natomiast kody PIN najczęściej służą do odblokowania właściwego klucza w [module TPM](https://support.microsoft.com/pl-pl/topic/co-to-jest-modu%C5%82-tpm-705f241d-025d-4470-80c5-4feeb24fa1ee) - więc Funkcjonariusz nie będzie w stanie ich wykorzystać.
 
 
-Drive Badger doesn't support any external authentication hardware yet:
-- TPM modules
-- U2F dongles
-- smart cards
-- biometric devices
-- keyfiles combined with passwords
-
-PIN codes often mean, that real encryption keys are stored in TPM hardware module - so Drive Badger won't be able to use them.
 
 3. **Are these passwords assigned to particular computers or drives, or is it just the raw list of passwords?**
 
