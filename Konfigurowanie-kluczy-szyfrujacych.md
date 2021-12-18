@@ -63,6 +63,8 @@ Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania 
 Pamiętaj że numery seryjne dysków twardych różnych producentów mają bardzo różną formę, np.:
 
 - `WD-WXB1HB4WRMM5` (Western Digital)
+- `3WGMWHCJ` (Western Digital, linia produktów HGST)
+- `5NK0071W` (Seagate)
 - `S1XWJ1KS928872` (Samsung)
 - `4C530001311104105165` (SanDisk)
 - `OCZ-481V7ELJU81890TW` (OCZ)
