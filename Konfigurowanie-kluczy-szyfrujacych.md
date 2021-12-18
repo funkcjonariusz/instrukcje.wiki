@@ -127,16 +127,18 @@ Gdy zebrałeś już całą potencjalnie przydatną wiedzę o firmie i wszedłeś
 
 Jeśli masz jakieś klucze skojarzone z konkretnymi dyskami, możesz je skonfigurować za pomocą skryptu `save-drive-encryption-key.sh`, albo bezpośrednio wgrać pliki w odpowiednim formacie do [katalogu z kluczami](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow#miejsce-przechowywania-kluczy).
 
+Natomiast w przypadku pozostałych (nieskojarzonych) kluczy:
 
+1. Przyjrzyj się im i podziel je na klucze odzyskiwania do Bitlockera i Apple FileVault, oraz hasła LUKS, VeraCrypt i [inne wg tego opisu](#jak-rozpozna%C4%87-typ-klucza-szyfruj%C4%85cego). Poszczególne grupy kluczy zapisuj w osobnych plikach.
 
-
-
-Check the list and, looking at their length and structure, split them into Bitlocker, FileVault, LUKS, VeraCrypt, and possibly other keys/passwords, putting them into proper files - of course not literally into just 4 files, but as many files as you need, according to the above breakdown:
+2. Przyjrzyj się przykładowym repozytoriom konfiguracyjnym. Następnie na ich podstawie stwórz dla poszczególnych grup kluczy [prywatne repozytoria](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja#instalacja-repozytorium-prywatnego) zawierające pliki:
 
 - [`bitlocker.keys`](https://github.com/drivebadger/keys-bitlocker-demo)
 - [`filevault.keys`](https://github.com/drivebadger/keys-filevault-demo)
 - [`veracrypt.keys`](https://github.com/drivebadger/keys-veracrypt-demo)
 - [`luks.keys`](https://github.com/drivebadger/keys-luks-demo)
+
+
 
 Next, you should put these files into Git repositories:
 
