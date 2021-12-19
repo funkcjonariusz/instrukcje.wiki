@@ -144,12 +144,16 @@ Natomiast w przypadku pozostałych (nieskojarzonych) kluczy:
 
 ## Zabezpieczenia przeciwko nieuczciwym wspólnikom
 
+Dobór właściwych osób do roli operatorów ataku, to temat wychodzący poza zakres tej strony. Natomiast kilka poniższych, generalnych rad powinno pomóc Ci ograniczyć ewentualne straty związane z wyborem niewłaściwej osoby:
 
+1. Możesz podzielić posiadane listy kluczy na tyle osobnych repozytoriów, ile tylko chcesz - np. możesz podzielić klucze Bitlockera na osobne pliki `bitlocker.keys` dla każdego piętra czy wręcz pokoju w ramach siedziby atakowanej firmy. Tak aby każdy operator przydzielony do jakiegoś piętra czy listy pokojów miał własne dyski z Funkcjonariuszem, z unikalnym zestawem "swoich" kluczy. Dzięki temu po pierwsze ograniczysz zakres ewentualnego wycieku, a po drugie po kluczach będzie można łatwo dojść do osoby za niego odpowiedzialnej.
 
-Choosing the right people for the attack operator role is beyond the scope of this page. However, the below advices can help you reduce impact of choosing the wrong person:
+2. Dobrym pomysłem jest tworzenie osobnych kluczy deploymentowych do [prywatnych repozytoriów Git](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja#instalacja-repozytorium-prywatnego) z kluczami do dysków. Dzięki temu będziesz mógł łatwo "odłączyć" dysk z Funkcjonariuszem od otrzymywania przyszłych aktualizacji w razie, gdyby wpadł w niewłaściwe ręce.
 
-1. You can split your key lists into any number of individual repositories you want - for example you can split all Bitlocker keys into separate `bitlocker.keys` files for each building and floor. This way, attack operator assigned to floors 7 and 8 will receive Drive Badger devices with deployed only "his" keys, instead of all.
+3. Możesz też całkowicie zrezygnować z zarządzania kluczami za pomocą repozytoriów Git i napisać własny mechanizm do zarządzania wieloma grupami kluczy na wielu urządzeniach z Funkcjonariuszem. Na [tej stronie](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) znajdziesz podpowiedzi odnośnie sposobu działania konfiguracji kluczy w Funkcjonariuszu.
 
-2. It is wise to register separate Git deployment keys for each Drive Badger device - this way you will be able to "disconnect" any device from future updates in case when it falls into the wrong hands.
+4. Funkcjonariusz pozwala na szyfrowanie partycji docelowej na dane za pomocą [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Wydajnosc-LUKS), oraz ustawienie nawet 8 osobnych haseł. Dobrym pomysłem jest ustawienie indywidualnych haseł dla każdego dysku, a co najmniej dla każdego operatora.
 
-3. Finally, you can totally skip the deployment using Git repositories and write your own process oF deploying particular keys to particular devices - just make sure to visit [this page](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) to see, what configuration files do you need, and how they should be organized.
+Na koniec kilka ogólnych rad odnośnie wyboru właściwych osób:
+- zanim dasz komuś dostęp do wrażliwych danych, czy nawet zaczniesz z nim rozmawiać o takiej możliwości, zastanów się, czy i w jakim stopniu mu ufasz?
+- zapoznaj się z [procedurą awaryjną](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna) i upewnij się, że zrobiły to również osoby, którym dajesz dostęp do urządzeń
