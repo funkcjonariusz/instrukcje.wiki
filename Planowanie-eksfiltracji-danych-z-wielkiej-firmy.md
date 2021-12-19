@@ -31,17 +31,14 @@ Jeśli z powyższych pytań kontrolnych wyszło, że Twoim celem są wszystkie (
 - jakie to komputery: stacjonarne czy laptopy? a może serwery? jakich marek? z systemem Windows, Linux czy Mac OS?
 - gdzie są miejsca pracy programistów, grafików, specjalistów od marketingu zajmujących się obróbką filmów i innych pracowników, którzy z jednej strony mają prawdopodobnie szybsze komputery, ale z drugiej trzymają na nich i obrabiają dużo większe ilości danych od całej reszty?
 - co z [szyfrowaniem dysków](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow)? firma ma jakieś zasady odgórnie nakazujące szyfrowanie np. wszystkich laptopów, albo wszystkich urządzeń wynoszonych poza biuro? a co z komputerami stacjonarnymi, które nie opuszczają biura?
+- czy jesteś w stanie znaleźć osobę, od której mógłbyś kupić [klucze odzyskiwania](Konfigurowanie-kluczy-szyfrujacych) do zaszyfrowanych dysków twardych?
+- a może firma używa bardzo prostego schematu haseł do Bitlockera? jesteś w stanie zdobyć dostęp do dokumentów (np. protokołów przekazania komputerów pracownikom), w których zapisane są hasła do poszczególnych komputerów? a jeśli masz już taki dostęp i uzyskałeś kilka realnych haseł, czy jesteś w stanie zaobserwować w nich schematy i wygenerować kolejne hasła?
+- szukasz jakichś konkretnych informacji, czy chcesz wyciągnąć z firmy cokolwiek przydatnego lub wartościowego?
+- co z kamerami i innymi elementami bezpieczeństwa fizycznego? np. czy karty dostępowe są wymagane do poruszania się po całej siedzibie, czy tylko do wstępu do wybranych pomieszczeń? jesteś w stanie zdobyć taką kartę? w jakiej technologii są wykonane? da się je skopiować narzędziami typu Proxmark?
+- czy pomiędzy ważnymi miejscami jest kilka niezależnych przejść, czy tylko jedno? czy któreś z nich są niechronione (np. kamerami)? co z trasami ewakuacyjnymi na wypadek pożaru?
 
 
 
-
-- are you able to get (eg. buy from IT employee) [recovery codes for encrypted drives](Konfigurowanie-kluczy-szyfrujacych)? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
-
-- are you able to calculate the possible schemes of generating recovery codes from serial numbers, and safely verify them on a few different computers before going any further with the attack?
-
-- are you looking for something particular? or just for anything useful/valuable?
-- what about cameras and other forms of physical security? for example access cards allowing access to certain rooms only? how to circumvent all of these?
-- are there multiple physical routes between important locations? which ones are unprotected? what about fire exits?
 - what about people? this is often the weakest point of all security plans, but you still to work on the details
 
 Having all this information, you can start thinking about a plan (planning is however far beyond the scope of this page).
