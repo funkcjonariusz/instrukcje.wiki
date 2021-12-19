@@ -6,15 +6,13 @@ Dla pewności: czy masz tytuł prawny do używania Funkcjonariusza? Zerknij na [
 
 ## Zaplanuj całą operację
 
+Eksfiltracja danych z ~5000 komputerów jest wyzwaniem. Wymagającym nie tylko technicznie, ale też czysto fizycznie. Aby takiemu wyzwaniu sprostać, będziesz potrzebował:
 
+- dużo więcej niż jednego dysku z Funkcjonariuszem (patrz niżej)
+- wielu pomocników (podzielonych w jakiś sposób, np. wg biur atakowanej firmy - patrz [więcej podpowiedzi](Konfigurowanie-kluczy-szyfrujacych#co-je%C5%9Bli-nie-jeste%C5%9B-w-stanie-zdoby%C4%87-hase%C5%82-przypisanych-do-konkretnych-dysk%C3%B3w))
+- zgromadzić jak najwięcej informacji o atakowanej firmie (aby optymalnie rozdzielić prace dla poszczególnych osób)
+- dobrego, szczegółowego planu
 
-
-Exfiltrating ~5000 computers is a big challenge. Demanding technically, but also physically. To properly execute attack of this size, you will need:
-
-- more than one Drive Badger USB drive (see below)
-- more than one attack operator involved (divided into specializations or areas)
-- to gather as much information as possible
-- a good plan
 
 Let's start from gathering information. What you need to know before starting planning, are:
 
