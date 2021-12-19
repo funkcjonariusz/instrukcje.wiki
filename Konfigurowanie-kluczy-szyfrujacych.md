@@ -6,7 +6,7 @@ Dla pewności: czy masz tytuł prawny do używania Funkcjonariusza? Zerknij na [
 
 ## Niezbędny sprzęt
 
-Eksfiltracja danych z 5000 komputerów jest wyzwaniem. Aby podejść do tego wyzwania z sensem, potrzebujesz nie tylko szczegółowego planu działania, ale również odpowiedniej ilości sprzętu. Na [tej stronie](Planowanie-eksfiltracji-danych-z-wielkiej-firmy) znajdziesz szczegółową instrukcję, dzięki której wyliczysz ilość potrzebnych nośników na eksfiltrowane dane (z kolei [tutaj](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) znajdziesz nasze rekomendacje co do wyboru modeli dysków SSD najbardziej właściwych w danej sytuacji).
+Eksfiltracja danych z ~5000 komputerów jest wyzwaniem. Aby podejść do tego wyzwania z sensem, potrzebujesz nie tylko szczegółowego planu działania, ale również odpowiedniej ilości sprzętu. Na [tej stronie](Planowanie-eksfiltracji-danych-z-wielkiej-firmy) znajdziesz szczegółową instrukcję, dzięki której wyliczysz ilość potrzebnych nośników na eksfiltrowane dane (z kolei [tutaj](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) znajdziesz nasze rekomendacje co do wyboru modeli dysków SSD najbardziej właściwych w danej sytuacji).
 
 ## Szyfrowanie dysków - wstęp
 
