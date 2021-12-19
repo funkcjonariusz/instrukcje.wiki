@@ -33,7 +33,7 @@ Jeśli z powyższych pytań kontrolnych wyszło, że Twoim celem są wszystkie (
 - jakie to komputery: stacjonarne czy laptopy? a może serwery? jakich marek? z systemem Windows, Linux czy Mac OS?
 - gdzie są miejsca pracy programistów, grafików, specjalistów od marketingu zajmujących się obróbką filmów i innych pracowników, którzy z jednej strony mają prawdopodobnie szybsze komputery, ale z drugiej trzymają na nich i obrabiają dużo większe ilości danych od całej reszty?
 - w jakich godzinach można spotkać w biurze najwięcej laptopów, które "po godzinach" są wynoszone do domów?
-- co z kamerami i innymi elementami bezpieczeństwa fizycznego? np. czy karty dostępowe są wymagane do poruszania się po całej siedzibie, czy tylko do wstępu do wybranych pomieszczeń? jesteś w stanie zdobyć taką kartę? w jakiej technologii są wykonane? da się je skopiować narzędziami typu Proxmark?
+- co z [kamerami](https://payload.pl/wielki-atak-kamery/) i innymi elementami bezpieczeństwa fizycznego? np. czy karty dostępowe są wymagane do poruszania się po całej siedzibie, czy tylko do wstępu do wybranych pomieszczeń? jesteś w stanie zdobyć taką kartę? w jakiej technologii są wykonane? da się je skopiować narzędziami typu Proxmark?
 - czy pomiędzy ważnymi miejscami jest kilka niezależnych przejść, czy tylko jedno? czy któreś z nich są niechronione (np. kamerami)? co z trasami ewakuacyjnymi na wypadek pożaru?
 
 2. Bezpieczeństwo techniczne:
@@ -63,7 +63,9 @@ Procesor | USB 3.x | NVMe | Thunderbolt 3
 32-bitowy | do eksfiltracji starszych, 32-bitowych komputerów |  | 
 ARM64 |  |  | tylko dla [Maców M1](https://www.tomsguide.com/reviews/macbook-pro-m1)
 
-## Think about personal security, avoid leaving traces
+## Pamiętaj o własnym bezpieczeństwie, unikaj pozostawiania śladów
+
+
 
 **There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
 
