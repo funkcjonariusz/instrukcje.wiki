@@ -42,17 +42,15 @@ Mając powyższą wiedzę, możesz zacząć myśleć nad planem całej operacji 
 
 ## Wybierz właściwy sprzęt
 
+Aby skutecznie przeprowadzić atak o takiej skali i nie "wysypać się" na problemach technicznych, potrzebujesz wydajnego i **stabilnego** sprzętu. Spójrz na naszą listę [polecanego sprzętu](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) (omiń jednak pen drive'y, które nadają się głównie do skrytych, punktowych ataków na pojedyncze komputery).
 
+Będziesz potrzebował poniższych kombinacji typów dysków i [architektur sprzętowych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Pytania-techniczne#powinienem-wybra%C4%87-32-bitow%C4%85-czy-64-bitow%C4%85-wersj%C4%99-kali-linuxa):
 
-At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet), but skip sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
-
-You will need the following combinations of hardware architectures and device ports:
-
-Kali Linux version | USB 3.x | NVMe | Thunderbolt 3
+Procesor | USB 3.x | NVMe | Thunderbolt 3
 --- | --- | --- | ---
-64-bit | **this configuration typically handles 80-95% computers** | to speed up the exfiltration process on NVMe-compatible computers with lots of data (**optional**) | to speed up the exfiltration process on older Macs (2016-2020, **optional**)
-32-bit | only as a backup for old/small computers with 32-bit CPU |  | 
-ARM64 |  |  | only for [Mac M1](https://www.tomsguide.com/reviews/macbook-pro-m1) computers
+64-bitowy | **ta kombinacja pozwala na eksfiltrację 80-95% komputerów** | opcjonalna, aby przyspieszyć eksfiltrację komputerów kompatybilnych z NVMe z bardzo dużą ilością danych (np. grafika i filmy) | opcjonalna, aby przyspieszyć eksfiltrację Macbooków z procesorami Intela
+32-bitowy | do eksfiltracji starszych, 32-bitowych komputerów |  | 
+ARM64 |  |  | tylko dla [Maców M1](https://www.tomsguide.com/reviews/macbook-pro-m1)
 
 ## Think about personal security, avoid leaving traces
 
