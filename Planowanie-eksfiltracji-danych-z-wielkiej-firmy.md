@@ -36,15 +36,13 @@ Jeśli z powyższych pytań kontrolnych wyszło, że Twoim celem są wszystkie (
 - szukasz jakichś konkretnych informacji, czy chcesz wyciągnąć z firmy cokolwiek przydatnego lub wartościowego?
 - co z kamerami i innymi elementami bezpieczeństwa fizycznego? np. czy karty dostępowe są wymagane do poruszania się po całej siedzibie, czy tylko do wstępu do wybranych pomieszczeń? jesteś w stanie zdobyć taką kartę? w jakiej technologii są wykonane? da się je skopiować narzędziami typu Proxmark?
 - czy pomiędzy ważnymi miejscami jest kilka niezależnych przejść, czy tylko jedno? czy któreś z nich są niechronione (np. kamerami)? co z trasami ewakuacyjnymi na wypadek pożaru?
+- co z pracownikami? da się ich jakoś wykorzystać? ludzie to najsłabsze ogniwo wszystkich zabezpieczeń - nadal jednak musisz mieć plan, jak ich podejść i wykorzystać
+
+Mając powyższą wiedzę, możesz zacząć myśleć nad planem całej operacji (planowanie wychodzi poza zakres tej strony).
+
+## Wybierz właściwy sprzęt
 
 
-
-- what about people? this is often the weakest point of all security plans, but you still to work on the details
-
-Having all this information, you can start thinking about a plan (planning is however far beyond the scope of this page).
-
-
-## Choose the proper hardware
 
 At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet), but skip sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
 
