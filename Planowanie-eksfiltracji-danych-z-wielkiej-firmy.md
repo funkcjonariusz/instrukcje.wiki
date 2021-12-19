@@ -24,21 +24,21 @@ Szczera (a zarazem konkretna, a nie ogólnikowa typu "komputery zarządu") odpow
 
 ## Co musisz wiedzieć, aby dobrze zaplanować operację?
 
-
-
-
-Zacznij od zdobywania informacji. Zanim przejdziesz do fazy planowania, dowiedz się jak najwięcej kolejno:
+Jeśli z powyższych pytań kontrolnych wyszło, że Twoim celem są wszystkie (albo duża część) komputery w firmie, zanim przejdziesz do właściwego planowania ataku, zbierz jak najwięcej informacji szczegółowych:
 
 - o fizycznych siedzibach firmy: podział na miasta, budynki, piętra, lokalizacja interesujących działów (kluczowe jest to, **gdzie fizycznie są najbardziej interesujące Cię komputery**, aby nie eksfiltrować wszystkich znalezionych komputerów jak leci, albo, co gorsza, nie robić tego chaotycznie i losowo)
-- ile interesujących komputerów znajduje się w którym budynku, na którym piętrze, i w którym segmencie chronionym (jeśli do poruszania się po budynku potrzebne są karty dostępowe)
-- jakie to komputery: stacjonarne czy laptopy? a może serwery? z systemem Windows, Linux czy Mac OS?
+- ile interesujących komputerów znajduje się w którym mieście, budynku, na którym piętrze, i w którym segmencie chronionym (jeśli do poruszania się po budynku potrzebne są karty dostępowe)
+- jakie to komputery: stacjonarne czy laptopy? a może serwery? jakich marek? z systemem Windows, Linux czy Mac OS?
 - gdzie są miejsca pracy programistów, grafików, specjalistów od marketingu zajmujących się obróbką filmów i innych pracowników, którzy z jednej strony mają prawdopodobnie szybsze komputery, ale z drugiej trzymają na nich i obrabiają dużo większe ilości danych od całej reszty?
+- co z [szyfrowaniem dysków](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow)? firma ma jakieś zasady odgórnie nakazujące szyfrowanie np. wszystkich laptopów, albo wszystkich urządzeń wynoszonych poza biuro? a co z komputerami stacjonarnymi, które nie opuszczają biura?
 
 
 
-- what about their [drive encryption](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow) policies? do they also encrypt drives in computers that are left in the office? or just in laptops that are taken home?
+
 - are you able to get (eg. buy from IT employee) [recovery codes for encrypted drives](Konfigurowanie-kluczy-szyfrujacych)? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
+
 - are you able to calculate the possible schemes of generating recovery codes from serial numbers, and safely verify them on a few different computers before going any further with the attack?
+
 - are you looking for something particular? or just for anything useful/valuable?
 - what about cameras and other forms of physical security? for example access cards allowing access to certain rooms only? how to circumvent all of these?
 - are there multiple physical routes between important locations? which ones are unprotected? what about fire exits?
