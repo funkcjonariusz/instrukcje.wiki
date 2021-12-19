@@ -26,17 +26,28 @@ Szczera (a zarazem konkretna, a nie ogólnikowa typu "komputery zarządu") odpow
 
 Jeśli z powyższych pytań kontrolnych wyszło, że Twoim celem są wszystkie (albo duża część) komputery w firmie, zanim przejdziesz do właściwego planowania ataku, zbierz jak najwięcej informacji szczegółowych:
 
+1. Biura i bezpieczeństwo fizyczne:
+
 - o fizycznych siedzibach firmy: podział na miasta, budynki, piętra, lokalizacja interesujących działów (kluczowe jest to, **gdzie fizycznie są najbardziej interesujące Cię komputery**, aby nie eksfiltrować wszystkich znalezionych komputerów jak leci, albo, co gorsza, nie robić tego chaotycznie i losowo)
 - ile interesujących komputerów znajduje się w którym mieście, budynku, na którym piętrze, i w którym segmencie chronionym (jeśli do poruszania się po budynku potrzebne są karty dostępowe)
 - jakie to komputery: stacjonarne czy laptopy? a może serwery? jakich marek? z systemem Windows, Linux czy Mac OS?
 - gdzie są miejsca pracy programistów, grafików, specjalistów od marketingu zajmujących się obróbką filmów i innych pracowników, którzy z jednej strony mają prawdopodobnie szybsze komputery, ale z drugiej trzymają na nich i obrabiają dużo większe ilości danych od całej reszty?
-- co z [szyfrowaniem dysków](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow)? firma ma jakieś zasady odgórnie nakazujące szyfrowanie np. wszystkich laptopów, albo wszystkich urządzeń wynoszonych poza biuro? a co z komputerami stacjonarnymi, które nie opuszczają biura?
-- czy jesteś w stanie znaleźć osobę, od której mógłbyś kupić [klucze odzyskiwania](Konfigurowanie-kluczy-szyfrujacych) do zaszyfrowanych dysków twardych?
-- a może firma używa bardzo prostego schematu haseł do Bitlockera? jesteś w stanie zdobyć dostęp do dokumentów (np. protokołów przekazania komputerów pracownikom), w których zapisane są hasła do poszczególnych komputerów? a jeśli masz już taki dostęp i uzyskałeś kilka realnych haseł, czy jesteś w stanie zaobserwować w nich schematy i wygenerować kolejne hasła?
-- szukasz jakichś konkretnych informacji, czy chcesz wyciągnąć z firmy cokolwiek przydatnego lub wartościowego?
+- w jakich godzinach można spotkać w biurze najwięcej laptopów, które "po godzinach" są wynoszone do domów?
 - co z kamerami i innymi elementami bezpieczeństwa fizycznego? np. czy karty dostępowe są wymagane do poruszania się po całej siedzibie, czy tylko do wstępu do wybranych pomieszczeń? jesteś w stanie zdobyć taką kartę? w jakiej technologii są wykonane? da się je skopiować narzędziami typu Proxmark?
 - czy pomiędzy ważnymi miejscami jest kilka niezależnych przejść, czy tylko jedno? czy któreś z nich są niechronione (np. kamerami)? co z trasami ewakuacyjnymi na wypadek pożaru?
-- co z pracownikami? da się ich jakoś wykorzystać? ludzie to najsłabsze ogniwo wszystkich zabezpieczeń - nadal jednak musisz mieć plan, jak ich podejść i wykorzystać
+
+2. Bezpieczeństwo techniczne:
+
+- jak forma zarządza komputerami, użytkownikami, ich dostępami, hasłami itp.? Active Directory? integracja z Azure? nakładki typu [ManageEngine](https://www.manageengine.com/pl/service-desk/) lub podobne?
+- czy biurowa sieć LAN wymaga autoryzacji [802.1x](http://kti.eti.pg.gda.pl/ktilab/radius/Opis%20uwierzytelniania%20metoda%20802.1x.pdf) albo ma inne zabezpieczenia? da się tak po prostu dostać IP po wpięciu do gniazdka? co "widać" z takiego IP: inne komputery obok, serwery biurowe, jakieś urządzenia typu rejestrator obrazu, dostęp do Internetu?
+- co z [szyfrowaniem dysków](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow)? firma ma jakieś zasady odgórnie nakazujące szyfrowanie np. wszystkich laptopów, albo wszystkich urządzeń wynoszonych poza biuro? a co z komputerami stacjonarnymi, które nie opuszczają biura?
+- a może firma używa bardzo prostego schematu haseł do Bitlockera? jesteś w stanie zdobyć dostęp do dokumentów (np. protokołów przekazania komputerów pracownikom), w których zapisane są hasła do poszczególnych komputerów? a jeśli masz już taki dostęp i uzyskałeś kilka realnych haseł, czy jesteś w stanie zaobserwować w nich schematy i wygenerować kolejne hasła?
+
+3. Bezpieczeństwo osobowe:
+
+- szukasz jakichś konkretnych informacji, czy chcesz wyciągnąć z firmy cokolwiek przydatnego lub wartościowego? od tego powinna zależeć Twoja strategia komunikowania się z poszczególymi pracownikami
+- czy jesteś w stanie znaleźć osobę, od której mógłbyś kupić [klucze odzyskiwania](Konfigurowanie-kluczy-szyfrujacych) do zaszyfrowanych dysków twardych? jak możesz ją do tego skutecznie "przekonać"?
+- co z innymi pracownikami? da się ich jakoś wykorzystać? ludzie to najsłabsze ogniwo wszystkich zabezpieczeń - nadal jednak musisz mieć plan, jak ich podejść i wykorzystać
 
 Mając powyższą wiedzę, możesz zacząć myśleć nad planem całej operacji (planowanie wychodzi poza zakres tej strony).
 
