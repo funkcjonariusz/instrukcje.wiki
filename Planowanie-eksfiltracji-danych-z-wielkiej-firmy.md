@@ -1,11 +1,13 @@
 # Chciałbym zaatakować firmę X, która zatrudnia ok. 5000 pracowników. Od czego zacząć?
 
+## Kwestie prawne
 
-## Legal aspects
+Dla pewności: czy masz tytuł prawny do używania Funkcjonariusza? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** przejdziesz dalej.
 
-Just for sure: do you represent the eligible entity? Please read [this page](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **before** you go any further.
+## Zaplanuj całą operację
 
-## Plan the whole operation.
+
+
 
 Exfiltrating ~5000 computers is a big challenge. Demanding technically, but also physically. To properly execute attack of this size, you will need:
 
