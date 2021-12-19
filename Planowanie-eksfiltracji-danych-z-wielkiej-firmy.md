@@ -4,7 +4,7 @@
 
 Dla pewności: czy masz tytuł prawny do używania Funkcjonariusza? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** przejdziesz dalej.
 
-## Zaplanuj całą operację
+## Kilka pytań kontrolnych na początek
 
 Eksfiltracja danych z ~5000 komputerów jest wyzwaniem. Wymagającym nie tylko technicznie, ale też czysto fizycznie. Aby takiemu wyzwaniu sprostać, będziesz potrzebował:
 
@@ -13,15 +13,29 @@ Eksfiltracja danych z ~5000 komputerów jest wyzwaniem. Wymagającym nie tylko t
 - zgromadzić jak najwięcej informacji o atakowanej firmie (aby optymalnie rozdzielić prace dla poszczególnych osób)
 - dobrego, szczegółowego planu
 
+Jeśli myślisz o ataku na konkretną firmę, to przypuszczalnie masz już jakąś wstępną wiedzę na jej temat. Zacznij więc od odpowiedzi na następujące pytania kontrolne:
 
-Let's start from gathering information. What you need to know before starting planning, are:
+- które (lub czyje) komputery w tej firmie są "interesujące" i dlaczego? które nie są?
+- czy są komputery "warunkowo interesujące"? co to za warunki? potrafisz to już teraz określić w kilku słowach?
+- z "interesujących" komputerów, które są najważniejsze? jesteś w stanie wypisać 10-20 najważniejszych?
+- czy "interesujące" komputery spełniają zasadę 80/20 (tj. że w razie czego możesz ograniczyć atak tylko do nich i osiągnąć np. 80-90% zakładanych korzyści), czy raczej zależy Ci na jak najszerszej eksfiltracji tego, co potencjalnie może się znajdować na wszystkich innych komputerach? albo nie da się z góry przewidzieć, kto z pracowników pracuje z najciekawszymi danymi?
 
-- physical locations: buildings, floors, locations of interesting departments (obviously **you need to know, where to find the interesting computers**, instead of just exfiltrating everything randomly found in the building)
-- how many interesting computers there are on which floor / building segment?
-- types of computers: desktops vs laptops vs servers, Windows vs Linux vs Mac
-- where software developers, graphics and marketing specialists are located (or other positions, that typically have faster computers, but store much more data on them)
-- which computers are "interesting" and why? which aren't? are there any "conditionally interesting" computers?
-- from "interesting" computers, which are the most important ones?
+Szczera odpowiedź na powyższe pytania pomoże Ci ustalić, czy naprawdę chcesz i potrzebujesz atakować całe ~5000 komputerów, czy może wystarczy punktowo zaatakować np. 20 czy 50 wybranych. Od tego zależy cała dalsza strategia ataku.
+
+## Co musisz wiedzieć, aby dobrze zaplanować operację?
+
+
+
+
+Zacznij od zdobywania informacji. Zanim przejdziesz do fazy planowania, dowiedz się jak najwięcej kolejno:
+
+- o fizycznych siedzibach firmy: podział na miasta, budynki, piętra, lokalizacja interesujących działów (kluczowe jest to, **gdzie fizycznie są najbardziej interesujące Cię komputery**, aby nie eksfiltrować wszystkich znalezionych komputerów jak leci, albo, co gorsza, nie robić tego chaotycznie i losowo)
+- ile interesujących komputerów znajduje się w którym budynku, na którym piętrze, i w którym segmencie chronionym (jeśli do poruszania się po budynku potrzebne są karty dostępowe)
+- jakie to komputery: stacjonarne czy laptopy? a może serwery? z systemem Windows, Linux czy Mac OS?
+- gdzie są miejsca pracy programistów, grafików, specjalistów od marketingu zajmujących się obróbką filmów i innych pracowników, którzy z jednej strony mają prawdopodobnie szybsze komputery, ale z drugiej trzymają na nich i obrabiają dużo większe ilości danych od całej reszty?
+
+
+
 - what about their [drive encryption](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow) policies? do they also encrypt drives in computers that are left in the office? or just in laptops that are taken home?
 - are you able to get (eg. buy from IT employee) [recovery codes for encrypted drives](Konfigurowanie-kluczy-szyfrujacych)? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
 - are you able to calculate the possible schemes of generating recovery codes from serial numbers, and safely verify them on a few different computers before going any further with the attack?
