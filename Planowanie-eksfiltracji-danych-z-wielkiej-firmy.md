@@ -20,7 +20,7 @@ Jeśli myślisz o ataku na konkretną firmę, to przypuszczalnie masz już jaką
 - z "interesujących" komputerów, które są najważniejsze? jesteś w stanie wypisać 10-20 najważniejszych?
 - czy "interesujące" komputery spełniają zasadę 80/20 (tj. że w razie czego możesz ograniczyć atak tylko do nich i osiągnąć np. 80-90% zakładanych korzyści), czy raczej zależy Ci na jak najszerszej eksfiltracji tego, co potencjalnie może się znajdować na wszystkich innych komputerach? albo nie da się z góry przewidzieć, kto z pracowników pracuje z najciekawszymi danymi?
 
-Szczera odpowiedź na powyższe pytania pomoże Ci ustalić, czy naprawdę chcesz i potrzebujesz atakować całe ~5000 komputerów, czy może wystarczy punktowo zaatakować np. 20 czy 50 wybranych. Od tego zależy cała dalsza strategia ataku.
+Szczera (a zarazem konkretna, a nie ogólnikowa typu "komputery zarządu") odpowiedź na powyższe pytania pomoże Ci ustalić, czy naprawdę chcesz i potrzebujesz atakować całe ~5000 komputerów, czy może wystarczy punktowo zaatakować np. 10 czy 30 wybranych. Od tego zależy cała dalsza strategia ataku.
 
 ## Co musisz wiedzieć, aby dobrze zaplanować operację?
 
