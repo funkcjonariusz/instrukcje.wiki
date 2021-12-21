@@ -72,24 +72,22 @@ Partycja na eksfiltrowane dane na Twoim dysku jest zaszyfrowana, aby chronić te
 - używasz nieszyfrowanej partycji
 - ktoś znajdzie jakąś formę "dokumentacji" ataku (np. rozpisane instrukcje dla wspólników, oznaczenia bezpośrednio na dyskach itp.)
 
-Z tego ostatniego powodu, każdy dysk (w ramach jednego ataku) powinien być unikalny - tzn. unikalną kombinacją marki, modelu, pojemności i wreszcie koloru (jeśli są dostępne różne kolory, tak jak w przypadku dysków Samsung Portable SSD T5):
+Z tego ostatniego powodu, każdy dysk (w ramach jednego ataku) powinien być unikalny - tzn. unikalną kombinacją marki, modelu, pojemności i wreszcie koloru (jeśli są dostępne różne kolory, tak jak w przypadku dysków [Samsung Portable SSD T5](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet)):
 
 <img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
 
 Nie powinieneś też w żaden sposób tych dysków oznaczać - każda etykieta, nawet najprostsza, może potencjalnie zostać użyta przez przeciwnika (np. prawników atakowanej firmy) do połączenia ze sobą faktów. Każde urządzenie użyte do ataku powinno wyglądać tak generycznie, jak to tylko możliwe: żadnej personalizacji, instrukcji, numerów itp.
 
+## Jak obliczyć ilość i pojemność dysków potrzebnych do ataku?
+
+Jednym z najważniejszych "parametrów" skutecznego ataku jest poziom zrównoleglenia prac - czyli tego, ile komputerów jest eksfiltrowanych jednocześnie. Z tego też powodu, do większości ataków nie będziesz potrzebował dysków o pojemności 2TB, czy nawet większej. Lepiej mieć **więcej mniejszych** dysków, niż **mniej większych**:
+
+- im więcej dysków, tym szybszy atak (więcej komputerów można eksfiltrować jednocześnie)
+- im mniejsze dyski i mniej komputerów eksfiltrowanych na jeden dysk, tym mniejszy koszt utraty takiego nośnika (zagubienia, odebrania przy przeszukaniu itp.)
+- dyski SSD są mimo wszystko drogie, a ceny największych modeli (2TB, 4TB) rosną nieliniowo
+- zgodnie z powyższą tabelą kombinacji typów dysków i architektur sprzętowych, będziesz potrzebował od 3 do 5 różnych konfiguracji Funkcjonariusza, z czego główna konfiguracja pozwoli obsłużyć 80-95% komputerów, a cała reszta ma obsłużyć mniej lub bardziej nieliczne wyjątki - marnotrawstwem byłoby przeznaczanie na pozostałe konfiguracje dysków o pojemnościach 500GB, ew. w skrajnych przypadkach 1TB
 
 
-
-
-## Calculate required drive capacities and speeds
-
-Since you paralellize the operation, you don't always need 2 TB per drive. In real life scenarios, it's better to have **more smaller** drives, than **fewer biggest** ones:
-
-- the more drives, the faster the attack (more computers can be exfiltrated at once)
-- both risk factor and cost impact of losing one of the drives are smaller
-- external SSD drives are expensive
-- according to the above table, you will need from 3 to 5 different configurations of Drive Badger
 
 Now, to go further, you need to:
 
