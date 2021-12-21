@@ -65,22 +65,22 @@ ARM64 |  |  | tylko dla [Maców M1](https://www.tomsguide.com/reviews/macbook-pr
 
 ## Pamiętaj o własnym bezpieczeństwie, unikaj pozostawiania śladów
 
+Partycja na eksfiltrowane dane na Twoim dysku jest zaszyfrowana, aby chronić te dane przed ewentualnym dostępem przez osoby trzecie - w tym m.in. przed możliwością udowodnienia eksfiltracji danych, szpiegostwa przemysłowego itp. **Bez znajomości hasła nie jest możliwe udowodnienie faktu eksfiltracji danych ani odróżnienie Funkcjonariusza od zwykłego Kali Linuxa.** Da się to udowodnić dopiero jeśli:
 
+- ktoś zna właściwe hasło LUKS (pamiętaj o https://xkcd.com/538/)
+- dysk został przechwycony na gorącym uczynku (Funkcjonariusz mógł już zakończyć pracę, ale komputer pozostaje cały czas włączony)
+- używasz nieszyfrowanej partycji
+- ktoś znajdzie jakąś formę "dokumentacji" ataku (np. rozpisane instrukcje dla wspólników, oznaczenia bezpośrednio na dyskach itp.)
 
-**There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
-
-- someone knows the proper LUKS password to your persistent partitions
-- it is caught in the act (including after the attack has finished, but Kali Linux is still working)
-- you use the non-encrypted persistent partition
-- someone finds any form of "documentation" of the attack (eg. instructions written on individual drives)
-
-Because of the last reason, it is much safer to operate only on multiple drive brands, models, capacities and colors, than to **write anything** on them. As part of risk mitigation plan, all USB devices and other equipment should look as generic as possible: no personalizing, no instructions, no numbers etc.
-
-For example, Samsung Portable SSD T5 is available in different colors:
+Z tego ostatniego powodu, każdy dysk (w ramach jednego ataku) powinien być unikalny - tzn. unikalną kombinacją marki, modelu, pojemności i wreszcie koloru (jeśli są dostępne różne kolory, tak jak w przypadku dysków Samsung Portable SSD T5):
 
 <img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
 
-**IMPORTANT: any device used for the attack, in case of being lost (left or found during search) should NOT suggest, that there are more devices to be found, or there is some plan, action in progress etc.**
+Nie powinieneś też w żaden sposób tych dysków oznaczać - każda etykieta, nawet najprostsza, może potencjalnie zostać użyta przez przeciwnika (np. prawników atakowanej firmy) do połączenia ze sobą faktów. Każde urządzenie użyte do ataku powinno wyglądać tak generycznie, jak to tylko możliwe: żadnej personalizacji, instrukcji, numerów itp.
+
+
+
+
 
 ## Calculate required drive capacities and speeds
 
