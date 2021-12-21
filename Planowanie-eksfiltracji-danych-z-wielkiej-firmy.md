@@ -87,9 +87,14 @@ Jednym z najważniejszych "parametrów" skutecznego ataku jest poziom zrównoleg
 - dyski SSD są mimo wszystko drogie, a ceny największych modeli (2TB, 4TB) rosną nieliniowo
 - zgodnie z powyższą tabelą kombinacji typów dysków i architektur sprzętowych, będziesz potrzebował od 3 do 5 różnych konfiguracji Funkcjonariusza, z czego główna konfiguracja pozwoli obsłużyć 80-95% komputerów, a cała reszta ma obsłużyć mniej lub bardziej nieliczne wyjątki - marnotrawstwem byłoby przeznaczanie na pozostałe konfiguracje dysków o pojemnościach 500GB, ew. w skrajnych przypadkach 1TB
 
+Generalna zasada dotycząca wyliczania ilości i pojemności niezbędnych nośników jest prosta: im bardziej szczegółową wiedzę o firmie i jej poszczególnych działach posiadasz:
+- tym precyzyjniej możesz policzyć wspomniane ilości i pojemności
+- tym mniejszych rezerw potrzebujesz (aby ograniczyć koszty)
+- tym lepiej możesz dobrać pojemności indywidualnych dysków (aby jeszcze bardziej ograniczyć koszty)
 
 
-Now, to go further, you need to:
+
+
 
 - have at least some initial estimations about interesting computers: how many in total, how many per building/segment/floor, where are Macs (especially new M1 models) vs Windows (vs Linux) etc. - the more precise the better
 - understand the [attack timing](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) (how long it will take to execute each phase: some phases depend on hardware brand and BIOS settings, while others on the amount of data to be exfiltrated, CPU/overall performance)
