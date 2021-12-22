@@ -177,8 +177,24 @@ Jeśli masz już wystarczająco dużo informacji o firmie, którą planujesz zaa
 
 ## Kilka porad na koniec
 
-Remember that attack has several phases, and some of them [differ between computer models](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) - understanding these phases and differences is crucial to choosing the most effective number of people involved into the attack:
+Pamiętaj że proces eksfiltracji komputera składa się z wielu faz, a poszczególne fazy [różnią się pomiędzy komputerami różnych marek](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera). Zrozumienie tych faz, choćby na bardzo ogólnym poziomie, jest niezbędne, aby dobrze wyznaczyć optymalną liczebność zespołu przeprowadzającego atak:
 
-- the more people you have, the more parallel attack streams you can run to finish everything sooner (and reduce risk)
-- on the other hand, each another person involved, increases the overall risk - so in general you should rather try to reduce the attack team, than to expand it
-- depending on various details, each attack operator reaches his maximum performance, having between 2-3 and 6-8 computers to handle at the same time
+- im więcej osób masz do pomocy, tym bardziej możesz zrównoleglić zadania i tym szybciej zakończyć atak
+- z drugiej strony, każda kolejna osoba to dodatkowe koszty i ryzyka:
+    - trzeba ją wyszkolić
+    - trzeba jej zapłacić (jeśli nie Ty, to np. Twój przełożony z budżetu jednostki lub innego)
+    - może zeznawać przeciwko Tobie, gdyby coś poszło nie tak
+    - rozproszenie wiedzy, bardziej skomplikowany plan, więcej zależności czasowych
+
+Dlatego też, co do zasady, **raczej powinieneś myśleć o zmniejszaniu zespołu, niż o jego powiększaniu**.
+
+Pamiętaj też, że w zależności od wielu różnych okoliczności, **przeciętny operator Funkcjonariusza osiąga maksymalną wydajność, obsługując jednoczesną eksfiltrację od 2-3 do 6-8 komputerów**. Na niektóre z tych okoliczności masz wpływ, na inne nie:
+
+- odległości do przejścia między pomieszczeniami, w których znajdują się kolejne komputery do eksfiltracji (kluczowe jest dobre opracowanie ścieżek w ramach planu całej operacji)
+- ilość przejść między strefami chronionymi (najlepszym rozwiązaniem jest zapewnienie wszystkim operatorom uniwersalnych kart dostępowych - jeśli nie będzie to możliwe, wówczas ponownie kluczowe jest dobre opracowanie ścieżek - w tym uwzględnienie toalet)
+- indywidualny poziom energiczności danego człowieka (można go nieco podnieść za pomocą napojów energetycznych - lepsze będą popularne ostatnio [koncentraty](https://sklep.sfd.pl/ALLNUTRITION_Red_Shock_Shot-opis35337.html), gdzie jedna fiolka odpowiada kilku puszkom zwykłego napoju, a jest znacznie mniej moczopędna)
+- poziom wyszkolenia (ogólna biegłość podstawowej obsługi komputera, oraz zrozumienie, jak poszczególne [etapy rozruchu komputera](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) się ze sobą zazębiają na kilku komputerach - im głębsze, tym efektywniej operator jest w stanie się przełączać między kilkoma komputerami fizycznie stojącymi obok siebie)
+- marki eksfiltrowanych komputerów i związane z nimi indywidualne problemy (np. sprzęt [Dell](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(Dell)) miewa inne problemy niż [MSI](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(MSI)))
+- system operacyjny
+- ilość i rozdrobnienie danych (ile GB/TB, w ilu osobnych plikach)
+- port (USB 3.x czy tylko 2.0)
