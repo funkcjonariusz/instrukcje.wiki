@@ -129,9 +129,9 @@ Piętro | Stanowisko/dział | Sprzęt | Spodziewana ilość danych | Ilość sta
 7 | Pracownik administracyjny | laptop Windows, wyglądający dość staro (USB) | Średnia | 2
 7 | Inżynier CAD | wysokiej klasy stacja robocza Windows, najprawdopodobniej z obsługą NVMe | Bardzo duża | 14
 
-And, to keep things simple, let's say that you have 10 hours for the operation. So don't worry about the time yet.
+Czyli 16 pracowników na 7. piętrze i 22 pracowników na 8. piętrze. Dla ułatwienia załóżmy, że mamy do dyspozycji równe 10 godzin.
 
-### Let's analyze the requirements
+### Przyjrzyjmy się dokładniej temu, co wiemy o pracownikach i komputerach
 
 Now, let's count the required capacities:
 
