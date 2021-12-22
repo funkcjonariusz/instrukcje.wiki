@@ -1,4 +1,4 @@
-                                                                                                                # Chciałbym zaatakować firmę X, która zatrudnia ok. 5000 pracowników. Od czego zacząć?
+# Chciałbym zaatakować firmę X, która zatrudnia ok. 5000 pracowników. Od czego zacząć?
 
 ## Kwestie prawne
 
