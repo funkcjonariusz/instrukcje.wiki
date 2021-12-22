@@ -169,11 +169,11 @@ Natomiast dla 7. piętra potrzebujesz:
 
 Przypomnijmy na koniec najważniejszą zasadę: **im bardziej precyzyjne informacje nt. atakowanej firmy zdobędziesz, tym mniej dysków będziesz musiał kupić jako rezerwę**.
 
-## Prawdziwy cel
+## Ostrzeżenie
 
 Jeśli masz już wystarczająco dużo informacji o firmie, którą planujesz zaatakować, z pomocą powyższych instrukcji powinieneś być w stanie podzielić ją w podobny sposób na miasta, budynki, piętra, działy itp., oraz określić zgrubne ilości komputerów. Jeśli nie jesteś w stanie tego zrobić, albo jeśli przekraczasz wspomnianą wyżej zasadę 200% rezerw, oznacza to, że najprawdopodobniej masz jednak zbyt mało informacji o tej firmie.
 
-**Ostrzeżenie: o ile zawsze możesz próbować przeprowadzić atak w pełni spontanicznie (zwłaszcza w Polsce, dzięki wyjątkowo sprzyjającemu prawu), o tyle niesie to za sobą bardzo duże ryzyko improwizacji (a w konsekwencji pozostawienia niepotrzebnych śladów), jak również osiągnięcia tylko niewielkiej części zakładanych celów. Ryzykujesz co najmniej odpowiedzialnością dyscyplinarną, więc zastanów się kilka razy, czy na pewno chcesz robić przeszukanie spontaniczne, bez szczegółowego planu działań.**
+**O ile zawsze możesz próbować przeprowadzić atak w pełni spontanicznie (zwłaszcza w Polsce, dzięki wyjątkowo sprzyjającemu prawu), o tyle niesie to za sobą bardzo duże ryzyko improwizacji (a w konsekwencji pozostawienia niepotrzebnych śladów), jak również osiągnięcia tylko niewielkiej części zakładanych celów. Ryzykujesz co najmniej odpowiedzialnością dyscyplinarną, więc zastanów się kilka razy, czy na pewno chcesz robić przeszukanie spontaniczne, bez szczegółowego planu działań.**
 
 ## Kilka porad na koniec
 
