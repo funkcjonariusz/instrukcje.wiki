@@ -92,6 +92,8 @@ Generalna zasada dotycząca wyliczania ilości i pojemności niezbędnych nośni
 - tym mniejszych rezerw dysków potrzebujesz (aby ograniczyć nadmiarowe koszty)
 - tym lepiej możesz dobrać pojemności indywidualnych dysków do konkretnych grup komputerów (aby jeszcze bardziej ograniczyć koszty)
 
+### Od czego zacząć?
+
 Zacznij od najważniejszych informacji nt. ilości komputerów:
 - ile jest ich łącznie? (jeśli nie znasz dokładnej liczby, zacznij od przyjęcia pewnych założeń, np. 4500 plus/minus 3%, a potem staraj się ten procent stopniowo zawężać, analizując różne fragmentaryczne informacje, jakie udało Ci się zdobyć)
 - ile per miasto, budynek, piętro, segment chroniony itp.?
@@ -100,21 +102,21 @@ Zacznij od najważniejszych informacji nt. ilości komputerów:
    - ze złączem Thunderbolt 3/4 (nie tylko Maców!)
    - komputerów bardzo starych (sprzed 2012 i/lub z 1GB RAM lub mniej)
    - komputerów ultraenergooszczędnych (z procesorami Intel Atom, VIA i podobnymi)
-- ile z ilością danych dużo większą od średniej (programiści, graficy, marketing, produkcja filmów itp.)
+- ile z ilością danych dużo większą od średniej (programiści, graficy, marketing, produkcja filmów, obróbka jakichś specjalistycznych danych itp.)
 
-Gdy rozpiszesz zgrubne ilości, kolejnym krokiem jest przygotowanie roboczej mapy siedziby. Na tym etapie nie musi to być mapa jakiejś szczególnej jakości - chodzi w niej tylko o dwie rzeczy:
+Gdy rozpiszesz zgrubne ilości, kolejnym krokiem będzie przygotowanie roboczej mapy siedziby. Na tym etapie nie musi to być mapa jakiejś szczególnej jakości - chodzi w niej tylko o dwie rzeczy:
 
 1. Odwzorowanie podziału siedziby na strefy chronione i poszczególne pokoje, do których wstęp jest chroniony kartami dostępowymi - nawet mając uprawnienia policyjne i prowadząc przeszukanie, taka ochrona dostępu najprawdopodobniej będzie spowalniać pracę całej ekipy. Stąd bardzo dobrym pomysłem jest takie zaplanowanie ścieżek i kolejności prac, aby poszczególni operatorzy poruszali się przede wszystkim **wewnątrz jednej strefy chronionej** - a do następnej przechodzili po zakończeniu prac nad wcześniejszą (zminimalizuje to straty czasu).
 
 2. Naniesienie powyższych informacji o ilościach (tych, które udało się zebrać) na powyższy podział na strefy chronione.
 
-Jeśli masz zebranych wystarczająco dużo informacji nt. atakowanej firmy, już na tym etapie powinieneś mieć zgrubną wizję ilości potrzebnego sprzętu, czasu i zgrunego  - tyle że teraz. 
+Jeśli zebrałeś wystarczająco dużo informacji nt. atakowanej firmy, już na tym etapie powinieneś mieć zgrubną wizję ilości potrzebnego sprzętu, czasu i wielkości potrzebnej ekipy. Zanim przejdziesz dalej, zrób prosty eksperyment: pomnóż ilość sprzętu i wielkość ekipy przez 3. Jeśli zestawisz wynik tego mnożenia z publiczną wiedzą o firmie - czy **zdroworozsądkowo** te liczby są już na tyle duże, że na 100% nie zabraknie zasobów?
 
+Jeśli tak - czyli jeśli rezerwa 200% od zakładanych parametrów jest zdroworozsądkowo wystarczająca, oznacza to, że idziesz w dobrym kierunku i możesz przejść dalej. Jeśli nie - oznacza to, że wiedza o firmie, jaką dotychczas zebrałeś, jest zbyt fragmentaryczna i chaotyczna, a co za tym idzie, wszelkie kolejne obliczenia będą obarczone coraz większym błędem. W takiej sytuacji wróć do fazy zbierania informacji o firmie.
 
+Zanim przejdziesz dalej, warto jest jeszcze raz rozpisać roboczą mapę siedziby - ale tym razem w Excelu (albo innym narzędziu, które umożliwi Ci szybkie nanoszenie różnych poprawek bez stopniowej utraty widoczności).
 
-At this stage, it's useful to make a detailed capacity plan - its form (Excel list, graphical floor projection etc.) is not important, as it's only for you. The goal is to allow you to quickly update computer types and quantities per location.
-
-### Example input data
+### Przykładowa firma
 
 For example, let's count the required capacity for a part of fictional company, for 2 example floors:
 
