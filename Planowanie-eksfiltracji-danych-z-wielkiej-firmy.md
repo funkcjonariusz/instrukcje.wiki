@@ -118,16 +118,16 @@ Zanim przejdziesz dalej, warto jest jeszcze raz rozpisać roboczą mapę siedzib
 
 ### Przykładowa firma
 
-For example, let's count the required capacity for a part of fictional company, for 2 example floors:
+Przyjrzyjmy się 2 przykładowym piętrom siedziby fikcyjnej firmy - na ich podstawie niżej zrobimy przykładowe obliczenia:
 
-Floor | Position | Hardware | Expected amount of data | Quantity
+Piętro | Stanowisko/dział | Sprzęt | Spodziewana ilość danych | Ilość stanowisk
 --- | --- | --- | --- | ---
-8 | HR Department reception | Windows laptop (unknown, so USB) | Low to moderate | 2
-8 | HR/Recruitment Specialist | Macbook Air, year unknown (again USB) | Moderate | 11
-8 | Payroll Specialist | Macbook Pro, Space Gray (probably models with Thunderbolt 3) | Moderate | 8
-8 | HR Director | Macbook Pro, newest M1 model (with Thunderbolt 3) | Moderate/high | 1
-7 | Administration Specialist | Windows laptop, looking quite old (USB) | Moderate | 2
-7 | CAD Engineer | Windows high-performance workstation, most probably NVMe-compatible | Very high | 14
+8 | Dział HR/recepcja | laptop Windows (nieznany model, USB) | Mała do średniej | 2
+8 | Dział HR/rekruter | Macbook Air, rok nieznany (ponownie USB) | Średnia | 11
+8 | Dział HR/specjalista ds. wynagrodzeń | Macbook Pro, kolor Space Gray (co wskazuje na modele z Thunderbolt 3) | Średnia | 8
+8 | Dyrektor HR | Macbook Pro, najnowszy model M1 (Thunderbolt 3) | Średnia/nieco powyżej | 1
+7 | Pracownik administracyjny | laptop Windows, wyglądający dość staro (USB) | Średnia | 2
+7 | Inżynier CAD | wysokiej klasy stacja robocza Windows, najprawdopodobniej z obsługą NVMe | Bardzo duża | 14
 
 And, to keep things simple, let's say that you have 10 hours for the operation. So don't worry about the time yet.
 
