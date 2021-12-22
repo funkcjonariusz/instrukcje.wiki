@@ -78,32 +78,33 @@ Z tego ostatniego powodu, każdy dysk (w ramach jednego ataku) powinien być uni
 
 Nie powinieneś też w żaden sposób tych dysków oznaczać - każda etykieta, nawet najprostsza, może potencjalnie zostać użyta przez przeciwnika (np. prawników atakowanej firmy) do połączenia ze sobą faktów. Każde urządzenie użyte do ataku powinno wyglądać tak generycznie, jak to tylko możliwe: żadnej personalizacji, instrukcji, numerów itp.
 
-## Jak obliczyć ilość i pojemność dysków potrzebnych do ataku?
+## Liczenie ilości i pojemności dysków potrzebnych do ataku
 
 Jednym z najważniejszych "parametrów" skutecznego ataku jest poziom zrównoleglenia prac - czyli tego, ile komputerów jest eksfiltrowanych jednocześnie. Z tego też powodu, do większości ataków nie będziesz potrzebował dysków o pojemności 2TB, czy nawet większej. Lepiej mieć **więcej mniejszych** dysków, niż **mniej większych**:
 
 - im więcej dysków, tym szybszy atak (więcej komputerów można eksfiltrować jednocześnie)
-- im mniejsze dyski i mniej komputerów eksfiltrowanych na jeden dysk, tym mniejszy koszt utraty takiego nośnika (zagubienia, odebrania przy przeszukaniu itp.)
+- im mniejsze dyski i mniej komputerów eksfiltrowanych na jeden dysk, tym mniejsze straty wynikające z utraty takiego nośnika (awarii, zagubienia, odebrania przy przeszukaniu itd.)
 - dyski SSD są mimo wszystko drogie, a ceny największych modeli (2TB, 4TB) rosną nieliniowo
-- zgodnie z powyższą tabelą kombinacji typów dysków i architektur sprzętowych, będziesz potrzebował od 3 do 5 różnych konfiguracji Funkcjonariusza, z czego główna konfiguracja pozwoli obsłużyć 80-95% komputerów, a cała reszta ma obsłużyć mniej lub bardziej nieliczne wyjątki - marnotrawstwem byłoby przeznaczanie na pozostałe konfiguracje dysków o pojemnościach 500GB, ew. w skrajnych przypadkach 1TB
+- zgodnie z powyższą [tabelą kombinacji typów dysków i architektur sprzętowych](#wybierz-w%C5%82a%C5%9Bciwy-sprz%C4%99t), będziesz potrzebował od 3 do 5 różnych konfiguracji Funkcjonariusza, z czego główna konfiguracja statystycznie powinna pozwolić obsłużyć 80-95% komputerów, a cała reszta ma obsłużyć mniej lub bardziej nieliczne wyjątki - marnotrawstwem byłoby przeznaczanie na pozostałe konfiguracje dysków o pojemnościach 500GB, ew. w skrajnych przypadkach 1TB
 
 Generalna zasada dotycząca wyliczania ilości i pojemności niezbędnych nośników jest prosta: im bardziej szczegółową wiedzę o firmie i jej poszczególnych działach posiadasz:
-- tym precyzyjniej możesz policzyć wspomniane ilości i pojemności
-- tym mniejszych rezerw potrzebujesz (aby ograniczyć koszty)
-- tym lepiej możesz dobrać pojemności indywidualnych dysków (aby jeszcze bardziej ograniczyć koszty)
+- tym precyzyjniej możesz policzyć potrzebne dyski i ich pojemności
+- tym mniejszych rezerw dysków potrzebujesz (aby ograniczyć nadmiarowe koszty)
+- tym lepiej możesz dobrać pojemności indywidualnych dysków do konkretnych grup komputerów (aby jeszcze bardziej ograniczyć koszty)
 
-Zacznij od najważniejszych informacji nt. "interesujących" komputerów:
-- ile jest ich łącznie?
+Zacznij od najważniejszych informacji nt. ilości komputerów:
+- ile jest ich łącznie? (jeśli nie znasz dokładnej liczby, zacznij od przyjęcia pewnych założeń, np. 4500 plus/minus 3%, a potem staraj się ten procent stopniowo zawężać, analizując różne fragmentaryczne informacje, jakie udało Ci się zdobyć)
 - ile per miasto, budynek, piętro, segment chroniony itp.?
-- ile niestandardowego sprzętu:
+- ile niestandardowego sprzętu (wymagającego obsługi przez konfiguracje inne niż podstawowa):
    - Maców (w szczególności modeli M1)
-   - ze złączem Thunderbolt 3/4
-   - komputerów bardzo starych (sprzed 2012)
-- ile z dużą ilością danych (programiści, graficy, marketing, produkcja filmów itp.)
+   - ze złączem Thunderbolt 3/4 (nie tylko Maców!)
+   - komputerów bardzo starych (sprzed 2012 i/lub z 1GB RAM lub mniej)
+   - komputerów ultraenergooszczędnych (z procesorami Intel Atom, VIA i podobnymi)
+- ile z ilością danych dużo większą od średniej (programiści, graficy, marketing, produkcja filmów itp.)
 
 Gdy rozpiszesz zgrubne ilości, kolejnym krokiem jest przygotowanie roboczej mapy siedziby. Na tym etapie nie musi to być mapa jakiejś szczególnej jakości - chodzi w niej tylko o dwie rzeczy:
 
-1. Podział siedziby na strefy i pokoje, do których wstęp jest chroniony kartami dostępowymi - nawet mając uprawnienia policyjne i prowadząc przeszukanie, taka ochrona dostępu najprawdopodobniej będzie spowalniać pracę całej ekipy. Stąd bardzo dobrym pomysłem jest takie zaplanowanie ścieżek i kolejności prac, aby poszczególni operatorzy poruszali się przede wszystkim **wewnątrz jednej strefy chronionej** - a do następnej przechodzili po zakończeniu prac nad wcześniejszą.
+1. Odwzorowanie podziału siedziby na strefy chronione i poszczególne pokoje, do których wstęp jest chroniony kartami dostępowymi - nawet mając uprawnienia policyjne i prowadząc przeszukanie, taka ochrona dostępu najprawdopodobniej będzie spowalniać pracę całej ekipy. Stąd bardzo dobrym pomysłem jest takie zaplanowanie ścieżek i kolejności prac, aby poszczególni operatorzy poruszali się przede wszystkim **wewnątrz jednej strefy chronionej** - a do następnej przechodzili po zakończeniu prac nad wcześniejszą (zminimalizuje to straty czasu).
 
 2. Naniesienie powyższych informacji o ilościach (tych, które udało się zebrać) na powyższy podział na strefy chronione.
 
