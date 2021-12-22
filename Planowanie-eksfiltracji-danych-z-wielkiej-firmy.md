@@ -1,4 +1,4 @@
-# Chciałbym zaatakować firmę X, która zatrudnia ok. 5000 pracowników. Od czego zacząć?
+                                                                                                                # Chciałbym zaatakować firmę X, która zatrudnia ok. 5000 pracowników. Od czego zacząć?
 
 ## Kwestie prawne
 
@@ -92,12 +92,24 @@ Generalna zasada dotycząca wyliczania ilości i pojemności niezbędnych nośni
 - tym mniejszych rezerw potrzebujesz (aby ograniczyć koszty)
 - tym lepiej możesz dobrać pojemności indywidualnych dysków (aby jeszcze bardziej ograniczyć koszty)
 
+Zacznij od najważniejszych informacji nt. "interesujących" komputerów:
+- ile jest ich łącznie?
+- ile per miasto, budynek, piętro, segment chroniony itp.?
+- ile niestandardowego sprzętu:
+   - Maców (w szczególności modeli M1)
+   - ze złączem Thunderbolt 3/4
+   - komputerów bardzo starych (sprzed 2012)
+- ile z dużą ilością danych (programiści, graficy, marketing, produkcja filmów itp.)
+
+Gdy rozpiszesz zgrubne ilości, kolejnym krokiem jest przygotowanie roboczej mapy siedziby. Na tym etapie nie musi to być mapa jakiejś szczególnej jakości - chodzi w niej tylko o dwie rzeczy:
+
+1. Podział siedziby na strefy i pokoje, do których wstęp jest chroniony kartami dostępowymi - nawet mając uprawnienia policyjne i prowadząc przeszukanie, taka ochrona dostępu najprawdopodobniej będzie spowalniać pracę całej ekipy. Stąd bardzo dobrym pomysłem jest takie zaplanowanie ścieżek i kolejności prac, aby poszczególni operatorzy poruszali się przede wszystkim **wewnątrz jednej strefy chronionej** - a do następnej przechodzili po zakończeniu prac nad wcześniejszą.
+
+2. Naniesienie powyższych informacji o ilościach (tych, które udało się zebrać) na powyższy podział na strefy chronione.
+
+Jeśli masz zebranych wystarczająco dużo informacji nt. atakowanej firmy, już na tym etapie powinieneś mieć zgrubną wizję ilości potrzebnego sprzętu, czasu i zgrunego  - tyle że teraz. 
 
 
-
-
-- have at least some initial estimations about interesting computers: how many in total, how many per building/segment/floor, where are Macs (especially new M1 models) vs Windows (vs Linux) etc. - the more precise the better
-- understand the [attack timing](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) (how long it will take to execute each phase: some phases depend on hardware brand and BIOS settings, while others on the amount of data to be exfiltrated, CPU/overall performance)
 
 At this stage, it's useful to make a detailed capacity plan - its form (Excel list, graphical floor projection etc.) is not important, as it's only for you. The goal is to allow you to quickly update computer types and quantities per location.
 
