@@ -133,30 +133,29 @@ Czyli 16 pracowników na 7. piętrze i 22 pracowników na 8. piętrze. Dla ułat
 
 ### Przyjrzyjmy się dokładniej temu, co wiemy o pracownikach i komputerach
 
-Now, let's count the required capacities:
+Zacznijmy liczyć to, co mamy w tabelce:
 
-1. On 8th floor, you have:
+1. Na 8. piętrze mamy:
+- 19 Windowsów/Maców z możliwością eksfiltracji przez port USB, z ilością danych małą do średniej (gdzie cały atak włącznie z [uruchamianiem}(https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) powinien trwać poniżej 10 minut)
+- 1 Mac M1 ze złączem Thunderbolt 3, ilością danych trochę powyżej średniej (jednak na komputerze z procesorem M1 i złączem Thunderbolt 3 atak powinien trwać bardzo krótko, dla ułatwienia przyjmijmy jednak, że również "poniżej 10 minut")
 
-- 19 Windows/Mac laptops that can be exfiltrated using USB port, with low to moderate expected amount of data (where typical attack should take below 10 minutes per computer)
-- 1 Mac M1 with Thunderbolt 3 with moderate/high expected amount of data (where typical attack, due to Thunderbolt speed also should take below 10 minutes)
+2. Na 7. piętrze mamy:
+- 2 stare laptopy (możliwe że 32-bitowe) do eksfiltracji przez port USB (możliwe że 2.0), ze średnią ilością danych (atak w skrajnych przypadkach może potrwać nawet 15-20 minut)
+- 14 szybkich komputerów wspierających NVMe (załóżmy że udało się pozyskać ich dokładne modele i to potwierdzić), ale z setkami gigabajtów istotnych danych (gdzie atak nawet z użyciem dysków NVMe może potrwać od 0.5 do 1.5 godziny per komputer)
 
-2. On 7th floor, you have:
+### Obliczenia
 
-- 2 old Windows laptops that can be exfiltrated using USB port, with moderate expected amount of data (where typical attack should take below 20 minutes per computer)
-- 14 high-performance workstations with NVMe support (assuming that you managed to verify exact models), with hundreds of gigabytes of expected data per computer (where typical attack even with NVMe drive should take between 0.5 and 1.5 hours per computers)
+Zacznijmy od prostego faktu: pojedynczy dysk 2TB podzielony przez 20 daje średnią pojemność 100GB na eksfiltrowany komputer.
 
-### Final calculations
+Więc dla 8. piętra potrzebujesz:
+- 19 * USB, 64-bity, do 100GB - wszystko to się zmieści na jednym dysku 2TB
+- 1 * Thunderbolt, ARM64, do 200GB (typowy dysk wewnęrzny w Macach z procesorami M1 to 256 lub 512GB) - tu wystarczy jedna sztuka Samsung Portable SSD X5 Thunderbolt 3 500GB
 
-Let's start from the fact: a single 2 TB drive divided into 20 gives 100 GB average capacity for 20 computers.
+Natomiast jak już zostało [wspomniane wcześniej](#liczenie-ilo%C5%9Bci-i-pojemno%C5%9Bci-dysk%C3%B3w-potrzebnych-do-ataku), lepiej mieć więcej mniejszych dysków, niż mniej większych - np. 4 dyski po 500GB
 
-So, for 8th floor you need:
+Natomiast dla 7. piętra potrzebujesz:
 
-- 19 * 64-bit USB drives with no special capacity requirements - this can all fit on a single 2 TB drive
-- 1 * ARM64 Thunderbolt drive with moderate/high requirements - typical storage in 2020 M1 Macs is up to 512 GB, so a single Samsung Portable SSD X5 Thunderbolt 3 500 GB will be enough
 
-However it still would be good to parallelize exfiltration from these 19 laptops, just to reduce risk - eg. to 4 drives, 500 GB each.
-
-And for 7th floor you need:
 
 - 1 64-bit USB drive without special capacity requirements (500 GB should be enough) to exfiltrate first 2 laptops
 - 1 32-bit USB drive, just in case these laptops have problems with [64-bit Kali Linux](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(uniwersalne)) (especially if these are [Dell](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(Dell)) laptops)
