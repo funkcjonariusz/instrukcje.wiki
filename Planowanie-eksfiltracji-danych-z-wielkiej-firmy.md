@@ -145,40 +145,37 @@ Zacznijmy liczyć to, co mamy w tabelce:
 
 ### Obliczenia
 
-Zacznijmy od prostego faktu: pojedynczy dysk 2TB podzielony przez 20 daje średnią pojemność 100GB na eksfiltrowany komputer.
+Zacznijmy od prostego faktu: pojedynczy dysk 2TB podzielony przez 20 daje średni przydział pojemności 100GB na eksfiltrowany komputer.
 
 Więc dla 8. piętra potrzebujesz:
-- 19 * USB, 64-bity, do 100GB - wszystko to się zmieści na jednym dysku 2TB
-- 1 * Thunderbolt, ARM64, do 200GB (typowy dysk wewnęrzny w Macach z procesorami M1 to 256 lub 512GB) - tu wystarczy jedna sztuka Samsung Portable SSD X5 Thunderbolt 3 500GB
+- 19 dysków USB, 64 bity, przydział pojemności do 100GB - wszystko to się zmieści na jednym dysku 2TB
+- 1 dysku Thunderbolt, ARM64, przydział pojemności do 200GB (typowy dysk wewnęrzny w Macach z procesorami M1 to 256 lub 512GB) - tu wystarczy jedna sztuka Samsung Portable SSD X5 Thunderbolt 3 500GB
 
 Natomiast jak już zostało [wspomniane wcześniej](#liczenie-ilo%C5%9Bci-i-pojemno%C5%9Bci-dysk%C3%B3w-potrzebnych-do-ataku), lepiej mieć więcej mniejszych dysków, niż mniej większych - np. 4 dyski po 500GB
 
 Natomiast dla 7. piętra potrzebujesz:
+- 1 dysku USB, 64 bity, bez konkretnych wymagań (500GB powinno w zupełności wystarczyć) - na oba laptopy pracowników administracyjnych
+- 1 dysku USB, 32 bity, na wypadek gdyby te laptopy były [32-bitowe](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Pytania-techniczne#powinienem-wybra%C4%87-32-bitow%C4%85-czy-64-bitow%C4%85-wersj%C4%99-kali-linuxa) albo miały [problemy](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(Dell)) z 64-bitowym Kali Linuxem
+- 14 dysków NVMe, 64 bity, pojemność 1TB każdy - a ze względu na ograniczenia czasowe (maksymalnie 10 godzin), niezbędny jest podział prac na przynajmniej dwie osoby - co daje:
+    - 7 dysków NVMe, 64 bity, pojemność 2TB każdy - każdy dysk ma obsłużyć po 2 komputery (jeden operator powinien eksfiltrować jednocześnie nie więcej niż 5-8 komputerów, niezależnie od długości ataku na każdym z nich)
+    - 2 dyski USB, 64 bity, pojemność 2TB każdy - na wypadek, gdyby któraś z płyt głównych nie chciała współpracować z dyskami NVMe (aby móc przerzucić dane za pomocą tych dysków, po jednym na operatora, na docelowe NVMe)
 
+### Niezbędne dyski i ich pojemności
 
+- 6 * USB 500GB
+- 2 * USB 2TB
+- 7 * NVMe 2TB
+- 1 * Thunderbolt 500GB
 
-- 1 64-bit USB drive without special capacity requirements (500 GB should be enough) to exfiltrate first 2 laptops
-- 1 32-bit USB drive, just in case these laptops have problems with [64-bit Kali Linux](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(uniwersalne)) (especially if these are [Dell](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(Dell)) laptops)
-- 14 * 64-bit NVMe drives, at least 1 TB each - and this part needs to parallelized, so the recommended quantity would be:
-    - 7 * NVMe 2 TB - so each drive will handle 2 computers (5-8 drives per involved attack operator is usually maximum number, that 1 person is able to effectively handle - there is no point in giving 14 drives to a single person)
-    - 2 * USB 2 TB - just for sure, if something fails with NVMe (compatibility issues between particular motherboards and particular SSD controllers), to have additional space for the most important data
+Przypomnijmy na koniec najważniejszą zasadę: **im bardziej precyzyjne informacje nt. atakowanej firmy zdobędziesz, tym mniej dysków będziesz musiał kupić jako rezerwę**.
 
-### Required drives and their capacities
+## Prawdziwy cel
 
-- 6 * USB 500 GB
-- 2 * USB 2 TB
-- 7 * NVMe 2 TB
-- 1 * Thunderbolt 500 GB
+Jeśli masz już wystarczająco dużo informacji o firmie, którą planujesz zaatakować, z pomocą powyższych instrukcji powinieneś być w stanie podzielić ją w podobny sposób na miasta, budynki, piętra, działy itp., oraz określić zgrubne ilości komputerów. Jeśli nie jesteś w stanie tego zrobić, albo jeśli przekraczasz wspomnianą wyżej zasadę 200% rezerw, oznacza to, że najprawdopodobniej masz jednak zbyt mało informacji o tej firmie.
 
-**The rule of thumb: the more precise information you gather during early preparation stage, the less capacity overhead you need to buy.**
+**Ostrzeżenie: o ile zawsze możesz próbować przeprowadzić atak w pełni spontanicznie (zwłaszcza w Polsce, dzięki wyjątkowo sprzyjającemu prawu), o tyle niesie to za sobą bardzo duże ryzyko improwizacji (a w konsekwencji pozostawienia niepotrzebnych śladów), jak również osiągnięcia tylko niewielkiej części zakładanych celów. Ryzykujesz co najmniej odpowiedzialnością dyscyplinarną, więc zastanów się kilka razy, czy na pewno chcesz robić przeszukanie spontaniczne, bez szczegółowego planu działań.**
 
-## The real target
-
-You should be able to split your target company in similar way, into buildings, floors, departments, and amounts/types of interesting computers within each of them. If you can't plan something similar to the above example, it means that you don't have enough information about your target.
-
-**Warning: trying to execute such attack despite not having all required information, carries a very high risk of the required improvisation (eg. risk of leaving unnecesary traces). Think twice before going this way.**
-
-## Final advices regarding performance
+## Kilka porad na koniec
 
 Remember that attack has several phases, and some of them [differ between computer models](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) - understanding these phases and differences is crucial to choosing the most effective number of people involved into the attack:
 
