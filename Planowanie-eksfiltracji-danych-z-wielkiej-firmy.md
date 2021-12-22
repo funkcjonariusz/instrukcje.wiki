@@ -195,6 +195,6 @@ Pamiętaj też, że w zależności od wielu różnych okoliczności, **przecięt
 - indywidualny poziom energiczności danego człowieka (można go nieco podnieść za pomocą napojów energetycznych - lepsze będą popularne ostatnio [koncentraty](https://sklep.sfd.pl/ALLNUTRITION_Red_Shock_Shot-opis35337.html), gdzie jedna fiolka odpowiada kilku puszkom zwykłego napoju, a jest znacznie mniej moczopędna)
 - poziom wyszkolenia (ogólna biegłość podstawowej obsługi komputera, oraz zrozumienie, jak poszczególne [etapy rozruchu komputera](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) się ze sobą zazębiają na kilku komputerach - im głębsze, tym efektywniej operator jest w stanie się przełączać między kilkoma komputerami fizycznie stojącymi obok siebie)
 - marki eksfiltrowanych komputerów i związane z nimi indywidualne problemy (np. sprzęt [Dell](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(Dell)) może potencjalnie sprawiać inne problemy niż [MSI](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(MSI)), [Lenovo](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(Lenovo)) czy [Apple](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(Apple)))
-- system operacyjny
 - ilość i rozdrobnienie danych (ile GB/TB, w ilu osobnych plikach)
+- ogólna wydajność komputera
 - port (USB 3.x czy tylko 2.0)
