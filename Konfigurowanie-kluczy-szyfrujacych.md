@@ -61,10 +61,10 @@ Zanim odkupisz od pracownika (czy kogokolwiek innego) bazę kluczy odzyskiwania 
 1. **Czy te hasła/klucze pasują do którejś z [metod szyfrowania](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow#wspierane-typy-partycji-i-systemy-plik%C3%B3w) obsługiwanych przez Funkcjonariusza?** Jeśli nie, będą bezużyteczne, albo w najlepszym wypadku ich obsługę trzeba będzie samodzielnie zaimplementować.
 
 2. **Jak te hasła/klucze wyglądają?** I czy są to same hasła, czy też są powiązane z innymi danymi? A jeśli tak, jakimi? Przede wszystkim:
-- czy wyglądają jak klucze odzyskiwania Bitlockera lub Apple FileVault?
-- czy wyglądają jak hasła tworzone przez samych użytkowników? jeśli tak, to czy dostrzegasz w nich jakieś schematy?
-- czy wyglądają jako kody PIN? (np. `1234`, `123456`)
-- czy są do nich jakoś przypisane jakieś nazwy plików, numery seryjne czegokolwiek, albo jakieś inne dane? jeśli tak, to czy te dodatkowe dane zawierają coś, co wygląda na numer seryjny dysku twardego?
+   - czy wyglądają jak klucze odzyskiwania Bitlockera lub Apple FileVault?
+   - czy wyglądają jak hasła tworzone przez samych użytkowników? jeśli tak, to czy dostrzegasz w nich jakieś schematy?
+   - czy wyglądają jako kody PIN? (np. `1234`, `123456`)
+   - czy są do nich jakoś przypisane jakieś nazwy plików, numery seryjne czegokolwiek, albo jakieś inne dane? jeśli tak, to czy te dodatkowe dane zawierają coś, co wygląda na numer seryjny dysku twardego?
 
 Pamiętaj że numery seryjne dysków twardych różnych producentów mają bardzo różną formę, np.:
 
@@ -132,11 +132,10 @@ Natomiast w przypadku pozostałych (nieskojarzonych) kluczy:
 1. Przyjrzyj się im i podziel je na klucze odzyskiwania do Bitlockera i Apple FileVault, oraz hasła LUKS, VeraCrypt i [inne wg tego opisu](#jak-rozpozna%C4%87-typ-klucza-szyfruj%C4%85cego). Poszczególne grupy kluczy zapisuj w osobnych plikach.
 
 2. Przyjrzyj się przykładowym repozytoriom konfiguracyjnym. Następnie na ich podstawie, dla poszczególnych grup kluczy utwórz prywatne repozytoria zawierające pliki o nazwach:
-
-- [`bitlocker.keys`](https://github.com/drivebadger/keys-bitlocker-demo)
-- [`filevault.keys`](https://github.com/drivebadger/keys-filevault-demo)
-- [`veracrypt.keys`](https://github.com/drivebadger/keys-veracrypt-demo)
-- [`luks.keys`](https://github.com/drivebadger/keys-luks-demo)
+   - [`bitlocker.keys`](https://github.com/drivebadger/keys-bitlocker-demo)
+   - [`filevault.keys`](https://github.com/drivebadger/keys-filevault-demo)
+   - [`veracrypt.keys`](https://github.com/drivebadger/keys-veracrypt-demo)
+   - [`luks.keys`](https://github.com/drivebadger/keys-luks-demo)
 
 3. Przemyśl, które grupy kluczy można ze sobą bezpiecznie połączyć (tj. tak aby obniżyć koszty zakupu dysków, ale nie wydłużać niepotrzebnie procesu skanowania haseł).
 
