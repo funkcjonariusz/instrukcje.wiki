@@ -91,5 +91,5 @@ Po co nam takie informacje? W przypadku sprzętu sieciowego i urządzeń NAS, w 
 
 Przy czym podkładanie rozwiązań sprzętowych wprowadza sporą komplikację – trzeba bowiem:
 
-- albo je jakoś odebrać w niedalekiej przyszłości (co wiąże się z kolejną wizytą w biurze – gdzie atak mógł zostać w międzyczasie wykryty i została wdrożona cicha obserwacja gości – a wówczas sama siła legitymacji może okazać się niewystarczająca)
+- albo je jakoś odebrać w niedalekiej przyszłości (co wiąże się z kolejną wizytą w biurze – gdzie atak mógł zostać w międzyczasie wykryty i została wdrożona cicha obserwacja gości – a wówczas sama siła legitymacji [może okazać się niewystarczająca](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna))
 - albo je tam zostawić na zawsze (co pomijając sam koszt tych urządzeń, prowadzi do tego, że wcześniej czy później zostaną znalezione i rozpoznane jako biorące udział w **jakimś** ataku – i nawet jeśli po czasie ciężko go będzie skojarzyć z nami, to na urządzeniu mogą zostać np. ślady biologiczne)
