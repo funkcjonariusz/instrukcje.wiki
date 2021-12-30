@@ -12,7 +12,7 @@ Lista ta oczywiście nie wyczerpuje tematu – natomiast wymienione wyżej czynn
 
 ## Polityka czystego biurka i ekranu – cóż to takiego?
 
-Polityka czystego biurka i ekranu potrafi w ekstremalnych sytuacjach rozrosnąć się do kilkunastu stron szczegółowych zasad, jak postępować z jakimi dokumentami. Generalnie jednak zasada czystego biurka sprowadza się do tego, że **na biurku nie powinny zalegać żadne niepotrzebne do bieżącej pracy dokumenty** – bo te mogą zawierać [wrażliwe dane](Co-wartosciowego-mozna-znalezc-w-typowym-biurze?), które przez przypadek mógłby dostrzec klient, sprzątaczka, czy inna osoba odwiedzająca biuro.
+Polityka czystego biurka i ekranu potrafi w ekstremalnych sytuacjach rozrosnąć się do kilkunastu stron szczegółowych zasad, jak postępować z jakimi dokumentami. Generalnie jednak zasada czystego biurka sprowadza się do tego, że **na biurku nie powinny zalegać żadne niepotrzebne do bieżącej pracy dokumenty** – bo te mogą zawierać [wrażliwe dane](Co-wartosciowego-mozna-znalezc-w-typowym-biurze%3F), które przez przypadek mógłby dostrzec klient, sprzątaczka, czy inna osoba odwiedzająca biuro.
 
 Szczegółowe wytyczne mogą być różne:
 
@@ -44,7 +44,7 @@ Najczęściej stosuje się następujące standardy (i zarazem narzędzia) do szy
 - **Linux** – [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS)) (do szyfrowania dysków), eCryptfs (do szyfrowania katalogów domowych)
 - **Mac OS** – [Apple FileVault](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(FileVault))
 
-Z [tego poradnika](Konfigurowanie-kluczy-szyfrujacych) dowiesz się, jak sobie radzić z zaszyfrowanymi dyskami – bo jak najbardziej są do tego narzędzia. Niestety – narzędzia narzędziami, ale przede wszystkim potrzebne będą [klucze szyfrujące, hasła i PIN-y](Co-wartosciowego-mozna-znalezc-w-typowym-biurze?).
+Z [tego poradnika](Konfigurowanie-kluczy-szyfrujacych) dowiesz się, jak sobie radzić z zaszyfrowanymi dyskami – bo jak najbardziej są do tego narzędzia. Niestety – narzędzia narzędziami, ale przede wszystkim potrzebne będą [klucze szyfrujące, hasła i PIN-y](Co-wartosciowego-mozna-znalezc-w-typowym-biurze%3F).
 
 ## DLP, EDR, SIEM – co to za dziwne skróty?
 
