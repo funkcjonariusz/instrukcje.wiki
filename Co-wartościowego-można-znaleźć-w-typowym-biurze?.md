@@ -70,6 +70,7 @@ Po co nam takie informacje? W przypadku sprzętu sieciowego i urządzeń NAS, w 
 - nośniki danych – płyty, karty pamięci (SD, MicroSD i kilkanaście innych formatów)
 - [karty SIM](https://payload.pl/klonowanie-kart-sim/)
 - karty magnetyczne
+- klucze U2F (Yubikey, Google Titan itp. - nie można ich wprawdzie skopiować, ale przy dobrej organizacji ataku, można użyć ich na miejscu)
 - dokumenty w formie papierowej
 - karteczki z notatkami, numerami, PIN-ami, hasłami itp.
 - przedmioty osobiste – zdjęcia, ramki, okładki, breloki do kluczy, drobne zabawki itp.
