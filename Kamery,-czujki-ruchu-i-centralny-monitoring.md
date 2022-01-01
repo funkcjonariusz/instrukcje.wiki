@@ -109,7 +109,7 @@ Jak to sprawdzić? Rejestry zabytków (prowadzone osobno w poszczególnych wojew
 
 Kancelaria tajna to w praktyce rodzaj "firmy w firmie", w której odbywa się operowanie na dokumentach tajnych w rozumieniu Ustawy o ochronie informacji niejawnych.
 
-Problem z kancelariami tajnymi polega na tym, że są one [bardzo dobrze zabezpieczone i kontrolowane przez ABW](https://bip.abw.gov.pl/bip/informacje-niejawne-1/nadzor-nad-systemem-oc/bezpieczenstwo-fizyczn/150,Kancelarie-tajne-Bezpieczenstwo-fizyczne.html), a środki ochrony wykraczają poza samą kancelarię. Oznacza to w praktyce tyle, że **atakowanie biura, w którym mieści się kancelaria tajna – nawet należąca do zupełnie innej firmy – jest obarczone dużo większym ryzykiem przypadkowego zdemaskowania** (np. poprzez zwrócenie uwagi na wszelkie nietypowe zachowania podczas rekonesansu, czy zdalne wykrycie obecności sprzętu do skanowania sieci radiowych).
+Problem z kancelariami tajnymi polega na tym, że są one [bardzo dobrze zabezpieczone i kontrolowane przez ABW](https://bip.abw.gov.pl/bip/informacje-niejawne-1/nadzor-nad-systemem-oc/bezpieczenstwo-fizyczn/150,Kancelarie-tajne-Bezpieczenstwo-fizyczne.html), a środki ochrony wykraczają poza samą kancelarię. Oznacza to w praktyce tyle, że **atakowanie biura, w którym mieści się kancelaria tajna – nawet należąca do zupełnie innego podmiotu – jest obarczone dużo większym ryzykiem przypadkowego zdemaskowania** (np. poprzez zwrócenie uwagi na wszelkie nietypowe zachowania podczas rekonesansu, czy zdalne wykrycie obecności sprzętu do skanowania sieci radiowych).
 
 ## Monitoring miejski i na obcych budynkach
 
