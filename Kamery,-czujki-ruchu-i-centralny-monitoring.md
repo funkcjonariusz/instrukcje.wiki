@@ -31,7 +31,7 @@ Niestety nie. W sklepach z artykułami do budowy tzw. inteligentnych domów poja
 
 Na Allegro pod hasłami "ukryta kamera" lub "kamera szpiegowska" możesz łatwo znaleźć różne modele miniaturowych kamer, w których soczewka jest połączona z elektroniką przewodem, dzięki czemu da się ją łatwo schować, np. w otworze wywierconym wewnątrz drzwi szafy. W niektórych zaś modelach całość zakamuflowana jest w jakimś urządzeniu, najczęściej ładowarce USB.
 
-<img src="https://payload.pl/wp-content/uploads/2021/05/ukryta-kamera.jpg">
+<img src="https://payload.pl/wp-content/uploads/2021/05/ukryta-kamera.jpg" width="300">
 
 Testowaliśmy kilka kamer tego typu i są to urządzenia bardzo niskiej jakości:
 
