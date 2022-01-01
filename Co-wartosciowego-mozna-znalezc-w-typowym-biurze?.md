@@ -80,7 +80,7 @@ Po co nam takie informacje? W przypadku sprzętu sieciowego i urządzeń NAS, w 
 
 ## Co można podłożyć w ramach ataku
 
-- pliki od razu w docelowej formie (np. będące spreparowanymi dowodami na poczet późniejszego wejścia z oficjalnym nakazem) – na dysk któregoś z atakowanych komputerów, na znaleziony nośnik, lub bezpośrednio na jakiś udział zdalny
+- pliki od razu w docelowej formie) (np. będące [spreparowanymi dowodami](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Modyfikacja-systemu-plikow na poczet późniejszego wejścia z oficjalnym nakazem) – na dysk któregoś z atakowanych komputerów, na znaleziony nośnik, lub bezpośrednio na jakiś udział zdalny
 - zakolejkowane zadania w buforze wydruku – "nieplanowany" wydruk wyjeżdżający z drukarki w połowie dnia będzie dużo bardziej wiarygodny, niż znaleziony rano
 - program, który po uruchomieniu w odpowiednich warunkach coś ściągnie, usunie, zaszyfruje itp.
 - wirusa, który po uruchomieniu będzie monitorował schowek i podmieniał w nim dane, np. rozpoznane numery kont bankowych na inne
