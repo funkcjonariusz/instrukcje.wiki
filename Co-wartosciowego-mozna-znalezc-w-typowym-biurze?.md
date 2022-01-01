@@ -16,7 +16,7 @@ Typowe biuro to prawdziwa kopalnia różnego rodzaju [danych dostępowych](https
 - zalogowane sesje do różnych stron w przeglądarkach
 - zapisane hasła w przeglądarkach
 - otwarte dostępy do menedżerów haseł typu KeePass
-- uwierzytelnione sesje do programów typu Dropbox, Evernote, Slack, Teams itp.
+- uwierzytelnione sesje do programów typu Dropbox, OneDrive, Evernote, Slack, Teams itp.
 - uwierzytelnione dostępy subskrypcyjne lub aktywacyjne do programów typu Adobe Photoshop, AutoCAD, Office 365 itp.
 - podłączone udziały sieciowe SMB, lub dane dostępowe do nich (zależnie od systemu operacyjnego)
 
