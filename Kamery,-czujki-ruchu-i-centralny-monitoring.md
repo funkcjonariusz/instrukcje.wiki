@@ -6,7 +6,7 @@ Zagrożeniem tym są tanie systemy do monitoringu lokalnego, a więc w ramach w�
 
 Xiaomi to dość popularny w Polsce producent smartfonów. Poza nimi produkuje jednak całą gamę różnego sprzętu zawierającego kamery – od monitoringu po sportowe klony GoPro.
 
-<img src="https://payload.pl/wp-content/uploads/2021/05/xiaomi-komunikacja.jpg" width="80%">
+<img src="https://payload.pl/wp-content/uploads/2021/05/xiaomi-komunikacja.jpg" width="500">
 
 Sprzęt do monitoringu komunikuje się ze sobą na 3 sposoby: Wi-fi (bezpośrednio z siecią, do której wpięty jest również smartfon zarządzający), ZigBee i Bluetooth Low Energy. Wybór sposobu komunikacji wynika przede wszystkim ze specyfiki zużycia prądu przez urządzenie danego typu:
 
@@ -31,7 +31,7 @@ Niestety nie. W sklepach z artykułami do budowy tzw. inteligentnych domów poja
 
 Na Allegro pod hasłami "ukryta kamera" lub "kamera szpiegowska" możesz łatwo znaleźć różne modele miniaturowych kamer, w których soczewka jest połączona z elektroniką przewodem, dzięki czemu da się ją łatwo schować, np. w otworze wywierconym wewnątrz drzwi szafy. W niektórych zaś modelach całość zakamuflowana jest w jakimś urządzeniu, najczęściej ładowarce USB.
 
-<img src="https://payload.pl/wp-content/uploads/2021/05/ukryta-kamera.jpg" width="300">
+<img src="https://payload.pl/wp-content/uploads/2021/05/ukryta-kamera.jpg" width="350">
 
 Testowaliśmy kilka kamer tego typu i są to urządzenia bardzo niskiej jakości:
 
