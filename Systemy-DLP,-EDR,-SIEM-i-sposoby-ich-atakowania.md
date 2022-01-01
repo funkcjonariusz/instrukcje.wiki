@@ -49,7 +49,7 @@ Niestety, również i to rozwiązanie ma pewne ograniczenia:
 
 ## Optymalny sposób ataku
 
-Jak widać wyżej, każda z metod omijania zabezpieczeń ma pewne wady. Tak naprawdę **najtrudniejszym elementem całego ataku jest właśnie prawidłowe rozpoznanie zabezpieczeń używanych** przez ofiarę – tak aby na żadnym etapie nie dać się "przyłapać" i utrwalić, że robimy coś, czego być może robić nie powinniśmy (bo np. wykracza to poza zakres nakazu, jaki się nam udało zdobyć, a tym bardziej poza [czynności, które możemy realizować "na legitymację"](https://cisowskachruscicka.pl/przeszukanie-mieszkania-przez-policje-adwokat/)).
+Jak widać wyżej, każda z metod omijania zabezpieczeń ma pewne wady. Tak naprawdę **najtrudniejszym elementem całego ataku jest właśnie prawidłowe rozpoznanie zabezpieczeń** używanych przez ofiarę – tak aby na żadnym etapie nie dać się "przyłapać" i utrwalić, że robimy coś, czego być może robić nie powinniśmy (bo np. wykracza to poza zakres nakazu, jaki się nam udało zdobyć, a tym bardziej poza [czynności, które możemy realizować "na legitymację"](https://cisowskachruscicka.pl/przeszukanie-mieszkania-przez-policje-adwokat/)).
 
 Dlatego właśnie optymalne jest podzielenie ataku na kilka faz:
 
