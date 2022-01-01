@@ -22,7 +22,7 @@ Typowe biuro to prawdziwa kopalnia różnego rodzaju [danych dostępowych](https
 
 ## Pliki na komputerach
 
-- różne przypadkowe dokumenty przechowywane lokalnie (kopie załączników przesyłanych pocztą, współtworzonych, drukowanych lub skanowanych na tym komputerze - np. faktury sprzedażowe i zakupowe, dokumenty związane z serwisem firmowego sprzętu itp.)
+- różne przypadkowe dokumenty przechowywane lokalnie (kopie załączników przesyłanych pocztą, współtworzonych, drukowanych lub skanowanych na tym komputerze - np. listy klientów, listy towarów, faktury sprzedażowe i zakupowe, dokumenty związane z serwisem firmowego sprzętu, raporty itp.)
 - zdjęcia – firmowe jak i prywatne
 - często różne dane prywatne pracowników (ilościowo przede wszystkim muzyka i różne dokumenty drukowane na firmowej drukarce, ale w dalszej kolejności sporo informacji przydatnych do OSINT-u)
 - poczta – profile programów typu Outlook, Windows Live Mail, Thunderbird itd.
@@ -36,7 +36,7 @@ Typowe biuro to prawdziwa kopalnia różnego rodzaju [danych dostępowych](https
    - pliki graficzne
    - pliki CAD (`dwg`, `dxf`, `sldprt` i wiele innych)
    - inne projekty produktów firmy – np. pliki Word, Excel, Publisher
-- bardziej ogólnie – **kluczowa wiedza**:
+- bardziej ogólnie – **kluczowa wiedza** będąca podstawą przewagi konkurencyjnej firmy:
    - kluczowe algorytmy, które można na nowo zaimplementować w konkurencyjnym produkcie
    - algorytmy i kody do generowana kluczy licencyjnych, rozbrajania jakichś zabezpieczeń itp.
    - ogólna znajomość słabości firmy i jej produktów
