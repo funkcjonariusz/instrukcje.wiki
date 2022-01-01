@@ -9,7 +9,7 @@ Typowe biuro to prawdziwa kopalnia różnego rodzaju [danych dostępowych](https
 
 - hasła do sieci Wi-fi: prywatnej i dla gości – sieć prywatna najczęściej jest skonfigurowana na komputerach (nawet jeśli są one na stałe podłączone kablem LAN), zaś nazwa i hasło do sieci dla gości jest częstym składnikiem biurowych tablic korkowych
 - hasła pracowników do Windows (często zarazem hasła AD) – zapisywane na karteczkach w okolicach monitora, także hashe haseł w samym Windows
-- hasła AD użytkowników uprzywilejowanych, którzy logowali się na poszczególnych komputerach [przed ich ostatnim restartem](https://payload.pl/ciekawe-linki/)
+- hasła (a dokładnie hashe haseł) AD użytkowników uprzywilejowanych, którzy logowali się na poszczególnych komputerach przed ich ostatnim restartem (szczegóły znajdziesz w [tym filmie](https://www.youtube.com/watch?v=te6obd2Rq2M), zainteresuj się także narzędziem [Mimikatz](https://kapitanhack.pl/2018/12/22/hack-tools/mimikatz/))
 - hasła i klucze pracowników do kolejnych serwerów i aplikacji webowych, kont hostingowych, pocztowych, FTP itd.
 - profile VPN umożliwiające połączenie się z siecią firmową z zewnątrz, ale również profile VPN do systemów firm zewnętrznych
 - klucze ssh, w tym do serwerów firm zewnętrznych
