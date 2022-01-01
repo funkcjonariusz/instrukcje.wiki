@@ -6,7 +6,7 @@ Zagrożeniem tym są tanie systemy do monitoringu lokalnego, a więc w ramach w�
 
 Xiaomi to dość popularny w Polsce producent smartfonów. Poza nimi produkuje jednak całą gamę różnego sprzętu zawierającego kamery – od monitoringu po sportowe klony GoPro.
 
-<img src="https://payload.pl/wp-content/uploads/2021/05/xiaomi-komunikacja.jpg">
+<img src="https://payload.pl/wp-content/uploads/2021/05/xiaomi-komunikacja.jpg" width="80%">
 
 Sprzęt do monitoringu komunikuje się ze sobą na 3 sposoby: Wi-fi (bezpośrednio z siecią, do której wpięty jest również smartfon zarządzający), ZigBee i Bluetooth Low Energy. Wybór sposobu komunikacji wynika przede wszystkim ze specyfiki zużycia prądu przez urządzenie danego typu:
 
