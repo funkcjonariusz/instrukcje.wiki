@@ -76,11 +76,15 @@ Zasilanie do kamer doprowadza się na 2 sposoby:
 - kablem 12V z okrągłym złączem (widocznym na obu poniższych przykładach)
 - w przypadku kamer IP, również kablem LAN ze złączem RJ45 – jest to standard PoE (Power over Ethernet) – przy czym spotykane są hybrydy typu zasilanie PoE z jednoczesną łącznością Wi-fi
 
+
 Kamera analogowa ze złączem BNC (do kabla koncentrycznego):
+
 <img src="https://payload.pl/wp-content/uploads/2021/05/kamera-analogowa.jpg" width="400">
 
 Kamera IP ze złączem RJ45 do kabla LAN:
+
 <img src="https://payload.pl/wp-content/uploads/2021/05/kamera-ip.jpg" width="400">
+
 
 #### Co jeszcze warto sprawdzić w fazie wczesnego planowania
 
