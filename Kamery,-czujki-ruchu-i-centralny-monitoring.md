@@ -46,7 +46,7 @@ Z drugiej strony, pomimo tych wszystkich ograniczeń, to właśnie **tej klasy k
 
 ## Monitoring centralny
 
-Generalnie w Polsce regulacje prawne dotyczące monitoringu wizyjnego są dużo luźniejsze, niż w wielu innych krajach. Jest to jednak miecz obosieczny: duża ilość kamer i łatwa dostępność nagrań z nich bywa przydatna w łapaniu przestępców pospolitych, np. sprawców różnego rodzaju rozbojów, kradzieży paliwa itp., z drugiej utrudnia zachowanie anonimowości – również tym samym służbom, np. w sytuacji różnego rodzaju działań nieoficjalnych i/lub incognito.
+Generalnie w Polsce regulacje prawne dotyczące monitoringu wizyjnego są [dużo luźniejsze, niż w wielu innych krajach](https://panoptykon.org/sites/default/files/publikacje/panoptykon_cctv_regulacje_zagraniczne_10.10.12_2.pdf). Jest to jednak miecz obosieczny: duża ilość kamer i łatwa dostępność nagrań z nich bywa przydatna w łapaniu przestępców pospolitych, np. sprawców różnego rodzaju rozbojów, kradzieży paliwa itp., z drugiej utrudnia zachowanie anonimowości – również tym samym służbom, np. w sytuacji różnego rodzaju działań nieoficjalnych i/lub incognito.
 
 #### Monitoring w budynku i jego okolicach
 
