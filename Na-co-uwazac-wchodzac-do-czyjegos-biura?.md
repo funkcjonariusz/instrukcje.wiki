@@ -52,7 +52,7 @@ Na tzw. zdrowy rozum można by pomyśleć, że najprostsza i najlepsza metoda sk
 
 Ale czy taka operacja będzie zawsze bezpieczna? Wejście do czyjegoś biura tą lub inną techniką i skopiowanie danych to jedno – ale wykonanie tego w taki sposób, aby nie uruchomić żadnego mechanizmu alarmowego, który przerwie nam pracę, to już zupełnie co innego. Tym bardziej, że na dzisiejszych komputerach takich mechanizmów alarmowych jest mnóstwo: od klasycznych programów antywirusowych, poprzez Data Leak Prevention (DLP), Endpoint Detection and Response (EDR), czy Security Information and Event Management (SIEM), aż po systemy kontroli czasu pracy, które w ramach "bonusa" dla nadgorliwych pracodawców mają też zaszyte rozmaite narzędzia inwigilacyjne.
 
-W jednym z nadchodzących artykułów wyjaśnimy, czym dokładnie są wspomniane systemy i jak nie dać się im złapać.
+W [tym poradniku](Systemy-DLP,-EDR,-SIEM-i-sposoby-ich-atakowania) wyjaśniamy, czym dokładnie są wspomniane systemy i jak nie dać się im złapać.
 
 ## Czy sieć biurowa działa? Co to jest 802.1X?
 
