@@ -66,7 +66,7 @@ Jak prosto zweryfikować, czy masz do czynienia z taką właśnie siecią? Dobry
 
 Kamery do monitoringu wizyjnego to nic nowego – jednak w ostatnich 10 latach bardzo mocno rozwinął się segment kamer dla odbiorców prywatnych, do monitoringu domów, w przystępnych cenach. W momencie publikacji tego artykułu można kupić np. markową [kamerę obrotową](https://www.x-kom.pl/p/531423-inteligentna-kamera-xiaomi-mi-home-security-360-1080p-led-ir-dzien-noc.html), która wykrywa ruch i zapisuje obraz w jakości HD na karcie MicroSD (a więc nie wymaga rejestratora), oraz współpracuje ze smartfonem, [za ok. 150 zł](https://www.x-kom.pl/g-64/c/3038-inteligentne-kamery.html).
 
-<img src="https://payload.pl/wp-content/uploads/2021/05/xiaomi-mi-camera.png">
+<img src="https://payload.pl/wp-content/uploads/2021/05/xiaomi-mi-camera.png" width="300">
 
 Temat kamer i innych urządzeń tego typu rozwijamy w [tym poradniku](Kamery,-czujki-ruchu-i-centralny-monitoring). To co powinieneś wiedzieć już dzisiaj i brać pod uwagę jako jedno z większych zagrożeń, to że w dzisiejszym biurze możesz natknąć się już nie tylko na centralny monitoring założony przez pracodawcę, ale w poszczególnych pokojach pracownicy mogą stosować taki sprzęt na własną rękę.
 
