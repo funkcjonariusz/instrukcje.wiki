@@ -47,7 +47,7 @@ Typowe biuro to prawdziwa kopalnia różnego rodzaju [danych dostępowych](https
 
 ## Z czego warto spisywać numery seryjne i po co?
 
-Na etapie planowania wstępnego warto sporządzić możliwie dokładną mapkę atakowanych pomieszczeń – niezbędne minimum to podział atakowanego budynku na piętra, po czym w ramach pięter na strefy zamknięte. Mapka ta powinna na tyle dobrze odwzorowywać proporcje, na ile potrafimy to zrobić – będzie to bowiem niezbędne, aby potem móc stopniowo nanosić na nią kolejno zdobywane informacje, np.:
+Na etapie planowania wstępnego warto sporządzić możliwie dokładną [mapkę atakowanych pomieszczeń](Planowanie-eksfiltracji-danych-z-wielkiej-firmy#od-czego-zacz%C4%85%C4%87) – niezbędne minimum to podział atakowanego budynku na piętra, po czym w ramach pięter na strefy zamknięte. Mapka ta powinna na tyle dobrze odwzorowywać proporcje, na ile potrafimy to zrobić – będzie to bowiem niezbędne, aby potem móc stopniowo nanosić na nią kolejno zdobywane informacje, np.:
 
 - lokalizacje biurek i krzeseł (co do których wiemy, że są w danym miejscu, ale nie wiemy, czyje to stanowisko pracy)
 - lokalizacje konkretnych stanowisk pracy
