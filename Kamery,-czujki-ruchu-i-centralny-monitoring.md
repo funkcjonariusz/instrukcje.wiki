@@ -46,7 +46,7 @@ Z drugiej strony, pomimo tych wszystkich ograniczeń, to właśnie **tej klasy k
 
 ## Monitoring centralny
 
-Generalnie w Polsce regulacje prawne dotyczące monitoringu wizyjnego są [dużo luźniejsze, niż w wielu innych krajach](https://panoptykon.org/sites/default/files/publikacje/panoptykon_cctv_regulacje_zagraniczne_10.10.12_2.pdf). Jest to jednak miecz obosieczny: duża ilość kamer i łatwa dostępność nagrań z nich bywa przydatna w łapaniu przestępców pospolitych, np. sprawców różnego rodzaju rozbojów, kradzieży paliwa itp., z drugiej utrudnia zachowanie anonimowości – również tym samym służbom, np. w sytuacji różnego rodzaju działań nieoficjalnych i/lub incognito.
+Generalnie w Polsce regulacje prawne dotyczące monitoringu wizyjnego są [dużo luźniejsze, niż w wielu innych krajach](https://panoptykon.org/sites/default/files/publikacje/panoptykon_cctv_regulacje_zagraniczne_10.10.12_2.pdf). Jest to jednak miecz obosieczny: duża ilość kamer i łatwa dostępność nagrań z nich bywa przydatna w łapaniu przestępców pospolitych, np. sprawców różnego rodzaju rozbojów, kradzieży paliwa itp., z drugiej utrudnia zachowanie anonimowości – również samym służbom, np. w sytuacji różnego rodzaju działań nieoficjalnych i/lub incognito.
 
 #### Monitoring w budynku i jego okolicach
 
@@ -77,10 +77,10 @@ Zasilanie do kamer doprowadza się na 2 sposoby:
 - w przypadku kamer IP, również kablem LAN ze złączem RJ45 – jest to standard PoE (Power over Ethernet) – przy czym spotykane są hybrydy typu zasilanie PoE z jednoczesną łącznością Wi-fi
 
 Kamera analogowa ze złączem BNC (do kabla koncentrycznego):
-<img src="https://payload.pl/wp-content/uploads/2021/05/kamera-analogowa.jpg">
+<img src="https://payload.pl/wp-content/uploads/2021/05/kamera-analogowa.jpg" width="400">
 
 Kamera IP ze złączem RJ45 do kabla LAN:
-<img src="https://payload.pl/wp-content/uploads/2021/05/kamera-ip.jpg">
+<img src="https://payload.pl/wp-content/uploads/2021/05/kamera-ip.jpg" width="400">
 
 #### Co jeszcze warto sprawdzić w fazie wczesnego planowania
 
