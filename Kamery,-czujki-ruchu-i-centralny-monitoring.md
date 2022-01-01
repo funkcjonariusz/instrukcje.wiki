@@ -13,7 +13,7 @@ Sprzęt do monitoringu komunikuje się ze sobą na 3 sposoby: Wi-fi (bezpośredn
 - kamera i tak pobiera na tyle dużo prądu, że musi być zasilana przez złącze USB z zewnętrznego zasilacza, nie ma więc problemu, aby pobierała go jeszcze więcej i była w stanie komunikować się bezpośrednio ze smartfonem
 - pozostałe czujniki zużywają tak mało prądu, że mogą po kilka miesięcy działać na baterii – żeby to jednak było możliwe, również sposób komunikacji musi być efektywny prądowo (Zigbee/BLE)
 
-Dlaczego to takie istotne? Otóż biuro może być naszpikowane nie tylko samymi kamerami, ale również pasywnymi czujnikami ruchu czy czujnikami otwarcia drzwi, pracującymi w jednym systemie. Pozwala to ukryć te czujniki dużo lepiej – nie muszą one bowiem "patrzeć" na wchodzącą do biura osobę, dlatego też mogą być dużo cięższe do wykrycia.
+Dlaczego to takie istotne? Otóż biuro może być naszpikowane nie tylko samymi kamerami, ale również pasywnymi [czujnikami ruchu](https://www.x-kom.pl/p/525738-czujnik-xiaomi-mi-motion-sensor-czujnik-ruchu.html) czy [czujnikami otwarcia drzwi](https://www.x-kom.pl/p/525743-czujnik-xiaomi-mi-smart-window-door-sensor.html), pracującymi w jednym systemie. Pozwala to ukryć te czujniki dużo lepiej – nie muszą one bowiem "patrzeć" na wchodzącą do biura osobę, dlatego też mogą być dużo cięższe do wykrycia.
 
 #### Słabe punkty sprzętu Xiaomi
 
