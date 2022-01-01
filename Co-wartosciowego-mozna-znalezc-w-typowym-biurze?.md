@@ -26,6 +26,7 @@ Typowe biuro to prawdziwa kopalnia różnego rodzaju [danych dostępowych](https
 - zdjęcia – firmowe jak i prywatne
 - często różne dane prywatne pracowników (ilościowo przede wszystkim muzyka i różne dokumenty drukowane na firmowej drukarce, ale w dalszej kolejności sporo informacji przydatnych do OSINT-u)
 - poczta – profile programów typu Outlook, Windows Live Mail, Thunderbird itd.
+- profile komunikatorów (historia prowadzonych rozmów)
 - profile przeglądarek (pliki cookies, listy odwiedzanych stron, pliki cache, ustawienia)
 - bazy danych mniejszych programów ERP, np. Insert GT/Nexo, Comarch Optima, Symfonia, WA-PRO itd.
 - specjalistyczne programy – np. CAD lub przemysłowe (w tym ich wersje instalacyjne)
