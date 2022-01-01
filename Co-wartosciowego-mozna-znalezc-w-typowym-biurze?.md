@@ -67,8 +67,8 @@ Po co nam takie informacje? W przypadku sprzętu sieciowego i urządzeń NAS, w 
 
 ## Warte uwagi rzeczy poza komputerami
 
-- urządzenia mobilne: tablety, convertible, rzadziej także smartfony i zegarki – te pozostawiane w biurach najczęściej są używane do wspomagania „konsumpcji treści”, powiadamiania i przypominania o różnych wydarzeniach, oraz zarządzania ad hoc kalendarzem osobistym (podłączonym z Google Calendar lub Microsoft Exchange), a smartfony również do odbierania połączeń przychodzących na numery wspólne-zespołowe
-- nośniki danych – płyty, karty pamięci (SD, MicroSD i kilkanaście innych formatów)
+- [urządzenia mobilne](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy): tablety, convertible, rzadziej także smartfony i zegarki – te pozostawiane w biurach najczęściej są używane do wspomagania „konsumpcji treści”, powiadamiania i przypominania o różnych wydarzeniach, oraz zarządzania ad hoc kalendarzem osobistym (podłączonym z Google Calendar lub Microsoft Exchange), a smartfony również do odbierania połączeń przychodzących na numery wspólne-zespołowe
+- [nośniki danych](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych) – płyty, karty pamięci (SD, MicroSD i kilkanaście innych formatów)
 - [karty SIM](https://payload.pl/klonowanie-kart-sim/)
 - karty magnetyczne
 - klucze U2F (Yubikey, Google Titan itp. - nie można ich wprawdzie skopiować, ale przy dobrej organizacji ataku, można użyć ich na miejscu)
