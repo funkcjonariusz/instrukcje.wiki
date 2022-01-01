@@ -95,7 +95,7 @@ Samo wkroczenie do obiektu można zrealizować na kilka sposobów, jawnie lub ni
 
 Celem tej fazy jest **eksfiltracja danych przy wyłączonych zabezpieczeniach** typu DLP, EDR, SIEM, programach antywirusowych, robiących zrzuty ekranu czy wyłączających porty USB. A więc **po wyłączeniu oryginalnych systemów operacyjnych** (Windows lub innych) i uruchomieniu tych komputerów z [odpowiednio przygotowanych dysków zewnętrznych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Instalacja).
 
-Zaletą tej formy ataku jest to, że cokolwiek nie byłoby zainstalowane na atakowanych komputerach (z wyjątkiem ewentualnych rozwiązań sprzętowych, np. keylogger USB rejestrujący dane na własnym nośniku), to jedynym śladem, jaki zostanie zarejestrowany, będzie fakt wyłączenia komputera.
+Zaletą tej formy ataku jest to, że cokolwiek nie byłoby zainstalowane na atakowanych komputerach (z wyjątkiem ewentualnych rozwiązań sprzętowych, np. [keylogger USB rejestrujący dane na własnym nośniku](https://www.spyshop.pl/keyloggery-sprzetowe-114)), to jedynym śladem, jaki zostanie zarejestrowany, będzie fakt wyłączenia komputera.
 
 Wadą natomiast jest ograniczenie możliwości eksfiltracji danych do:
 
