@@ -119,7 +119,7 @@ Funkcjonariusz jest narzędziem zaprojektowanym specjalnie do działania w takim
 
 #### Faza "gorąca" – czyli eksfiltracja danych bezpośrednio z systemów ofiary
 
-Jednym z efektów fazy "zimnej" powinno być pozyskanie kopii danych z interesujących atakującego komputerów. Kopia ta będzie zawierać nie tylko dane wygenerowane (czy przetwarzane) przez użytkownika, ale też pliki związane z zainstalowanymi programami i sterownikami – w tym z programami typu "endpoint", będącymi częścią większych systemów: antywirusowych, DLP, EDR, SIEM, czy jeszcze innych.
+Jednym z efektów fazy "zimnej" powinno być pozyskanie kopii danych z interesujących atakującego komputerów. Kopia ta będzie zawierać nie tylko dane wygenerowane (czy przetwarzane) przez użytkownika, ale też pliki związane z zainstalowanymi programami i sterownikami – w tym z programami typu "endpoint protection", będącymi częścią większych systemów: antywirusowych, DLP, EDR, SIEM, czy jeszcze innych.
 
 W momencie, gdy system Windows jest uruchomiony na tak zabezpieczonym komputerze, co najmniej niektóre z tych programów (np. ESET Safetica DLP) używają różnych technik, aby ukryć swoją obecność: wymazać uruchomione procesy z listy aktywnych w systemie procesów, zamaskować istnienie odpowiednich katalogów itd.
 
