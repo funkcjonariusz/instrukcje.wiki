@@ -24,10 +24,11 @@ Typowe biuro to prawdziwa kopalnia różnego rodzaju [danych dostępowych](https
 
 - różne przypadkowe dokumenty przechowywane lokalnie (kopie załączników przesyłanych pocztą, współtworzonych, drukowanych lub skanowanych na tym komputerze), np.:
    - listy klientów
-   - cenniki towarów
+   - cenniki towarów (z cenami hurtowymi, umownymi, zakupowymi, szczegółami odnośnie dostaw itp.)
    - faktury sprzedażowe i zakupowe
    - zestawienia środków trwałych i dokumenty amortyzacyjne
    - rejestr umów outsourcingu IT (w dobie RODO firma zatrudniająca 250 lub więcej pracowników musi prowadzić taki rejestr)
+   - wszelkie inne umowy (np. związane z zatrudnieniem, czy usługami używanymi przez firmę)
    - dokumenty związane z serwisem (po)gwarancyjnym firmowego sprzętu
    - raporty sprzedaży
 - zdjęcia – firmowe jak i prywatne
