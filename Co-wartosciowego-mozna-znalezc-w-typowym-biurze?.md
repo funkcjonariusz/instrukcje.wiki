@@ -22,7 +22,14 @@ Typowe biuro to prawdziwa kopalnia różnego rodzaju [danych dostępowych](https
 
 ## Pliki na komputerach
 
-- różne przypadkowe dokumenty przechowywane lokalnie (kopie załączników przesyłanych pocztą, współtworzonych, drukowanych lub skanowanych na tym komputerze - np. listy klientów, listy towarów, faktury sprzedażowe i zakupowe, dokumenty związane z serwisem firmowego sprzętu, raporty itp.)
+- różne przypadkowe dokumenty przechowywane lokalnie (kopie załączników przesyłanych pocztą, współtworzonych, drukowanych lub skanowanych na tym komputerze), np.:
+   - listy klientów
+   - cenniki towarów
+   - faktury sprzedażowe i zakupowe
+   - zestawienia środków trwałych i dokumenty amortyzacyjne
+   - rejestr umów outsourcingu IT (w dobie RODO firma zatrudniająca 250 lub więcej pracowników musi prowadzić taki rejestr)
+   - dokumenty związane z serwisem (po)gwarancyjnym firmowego sprzętu
+   - raporty sprzedaży
 - zdjęcia – firmowe jak i prywatne
 - często różne dane prywatne pracowników (ilościowo przede wszystkim muzyka i różne dokumenty drukowane na firmowej drukarce, ale w dalszej kolejności sporo informacji przydatnych do OSINT-u)
 - poczta – profile programów typu Outlook, Windows Live Mail, Thunderbird itd.
