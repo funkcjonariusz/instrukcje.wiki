@@ -89,7 +89,7 @@ Samo wkroczenie do obiektu można zrealizować na kilka sposobów, jawnie lub ni
 
 - ile pracy jest do wykonania (ile [komputerów, nośników i innych rzeczy wartych uwagi](Co-wartosciowego-mozna-znalezc-w-typowym-biurze%3F))
 - [ile osób masz do dyspozycji](Planowanie-eksfiltracji-danych-z-wielkiej-firmy#kilka-porad-na-koniec), jak mocno zaufanych, jak wtajemniczonych w realny cel ataku, jakie uprawnienia posiadających (cywile czy funkcjonariusze, ew. nakaz czy tylko legitymacje), oraz jak dobrze obeznanych z IT i przewidywanymi działaniami
-- ile sprzętu (głównie osobnych dysków zewnętrznych) masz do dyspozycji (a co za tym idzie, jak bardzo da się zrównoleglić działania na poszczególnych komputerach)
+- [ile sprzętu](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) (głównie osobnych dysków zewnętrznych) masz do dyspozycji (a co za tym idzie, jak bardzo da się zrównoleglić działania na poszczególnych komputerach)
 - jaką ilością czasu dysponujecie (całkiem inaczej należy podejść do ataku realizowanego jednoosobowo w maksymalnie 30-40 minut, nie mając żadnych nakazów, oraz do skoordynowanego ataku realizowanego np. w 25 funkcjonariuszy wchodzących jednocześnie na różne piętra wielkiego biura i mających do dyspozycji 8-10 godzin)
 - jak dobrze zabezpieczony jest obiekt (głównie w [kamery](Kamery,-czujki-ruchu-i-centralny-monitoring)) – a więc ile dodatkowego czasu pójdzie na różnego rodzaju pozorację działań, bądź rozbrajanie tych kamer ad hoc
 
