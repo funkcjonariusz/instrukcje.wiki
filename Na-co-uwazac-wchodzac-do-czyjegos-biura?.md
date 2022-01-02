@@ -77,7 +77,7 @@ Metody zbierania śladów na potrzeby analizy kryminalistycznej również ewoluu
 Dlatego też:
 
 - w trakcie właściwego ataku **staraj się w ogóle nie dotykać niczego bez konkretnej potrzeby**, nie wchodzić do nieistotnych pomieszczeń itd. – m.in. właśnie ze względu na ryzyko mimowolnego pozostawienia różnych drobnych śladów biologicznych
-- mimo wszystko nie rezygnuj z rękawiczek (za to wybierz jak najcieńsze, nie krępujące ruchów palcami), przemyśl też noszenie maseczki (w dzisiejszych czasach masz ku temu świetny, naturalny pretekst)
+- mimo wszystko nie rezygnuj z rękawiczek (za to [wybierz jak najcieńsze](https://www.glovex.com.pl/rekawice-antystatyczne), nie krępujące ruchów palców), przemyśl też noszenie maseczki (w dzisiejszych czasach masz ku temu świetny, naturalny pretekst)
 - po wszystkim bądź gotowy na [bycie przesłuchiwanym](http://szkolenia.policja.waw.pl/wdz/informacje/psychologia/27370,Zasady-przesluchania-metoda-FBI.html), w tym na wiele szczegółowych, a zarazem niewygodnych pytań, jak również na techniki podchwytliwe typu "na raka":
    - przemyśl w razie czego pełną linię obrony, na wypadek gdyby miało dojść do postawienia Ci zarzutów – załóż przy tym, że osoby przesłuchujące mogą dysponować dowodami w postaci Twoich śladów biologicznych, jak i nagrań z kamer – skup się więc na **historii, którą możesz do tych śladów dopowiedzieć, a której nie da się obalić**
    - miej przećwiczony całościowy scenariusz zdarzeń, jakie miały miejsce, z możliwie szczegółową chronologią – nie ma sensu niczego ukrywać (wręcz jest to najprostszy sposób "podłożenia się" przy przesłuchaniu przez fachowców), lepszym pomysłem jest znalezienie możliwie dobrych (i weryfikowalnych) uzasadnień
