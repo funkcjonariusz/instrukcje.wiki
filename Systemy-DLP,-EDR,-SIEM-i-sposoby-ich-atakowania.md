@@ -63,7 +63,7 @@ W fazie tej zbieramy wszelkie możliwe informacje, jakie jesteśmy w stanie zebr
 
 - dostęp do poczty firmowej (lub prywatnej) osób, których hasła da się zdobyć w ten lub inny sposób
 - dostęp zdalny do słabiej zabezpieczonych serwerów ([znalezionych samodzielnie](https://payload.pl/ciekawe-linki/) lub poprzez [zakup danych dostępowych](https://payload.pl/najlepsze-fora-cyberprzestepcze/))
-- przechwycenie backupów offline (np. wynoszonych na pen drive lub dysku zewnętrznym do osobnej lokalizacji przez pracownika, którego można pod jakimś pozorem zatrzymać i za pomocą Funkcjonariusza Mobilnego szybko skopiować nośniki)
+- przechwycenie backupów offline (np. wynoszonych na pen drive lub dysku zewnętrznym do osobnej lokalizacji przez pracownika, którego można pod jakimś pozorem zatrzymać i za pomocą [Funkcjonariusza Mobilnego](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych) szybko skopiować nośniki)
 - wyniki zaprzyjaźnionych kontroli, np. skarbowych (albo wręcz "zlecenie" kontroli, która pod jakimś pretekstem poszuka odpowiednich dokumentów)
 
 W fazie tej, niezależnie od sposobu zbierania informacji, najbardziej przydatne będzie zebranie:
