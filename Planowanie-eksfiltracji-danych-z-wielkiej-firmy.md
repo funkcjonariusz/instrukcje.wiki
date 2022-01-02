@@ -10,7 +10,7 @@ Eksfiltracja danych z ~5000 komputerów jest wyzwaniem. Wymagającym nie tylko t
 
 - dużo więcej niż jednego dysku z Funkcjonariuszem (patrz niżej)
 - wielu pomocników (podzielonych w jakiś sposób, np. wg biur atakowanej firmy - patrz [więcej podpowiedzi](Konfigurowanie-kluczy-szyfrujacych#co-je%C5%9Bli-nie-jeste%C5%9B-w-stanie-zdoby%C4%87-hase%C5%82-przypisanych-do-konkretnych-dysk%C3%B3w))
-- zgromadzić jak najwięcej informacji o atakowanej firmie (aby optymalnie rozdzielić prace dla poszczególnych osób)
+- zgromadzić [jak najwięcej informacji o atakowanej firmie](Systemy-DLP,-EDR,-SIEM-i-sposoby-ich-atakowania#faza-rozpoznawcza) (aby optymalnie rozdzielić prace dla poszczególnych osób)
 - dobrego, szczegółowego planu
 
 Jeśli myślisz o ataku na konkretną firmę, to przypuszczalnie masz już jakąś wstępną wiedzę na jej temat. Zacznij więc od odpowiedzi na następujące pytania kontrolne:
