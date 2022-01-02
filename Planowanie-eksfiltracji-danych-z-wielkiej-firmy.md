@@ -28,12 +28,12 @@ Jeśli z powyższych pytań kontrolnych wyszło, że Twoim celem są wszystkie (
 
 #### Biura i bezpieczeństwo fizyczne:
 
-- o fizycznych siedzibach firmy: podział na miasta, budynki, piętra, lokalizacja interesujących działów (kluczowe jest to, **gdzie fizycznie są najbardziej interesujące Cię komputery**, aby nie eksfiltrować wszystkich znalezionych komputerów jak leci, albo, co gorsza, nie robić tego chaotycznie i losowo)
+- o [fizycznych siedzibach firmy](Co-wartosciowego-mozna-znalezc-w-typowym-biurze%3F): podział na miasta, budynki, piętra, lokalizacja interesujących działów (kluczowe jest to, **gdzie fizycznie są najbardziej interesujące Cię komputery**, aby nie eksfiltrować wszystkich znalezionych komputerów jak leci, albo, co gorsza, nie robić tego chaotycznie i losowo)
 - ile interesujących komputerów znajduje się w którym mieście, budynku, na którym piętrze, i w którym segmencie chronionym (jeśli do poruszania się po budynku potrzebne są karty dostępowe)
 - jakie to komputery: stacjonarne czy laptopy? a może serwery? jakich marek? z systemem Windows, Linux czy Mac OS?
 - gdzie są miejsca pracy programistów, grafików, specjalistów od marketingu zajmujących się obróbką filmów i innych pracowników, którzy z jednej strony mają prawdopodobnie szybsze komputery, ale z drugiej trzymają na nich i obrabiają dużo większe ilości danych od całej reszty?
 - w jakich godzinach można spotkać w biurze najwięcej laptopów, które "po godzinach" są wynoszone do domów?
-- co z [kamerami](https://payload.pl/wielki-atak-kamery/) i innymi elementami bezpieczeństwa fizycznego? np. czy karty dostępowe są wymagane do poruszania się po całej siedzibie, czy tylko do wstępu do wybranych pomieszczeń? jesteś w stanie zdobyć taką kartę? w jakiej technologii są wykonane? da się je skopiować narzędziami typu Proxmark?
+- co z [kamerami](Kamery,-czujki-ruchu-i-centralny-monitoring) i innymi elementami bezpieczeństwa fizycznego? np. czy karty dostępowe są wymagane do poruszania się po całej siedzibie, czy tylko do wstępu do wybranych pomieszczeń? jesteś w stanie zdobyć taką kartę? w jakiej technologii są wykonane? da się je skopiować narzędziami typu Proxmark?
 - czy pomiędzy ważnymi miejscami jest kilka niezależnych przejść, czy tylko jedno? czy któreś z nich są niechronione (np. kamerami)? co z trasami ewakuacyjnymi na wypadek pożaru?
 
 #### Bezpieczeństwo techniczne:
