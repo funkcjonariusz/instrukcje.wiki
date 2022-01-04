@@ -62,4 +62,8 @@ Powyższe 3 pakiety są narzędziami komercyjnymi (i to bardzo drogimi), posiada
 W przypadku narzędzi open source, główny nacisk położony jest na mechanizmy analizy pozyskanych danych źródłowych, zaś coś takiego jak "praca na dowodach" albo w ogóle nie istnieje, albo istnieje w szczątkowej formie. Niemniej jednak poniższe pakiety narzędzi są zdecydowanie warte polecenia do analizy (i późniejszej wizualizacji) danych pozyskanych przez Funkcjonariusza:
 
 - [SANS SIFT](https://www.sans.org/tools/sift-workstation/)
-- [Autopsy](https://www.autopsy.com/download/)
+- [Autopsy](https://www.autopsy.com/download/) (często używane w pakiecie z [The Sleuth Kit](https://www.sleuthkit.org/) do analizy obrazów dysków)
+- [CAINE](https://www.caine-live.net/)
+- [CSI Linux](https://csilinux.com/)
+- [Parrot OS](https://www.parrotsec.org/)
+- [Kali Linux](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Kali-Linux) - ten sam, na którego nakładką jest Funkcjonariusz
