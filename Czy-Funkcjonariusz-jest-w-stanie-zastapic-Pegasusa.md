@@ -50,24 +50,24 @@ W przeciwieństwie do AXIOM, rejestracja jest tylko formalnością, a [link do p
 
 #### FTK Forensic Toolkit
 
-Jeśli kojarzysz bardzo popularny, darmowy program FTK Imager - to jest właśnie [pełny pakiet](https://www.exterro.com/forensic-toolkit) do analizy śledczej, a nie tylko samo narzędzie do obrazowania dysków. Co ciekawe, wersję próbną można sobie [tak po prostu pobrać](https://accessdata.com/product-download/forensic-toolkit-ftk-version-7.1.0), bez wcześniejszej weryfikacji przez producenta, czy nawet próby rejestracji.
+Jeśli kojarzysz bardzo popularny, darmowy program FTK Imager - to jest właśnie [pełny pakiet](https://www.exterro.com/forensic-toolkit) tej samej firmy do analizy śledczej, a nie tylko samo narzędzie do obrazowania dysków. Co ciekawe, wersję próbną można sobie [tak po prostu pobrać](https://accessdata.com/product-download/forensic-toolkit-ftk-version-7.1.0), bez wcześniejszej weryfikacji przez producenta, czy nawet próby rejestracji.
 
 #### Autopsy
 
 Powyższe 3 pakiety są narzędziami komercyjnymi (i to bardzo drogimi), posiadającymi autorskie rozwiązania do pracy z dowodami cyfrowymi - a więc operujemy w nich nie tylko na poziomie np. pojedynczych SMS-ów, zdjęć czy czegokolwiek innego, ale:
 - różne typy danych można łączyć w grupy (te same również, np. ułożony ciąg SMS-ów może być jednym dowodem)
 - dowody można łączyć w ramach "dochodzeń"
-- dane te można importować i eksportować, [dzielić się pracą analityczną](https://forensictools.pl/wspoldzielenie-czynnosci-analitycznych-z-wykorzystaniem-platformy-magnet-axiom/) itd.
+- dane te można importować i eksportować, [dzielić się pracą analityczną](https://forensictools.pl/wspoldzielenie-czynnosci-analitycznych-z-wykorzystaniem-platformy-magnet-axiom/) itd. - co ma sens o tyle, że AXIOM jest standardem branżowym
 
-[Autopsy](https://www.autopsy.com/download/) (często używane w pakiecie z [The Sleuth Kit](https://www.sleuthkit.org/) do analizy obrazów dysków) to prawdopodobnie jedyne narzędzie open source, które usiłuje iść w tym samym kierunku.
+[Autopsy](https://www.autopsy.com/download/) (często używane w pakiecie z [The Sleuth Kit](https://www.sleuthkit.org/) do analizy obrazów dysków) to prawdopodobnie jedyne narzędzie open source, które przynajmniej usiłuje iść w podobnym kierunku.
 
 #### inne narzędzia open source
 
-Pozostałe polecane narzędzia open source są tak naprawdę po prostu specjalizowanymi dystrybucjami Linuxa, opartymi na Debianie lub Ubuntu, z dołożonymi ogólnie znanymi narzędziami do analizy konkretnych rzeczy (np. dobrze znany [RegRipper](https://www.kali.org/tools/regripper/) do analizy plików rejestru Windows), lepiej lub gorzej "poklejonymi" za pomocą autorskich skryptów.
+Pozostałe polecane narzędzia open source są tak naprawdę po prostu specjalizowanymi dystrybucjami Linuxa, opartymi na Debianie lub Ubuntu, z dołożonymi ogólnie znanymi narzędziami do analizy konkretnych rzeczy (np. [RegRipper](https://www.kali.org/tools/regripper/) do analizy plików rejestru Windows), lepiej lub gorzej "poklejonymi" za pomocą autorskich skryptów.
 
 W przypadku tych dystrybucji, główny nacisk położony jest na analizę pozyskanych danych źródłowych za pomocą indywidualnych narzędzi (zamiast jednolitego interfejsu, typowego dla rozwiązań komercyjnych) - z tą różnicą, że każda z nich dostarcza kilkadziesiąt do kilkuset dodatkowych narzędzi, już sensownie skonfigurowanych i gotowych do pracy. Zaś coś takiego jak "praca na dowodach" czy "praca na śledztwach" albo w ogóle nie istnieje (bo pracuje się zawsze w kontekście "komputera" czy "dysku"), albo istnieje w szczątkowej formie (np. w SANS SIFT poprzez automatyczne tworzenie struktur katalogów z artefaktami).
 
-- [SANS SIFT](https://www.sans.org/tools/sift-workstation/)
+- [SANS SIFT](https://www.sans.org/tools/sift-workstation/) - do pobrania gotowego obrazu maszyny w <a href="https://pliki.wiki/extension/ova">formacie OVA</a> musisz się zarejestrować, natomiast bez rejestracji pobierzesz instalatory dla Ubuntu i WSL (Windows 10)
 - [CAINE](https://www.caine-live.net/)
 - [CSI Linux](https://csilinux.com/)
 - [Parrot OS](https://www.parrotsec.org/)
