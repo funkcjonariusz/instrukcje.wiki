@@ -26,3 +26,11 @@ O ile siłą Pegasusa jest zdalna infekcja, o tyle **główną zaletą Funkcjona
 Elementem Pegasusa jest dostępny z poziomu przeglądarki panel, za pomocą którego można przeglądać wybrane aspekty działania telefonu ofiary - np. przeglądać zdjęcia, listy rozmów, treści SMS-ów, wpisy w synchronizowanych kalendarzach Google Calendar itd.
 
 Funkcjonariusz w założeniu skupia się na samej eksfiltracji danych, natomiast układa je na docelowych dyskach w taki sposób, aby można było łatwo uzupełnić go z wybranymi narzędziami z zakresu tzw. computer forensic (do analizy danych, korelowania różnych fragmentów i pracy na zestawach dowodów cyfrowych).
+
+### Jakich konkretnie narzędzi warto spróbować?
+
+Pomijamy tutaj narzędzia, które:
+- potrafią działać tylko i wyłącznie w oryginalnej sieci (np. analizatory ruchu sieciowego typu Wireshark)
+- potrafią działać tylko i wyłącznie na oryginalnym komputerze (np. analizatory RAM typu <a href="https://www.volatilityfoundation.org/releases">Volatility Framework</a> czy świetne skądinąd narzędzia <a href="https://www.nirsoft.net/">Nirsoft</a>),
+- potrafią działać tylko i wyłącznie na obrazie blokowym dysku (np. wszelkiego rodzaju narzędzia do odzyskiwania plików usuniętych
+- nie mają wersji open source, darmowej, darmowej do użytku prywatnego, trial, albo choćby komercyjnej z niskim abonamentem miesięcznym
