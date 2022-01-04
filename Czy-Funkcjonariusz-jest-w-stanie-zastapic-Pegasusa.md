@@ -4,7 +4,7 @@ Pegasusa na poziomie technicznym można podzielić na kilkadziesiąt osobnych mo
 
 <img src="https://payload.pl/wp-content/uploads/2022/01/pegasus-drawio-pl.png">
 
-## Zdalna infekcja
+## 1. Zdalna infekcja
 
 Możliwość w pełni zdalnej infekcji telefonów jest tak naprawdę główną przewagą konkurencyjną Pegasusa i powodem, dla którego używany jest właśnie on, a nie inne narzędzia, wyposażone w dużo lepszą analitykę dowodów (zwłaszcza, że Pegasus obsługuje tylko telefony i w ogóle nie da się połączyć w żadnym narzędziu dowodów pozyskanych z telefonu i komputera ofiary).
 
