@@ -34,3 +34,9 @@ Pomijamy tutaj narzędzia, które:
 - potrafią działać tylko i wyłącznie na oryginalnym komputerze (np. analizatory RAM typu <a href="https://www.volatilityfoundation.org/releases">Volatility Framework</a> czy świetne skądinąd narzędzia <a href="https://www.nirsoft.net/">Nirsoft</a>),
 - potrafią działać tylko i wyłącznie na obrazie blokowym dysku (np. wszelkiego rodzaju narzędzia do odzyskiwania plików usuniętych
 - nie mają wersji open source, darmowej, darmowej do użytku prywatnego, trial, albo choćby komercyjnej z niskim abonamentem miesięcznym
+
+#### Magnet AXIOM
+
+To zdecydowany lider wśród narzędzi do analityki śledczej. [Pakiet ten](https://www.magnetforensics.com/products/magnet-axiom/) składa się z dwóch osobnych narzędzi: [Process i Examine](https://support.magnetforensics.com/s/product-documentation) (w jednym operujesz na materiałach źródłowych, w drugim prowadzisz analitykę dowodów - oczywiście ma to sens w przypadku formalnego śledztwa, a nie zbierania wiedzy operacyjnej).
+
+AXIOM jest narzędziem płatnym - dostępna jest wersja trial (dostęp do niej wymaga jednak wcześniejszej weryfikacji potencjalnego klienta przez producenta), jak również w Internecie można znaleźć "złamane" starsze wersje 4.10.0.23663 i 3.11.0.19007 **bez malware**.
