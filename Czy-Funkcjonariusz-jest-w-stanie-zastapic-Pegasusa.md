@@ -37,6 +37,22 @@ Pomijamy tutaj narzędzia, które:
 
 #### Magnet AXIOM
 
-To zdecydowany lider wśród narzędzi do analityki śledczej. [Pakiet ten](https://www.magnetforensics.com/products/magnet-axiom/) składa się z dwóch osobnych narzędzi: [Process i Examine](https://support.magnetforensics.com/s/product-documentation) (w jednym operujesz na materiałach źródłowych, w drugim prowadzisz analitykę dowodów - oczywiście ma to sens w przypadku formalnego śledztwa, a nie zbierania wiedzy operacyjnej).
+To zdecydowany lider wśród narzędzi do analityki śledczej. [Pakiet ten](https://www.magnetforensics.com/products/magnet-axiom/) składa się z dwóch osobnych narzędzi: [Process i Examine](https://support.magnetforensics.com/s/product-documentation) (w jednym operujesz na materiałach źródłowych, w drugim prowadzisz analitykę dowodów - oczywiście ma to sens w przypadku formalnego śledztwa, a nie zbierania wiedzy operacyjnej). AXIOM wprawdzie skupia się głównie na platformie Windows i pozyskiwaniu dowodów z komputerów stacjonarnych - ale już praca na tych dowodach dotyczy wszystkich platform.
 
 AXIOM jest narzędziem płatnym - dostępna jest wersja trial (dostęp do niej wymaga jednak wcześniejszej weryfikacji potencjalnego klienta przez producenta), jak również w Internecie można znaleźć "złamane" starsze wersje 4.10.0.23663 i 3.11.0.19007 **bez malware**.
+
+#### Paraben E3
+
+Drugim z komercyjnych narzędzi, naszym zdaniem nawet przewyższającym AXIOM (zwłaszcza w przypadku obróbki platform innych niż Windows, w tym urządzeń Apple), jest Paraben E3, który posiada [darmową wersję](https://paraben.com/free-dfir-tools/), wprawdzie ograniczoną funkcjonalnie, ale nadal bardzo przydatną przy pracy z telefonami.
+
+#### narzędzia open source
+
+Powyższe 2 pakiety są narzędziami komercyjnymi (i to bardzo drogimi), posiadającymi autorskie rozwiązania do pracy z dowodami cyfrowymi - a więc operujemy w nich nie tylko na poziomie np. pojedynczych SMS-ów, zdjęć czy czegokolwiek innego, ale:
+- różne typy danych można łączyć w grupy (te same również, np. ułożony ciąg SMS-ów może być jednym dowodem)
+- dowody można łączyć w ramach "dochodzeń"
+- dane te można importować i eksportować, [dzielić się pracą analityczną](https://forensictools.pl/wspoldzielenie-czynnosci-analitycznych-z-wykorzystaniem-platformy-magnet-axiom/) itd.
+
+W przypadku narzędzi open source, główny nacisk położony jest na mechanizmy analizy pozyskanych danych źródłowych, zaś coś takiego jak "praca na dowodach" albo w ogóle nie istnieje, albo istnieje w szczątkowej formie. Niemniej jednak poniższe pakiety narzędzi są zdecydowanie warte polecenia do analizy (i późniejszej wizualizacji) danych pozyskanych przez Funkcjonariusza:
+
+- [SANS SIFT](https://www.sans.org/tools/sift-workstation/)
+- [Autopsy](https://www.autopsy.com/download/)
