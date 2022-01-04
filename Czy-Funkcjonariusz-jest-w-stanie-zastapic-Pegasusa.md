@@ -30,7 +30,7 @@ Funkcjonariusz w założeniu skupia się na samej eksfiltracji danych, natomiast
 ### Jakich konkretnie narzędzi warto spróbować?
 
 Pomijamy tutaj narzędzia, które:
-- nie mają wersji open source, darmowej, darmowej do użytku prywatnego, trial, albo choćby komercyjnej z niskim abonamentem miesięcznym
+- nie mają wersji open source, darmowej, darmowej do użytku prywatnego, trial, albo choćby komercyjnej-możliwej do użycia jednorazowo za racjonalną cenę
 - potrafią działać tylko i wyłącznie:
    - w oryginalnej sieci (np. analizatory ruchu sieciowego typu Wireshark)
    - na oryginalnym komputerze (np. analizatory RAM typu <a href="https://www.volatilityfoundation.org/releases">Volatility Framework</a> czy świetne skądinąd narzędzia <a href="https://www.nirsoft.net/">Nirsoft</a>),
