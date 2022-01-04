@@ -34,7 +34,7 @@ Pomijamy tutaj narzędzia, które:
 - potrafią działać tylko i wyłącznie:
    - w oryginalnej sieci (np. analizatory ruchu sieciowego typu Wireshark)
    - na oryginalnym komputerze (np. analizatory RAM typu <a href="https://www.volatilityfoundation.org/releases">Volatility Framework</a> czy świetne skądinąd narzędzia <a href="https://www.nirsoft.net/">Nirsoft</a>),
-   - na obrazie blokowym dysku (np. wszelkiego rodzaju narzędzia do odzyskiwania plików usuniętych
+   - na obrazie blokowym dysku (np. wszelkiego rodzaju narzędzia do odzyskiwania plików usuniętych)
 
 #### Magnet AXIOM
 
