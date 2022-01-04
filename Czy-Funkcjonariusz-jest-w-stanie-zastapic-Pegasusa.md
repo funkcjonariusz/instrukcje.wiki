@@ -86,9 +86,11 @@ Wszystkie te zasady mają w założeniu zapobiegać nadużyciom - zarówno tym i
 
 ##### Funkcjonariusz
 
-Funkcjonariusz oparty jest na zgoła odmiennych założeniach, pochodzących z systemów UNIX:
+Funkcjonariusz oparty jest na zgoła odmiennych założeniach:
 - operator ma władzę absolutną (tzw. uprawnienia root) nad własnymi urządzeniami, oraz nad eksfiltrowanymi danymi
 - wszystkie urządzenia należą prywatnie do operatora - a w przypadku [większych ataków](Planowanie-eksfiltracji-danych-z-wielkiej-firmy), do organizatora ataku
 - na urządzeniach włączone jest logowanie zdarzeń technicznych, umożliwiających [diagnozę ewentualnych problemów technicznych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Rozwiazywanie-problemow), ale nic ponad to
 - partycje z danymi (przynajmniej w przypadku podstawowego Funkcjonariusza) są [szyfrowane](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Wydajnosc-LUKS), z możliwością użycia 8 niezależnych kluczy dostępowych
 - w przypadku fizycznej utraty urządzenia, nie da się go odróżnić od zwykłego Kali Linuxa Live [bez znajomości hasła](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna)
+
+Oczywiście operator nadal może zostać rozliczony ze wszystkiego, co dzieje się [poza samymi urządzeniami](Na-co-uwazac-wchodzac-do-czyjegos-biura%3F) - w szczególności jeśli jego działania zostaną zarejestrowane przez [kamery](Kamery,-czujki-ruchu-i-centralny-monitoring). Dlatego też w każdym ataku powinno być jak najmniej improwizacji, a jak najwięcej [działań ściśle zaplanowanych i przećwiczonych](Planowanie-eksfiltracji-danych-z-wielkiej-firmy#ostrze%C5%BCenie).
