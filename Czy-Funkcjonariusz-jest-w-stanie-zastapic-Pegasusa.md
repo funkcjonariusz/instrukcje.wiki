@@ -46,9 +46,15 @@ AXIOM jest narzędziem płatnym - dostępna jest wersja trial (dostęp do niej w
 
 Drugim z komercyjnych narzędzi, naszym zdaniem nawet przewyższającym AXIOM (zwłaszcza w przypadku obróbki platform innych niż Windows, w tym urządzeń Apple), jest Paraben E3, który posiada [darmową wersję](https://paraben.com/free-dfir-tools/), wprawdzie ograniczoną funkcjonalnie, ale nadal bardzo przydatną przy pracy z telefonami.
 
+W przeciwieństwie do AXIOM, rejestracja jest tylko formalnością, a [link do pobrania](https://drive.google.com/file/d/1JPCIZxeSMNA5G8WbT0i711aYzc-G5SKJ/view?usp=sharing) przychodzi w mailu od razu po wypełnieniu formularza.
+
+#### FTK Forensic Toolkit
+
+Jeśli kojarzysz bardzo popularny, darmowy program FTK Imager - to jest właśnie [pełny pakiet](https://www.exterro.com/forensic-toolkit) do analizy śledczej, a nie tylko samo narzędzie do obrazowania dysków. Co ciekawe, wersję próbną można sobie [tak po prostu pobrać](https://accessdata.com/product-download/forensic-toolkit-ftk-version-7.1.0), bez wcześniejszej weryfikacji przez producenta, czy nawet próby rejestracji.
+
 #### narzędzia open source
 
-Powyższe 2 pakiety są narzędziami komercyjnymi (i to bardzo drogimi), posiadającymi autorskie rozwiązania do pracy z dowodami cyfrowymi - a więc operujemy w nich nie tylko na poziomie np. pojedynczych SMS-ów, zdjęć czy czegokolwiek innego, ale:
+Powyższe 3 pakiety są narzędziami komercyjnymi (i to bardzo drogimi), posiadającymi autorskie rozwiązania do pracy z dowodami cyfrowymi - a więc operujemy w nich nie tylko na poziomie np. pojedynczych SMS-ów, zdjęć czy czegokolwiek innego, ale:
 - różne typy danych można łączyć w grupy (te same również, np. ułożony ciąg SMS-ów może być jednym dowodem)
 - dowody można łączyć w ramach "dochodzeń"
 - dane te można importować i eksportować, [dzielić się pracą analityczną](https://forensictools.pl/wspoldzielenie-czynnosci-analitycznych-z-wykorzystaniem-platformy-magnet-axiom/) itd.
