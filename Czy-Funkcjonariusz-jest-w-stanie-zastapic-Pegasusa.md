@@ -19,4 +19,10 @@ Z tego też powodu funkcjonalność ta nie będzie szerzej omawiana, poprzestań
 
 ## Eksfiltracja danych
 
-O ile siłą Pegasusa jest zdalna infekcja, o tyle główną zaletą Funkcjonariusza jest właśnie wydajny silnik eksfiltracji danych. Cała operacja eksfiltracji jest w pełni zautomatyzowana, a kopiowanie danych oparte jest o ponad 400 unikalnych [reguł wykluczających](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) (dla różnych systemów operacyjnych, zarówno dla [telefonów](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) jak i [komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe)), które redukują ilość danych do skopiowania (na komputerach biurowych z Windows średnio o ok. 95%, na komórkach to bardzo mocno zależy od charakteru użycia konkretnego telefonu).
+O ile siłą Pegasusa jest zdalna infekcja, o tyle **główną zaletą Funkcjonariusza jest właśnie wydajny silnik eksfiltracji danych**. Cała operacja eksfiltracji jest w pełni zautomatyzowana, a kopiowanie danych oparte jest o ponad 400 unikalnych [reguł wykluczających](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) (dla różnych systemów operacyjnych, zarówno dla [telefonów](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) jak i [komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe)), które redukują ilość danych do skopiowania (na komputerach biurowych z Windows średnio o ok. 95%, na komórkach to bardzo mocno zależy od charakteru użycia konkretnego telefonu).
+
+## Analiza i korelacja danych, zarządzanie cyfrowymi dowodami
+
+Elementem Pegasusa jest dostępny z poziomu przeglądarki panel, za pomocą którego można przeglądać wybrane aspekty działania telefonu ofiary - np. przeglądać zdjęcia, listy rozmów, treści SMS-ów, wpisy w synchronizowanych kalendarzach Google Calendar itd.
+
+Funkcjonariusz w założeniu skupia się na samej eksfiltracji danych, natomiast układa je na docelowych dyskach w taki sposób, aby można było łatwo uzupełnić go z wybranymi narzędziami z zakresu tzw. computer forensic (do analizy danych, korelowania różnych fragmentów i pracy na zestawach dowodów cyfrowych).
