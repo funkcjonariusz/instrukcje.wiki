@@ -8,7 +8,7 @@ Pegasusa na poziomie technicznym można podzielić na kilkadziesiąt osobnych mo
 
 Możliwość w pełni zdalnej infekcji telefonów jest tak naprawdę główną przewagą konkurencyjną Pegasusa i powodem, dla którego używany jest właśnie on, a nie inne narzędzia, wyposażone w dużo lepszą analitykę dowodów (zwłaszcza, że Pegasus obsługuje tylko telefony i w ogóle nie da się połączyć w żadnym narzędziu dowodów pozyskanych z telefonu i komputera ofiary).
 
-## Lokalna infekcja
+## 2. Lokalna infekcja
 
 Funkcjonariusz umożliwia [lokalną infekcję telefonów, nośników luzem, jak i komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Modyfikacja-systemu-plikow). Należy jednak pamiętać, że użycie tej funkcjonalności na terenie Polski możliwe jest w zasadzie tylko i wyłącznie w celach testowych (laboratoryjnych, ćwiczebnych). Funkcjonalność ta została stworzona wyłącznie na potrzeby zagraniczne, dla oryginalnego projektu <a href="https://drivebadger.com/">Drive Badger</a>, do użycia:
 
@@ -17,11 +17,11 @@ Funkcjonariusz umożliwia [lokalną infekcję telefonów, nośników luzem, jak 
 
 Z tego też powodu funkcjonalność ta nie będzie szerzej omawiana, poprzestańmy tylko na stwierdzeniu, że wg naszej wiedzy, Funkcjonariusz realizuje lokalną infekcję sprawniej, niż wersja Pegasusa z 2016 roku (wówczas to wyciekły informacje nt. jego funkcjonalności - całkiem możliwe, że od tego czasu sytuacja uległa zmianie).
 
-## Eksfiltracja danych
+## 3. Eksfiltracja danych
 
 O ile siłą Pegasusa jest zdalna infekcja, o tyle **główną zaletą Funkcjonariusza jest właśnie wydajny silnik eksfiltracji danych**. Cała operacja eksfiltracji jest w pełni zautomatyzowana, a kopiowanie danych oparte jest o ponad 400 unikalnych [reguł wykluczających](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) (dla różnych systemów operacyjnych, zarówno dla [telefonów](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) jak i [komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe)), które redukują ilość danych do skopiowania (na komputerach biurowych z Windows średnio o ok. 95%, na komórkach to bardzo mocno zależy od charakteru użycia konkretnego telefonu).
 
-## Analiza i korelacja danych, zarządzanie cyfrowymi dowodami
+## 4. Analiza i korelacja danych, zarządzanie cyfrowymi dowodami
 
 Elementem Pegasusa jest dostępny z poziomu przeglądarki panel, za pomocą którego można przeglądać wybrane aspekty działania telefonu ofiary - np. przeglądać zdjęcia, listy rozmów, treści SMS-ów, wpisy w synchronizowanych kalendarzach Google Calendar itd.
 
@@ -52,17 +52,22 @@ W przeciwieństwie do AXIOM, rejestracja jest tylko formalnością, a [link do p
 
 Jeśli kojarzysz bardzo popularny, darmowy program FTK Imager - to jest właśnie [pełny pakiet](https://www.exterro.com/forensic-toolkit) do analizy śledczej, a nie tylko samo narzędzie do obrazowania dysków. Co ciekawe, wersję próbną można sobie [tak po prostu pobrać](https://accessdata.com/product-download/forensic-toolkit-ftk-version-7.1.0), bez wcześniejszej weryfikacji przez producenta, czy nawet próby rejestracji.
 
-#### narzędzia open source
+#### Autopsy
 
 Powyższe 3 pakiety są narzędziami komercyjnymi (i to bardzo drogimi), posiadającymi autorskie rozwiązania do pracy z dowodami cyfrowymi - a więc operujemy w nich nie tylko na poziomie np. pojedynczych SMS-ów, zdjęć czy czegokolwiek innego, ale:
 - różne typy danych można łączyć w grupy (te same również, np. ułożony ciąg SMS-ów może być jednym dowodem)
 - dowody można łączyć w ramach "dochodzeń"
 - dane te można importować i eksportować, [dzielić się pracą analityczną](https://forensictools.pl/wspoldzielenie-czynnosci-analitycznych-z-wykorzystaniem-platformy-magnet-axiom/) itd.
 
-W przypadku narzędzi open source, główny nacisk położony jest na mechanizmy analizy pozyskanych danych źródłowych, zaś coś takiego jak "praca na dowodach" albo w ogóle nie istnieje, albo istnieje w szczątkowej formie. Niemniej jednak poniższe pakiety narzędzi są zdecydowanie warte polecenia do analizy (i późniejszej wizualizacji) danych pozyskanych przez Funkcjonariusza:
+[Autopsy](https://www.autopsy.com/download/) (często używane w pakiecie z [The Sleuth Kit](https://www.sleuthkit.org/) do analizy obrazów dysków) to prawdopodobnie jedyne narzędzie open source, które usiłuje iść w tym samym kierunku.
+
+#### inne narzędzia open source
+
+Pozostałe polecane narzędzia open source są tak naprawdę po prostu specjalizowanymi dystrybucjami Linuxa, opartymi na Debianie lub Ubuntu, z dołożonymi ogólnie znanymi narzędziami do analizy konkretnych rzeczy (np. dobrze znany [RegRipper](https://www.kali.org/tools/regripper/) do analizy plików rejestru Windows), lepiej lub gorzej "poklejonymi" za pomocą autorskich skryptów.
+
+W przypadku tych dystrybucji, główny nacisk położony jest na analizę pozyskanych danych źródłowych za pomocą indywidualnych narzędzi (zamiast jednolitego interfejsu, typowego dla rozwiązań komercyjnych) - z tą różnicą, że każda z nich dostarcza kilkadziesiąt do kilkuset dodatkowych narzędzi, już sensownie skonfigurowanych i gotowych do pracy. Zaś coś takiego jak "praca na dowodach" czy "praca na śledztwach" albo w ogóle nie istnieje (bo pracuje się zawsze w kontekście "komputera" czy "dysku"), albo istnieje w szczątkowej formie (np. w SANS SIFT poprzez automatyczne tworzenie struktur katalogów z artefaktami).
 
 - [SANS SIFT](https://www.sans.org/tools/sift-workstation/)
-- [Autopsy](https://www.autopsy.com/download/) (często używane w pakiecie z [The Sleuth Kit](https://www.sleuthkit.org/) do analizy obrazów dysków)
 - [CAINE](https://www.caine-live.net/)
 - [CSI Linux](https://csilinux.com/)
 - [Parrot OS](https://www.parrotsec.org/)
