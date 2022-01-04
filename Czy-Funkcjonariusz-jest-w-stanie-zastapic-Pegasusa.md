@@ -72,3 +72,19 @@ W przypadku tych dystrybucji, główny nacisk położony jest na analizę pozysk
 - [CSI Linux](https://csilinux.com/)
 - [Parrot OS](https://www.parrotsec.org/)
 - [Kali Linux](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Kali-Linux) - ten sam, na którego nakładką jest Funkcjonariusz
+
+## 5. Nadzór i wykrywanie nadużyć
+
+W przypadku Pegasusa i w zasadzie każdego systemu, który ma być dopuszczony jako oficjalne narzędzie dla służb:
+- różne aktywności związane z bieżącą obsługą całego systemu podzielone są na role i przypisane do nich uprawnienia - np. operator podsłuchów nie ma możliwości wprowadzania zmian w konfiguracji systemu, a obsługa techniczna nie może podsłuchiwać ofiar
+- przy wprowadzaniu zmian konfiguracyjnych, jak również zakładaniu podsłuchów, obowiązuje albo "zasada czworga oczu" (czyli jedna osoba wykonuje, a druga patrzy na ekran i weryfikuje jej działania), albo - tam gdzie to technicznie wykonalne - mechanizm wersjonowania i przeglądu zmian (tzw. code review)
+- **operator podsłuchów jest tylko pionkiem, w pełni rozliczalnym ze swoich działań**
+
+Wszystkie te zasady mają w założeniu zapobiegać nadużyciom - zarówno tym indywidualnym (np. operator podejrzewa żonę o niewierność i chciałby ją podsłuchiwać), jak i instytucjonalnym (np. podsłuchiwanie polityków czy dziennikarzy). W praktyce, skoro w tym drugim przypadku ograniczenia i tak nie działają, to czy sprawiedliwe jest utrzymywanie tych pierwszych?
+
+Funkcjonariusz oparty jest na zgoła odmiennych założeniach, pochodzących z systemów UNIX:
+- operator ma władzę absolutną (tzw. uprawnienia root) nad własnymi urządzeniami, oraz nad eksfiltrowanymi danymi
+- wszystkie urządzenia należą prywatnie do operatora - a w przypadku [większych ataków](Planowanie-eksfiltracji-danych-z-wielkiej-firmy), do organizatora ataku
+- na urządzeniach włączone jest logowanie zdarzeń technicznych, umożliwiających [diagnozę ewentualnych problemów technicznych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Rozwiazywanie-problemow), ale nic ponad to
+- partycje z danymi (przynajmniej w przypadku podstawowego Funkcjonariusza) są [szyfrowane](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Wydajnosc-LUKS), z możliwością użycia 8 niezależnych kluczy dostępowych
+- w przypadku fizycznej utraty urządzenia, nie da się go odróżnić od zwykłego Kali Linuxa Live [bez znajomości hasła](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna)
