@@ -15,11 +15,11 @@ Funkcjonariusz umożliwia [lokalną infekcję telefonów, nośników luzem, jak 
 - w krajach (np. Brazylia, Wietnam, Chiny itd.), w których jest to dopuszczalne przez lokalne prawo
 - przez służby specjalne, poza terytorium Polski, wobec obcokrajowców
 
-Z tego też powodu funkcjonalność ta nie będzie szerzej omawiana, poprzestańmy tylko na stwierdzeniu, że wg naszej wiedzy, Funkcjonariusz realizuje lokalną infekcję sprawniej, niż wersja Pegasusa z 2016 roku (wówczas to wyciekły informacje nt. jego funkcjonalności - całkiem możliwe, że od tego czasu sytuacja uległa zmianie).
+Z tego też powodu funkcjonalność ta nie będzie szerzej omawiana, poprzestańmy tylko na stwierdzeniu, że wg naszej wiedzy, Funkcjonariusz realizuje lokalną infekcję telefonów (zwłaszcza Androida) sprawniej, niż wersja Pegasusa z 2016 roku (wówczas to wyciekły informacje nt. jego funkcjonalności - całkiem możliwe, że od tego czasu sytuacja uległa zmianie).
 
 ## 3. Eksfiltracja danych
 
-O ile siłą Pegasusa jest zdalna infekcja, o tyle **główną zaletą Funkcjonariusza jest właśnie wydajny silnik eksfiltracji danych**. Cała operacja eksfiltracji jest w pełni zautomatyzowana, a kopiowanie danych oparte jest o ponad 400 unikalnych [reguł wykluczających](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) (dla różnych systemów operacyjnych, zarówno dla [telefonów](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) jak i [komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe)), które redukują ilość danych do skopiowania (na komputerach biurowych z Windows średnio o ok. 95%, na komórkach to bardzo mocno zależy od charakteru użycia konkretnego telefonu).
+O ile siłą Pegasusa jest zdalna infekcja, o tyle **główną siłą Funkcjonariusza jest właśnie wydajny silnik eksfiltracji danych**. Cała operacja eksfiltracji jest w pełni zautomatyzowana, a kopiowanie danych oparte jest o ponad 400 unikalnych [reguł wykluczających](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) (dla różnych [systemów operacyjnych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Wspierane-systemy-operacyjne), zarówno dla [telefonów](https://github.com/funkcjonariusz/mobilny/wiki/Testowane-systemy) jak i [komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe)), które redukują ilość danych do skopiowania (na komputerach biurowych z Windows średnio o ok. 95%, na komórkach to bardzo mocno zależy od charakteru danych na konkretnym telefonie).
 
 ## 4. Analiza i korelacja danych, zarządzanie cyfrowymi dowodami
 
