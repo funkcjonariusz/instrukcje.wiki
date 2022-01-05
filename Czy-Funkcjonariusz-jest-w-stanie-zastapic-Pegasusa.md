@@ -25,7 +25,7 @@ O ile siłą Pegasusa jest zdalna infekcja, o tyle **główną siłą Funkcjonar
 
 Elementem Pegasusa jest dostępny z poziomu przeglądarki panel, za pomocą którego można przeglądać wybrane aspekty działania telefonu ofiary - np. przeglądać zdjęcia, listy rozmów, treści SMS-ów, wpisy w synchronizowanych kalendarzach Google Calendar itd.
 
-Funkcjonariusz w założeniu skupia się na samej eksfiltracji danych, natomiast układa je na docelowych dyskach w taki sposób, aby można było łatwo uzupełnić go z wybranymi narzędziami z zakresu tzw. computer forensic (do analizy danych, korelowania różnych fragmentów i pracy na zestawach dowodów cyfrowych).
+Funkcjonariusz w założeniu skupia się na **szybkim pozbawieniu ofiary kontroli nad jej danymi** - a pozyskane dane układa na docelowych dyskach w taki sposób, aby można było łatwo prowadzić ich analitykę z użyciem wybranych narzędzi z zakresu tzw. computer forensic (do analizy danych, korelowania różnych fragmentów i pracy na zestawach dowodów cyfrowych).
 
 ### Jakich konkretnie narzędzi warto spróbować?
 
