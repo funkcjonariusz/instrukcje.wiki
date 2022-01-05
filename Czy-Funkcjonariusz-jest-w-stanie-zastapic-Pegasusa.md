@@ -89,6 +89,7 @@ Wszystkie te zasady mają w założeniu zapobiegać nadużyciom - zarówno tym i
 ##### Funkcjonariusz
 
 Funkcjonariusz oparty jest na zgoła odmiennych założeniach:
+- aby [rozpocząć korzystanie z systemu](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Jak-zacz%C4%85%C4%87%3F), nie są potrzebne [jakiekolwiek zgody przełożonych](https://github.com/funkcjonariusz/projekt/wiki/Pytania#przecie%C5%BC-cba-kupi%C5%82o-pegasusa-wi%C4%99c-po-co-mi-funkcjonariusz)
 - operator ma władzę absolutną (tzw. uprawnienia root) nad własnymi urządzeniami, oraz nad eksfiltrowanymi danymi
 - wszystkie urządzenia należą prywatnie do operatora - a w przypadku [większych ataków](Planowanie-eksfiltracji-danych-z-wielkiej-firmy), do organizatora ataku
 - na urządzeniach włączone jest logowanie zdarzeń technicznych, umożliwiających [diagnozę ewentualnych problemów technicznych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Rozwiazywanie-problemow), ale nic ponad to
