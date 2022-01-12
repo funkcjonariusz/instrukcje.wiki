@@ -41,7 +41,7 @@ Jeśli z powyższych pytań kontrolnych wyszło, że Twoim celem są wszystkie (
 - jak forma zarządza komputerami, użytkownikami, ich dostępami, hasłami itp.? Active Directory? integracja z Azure? nakładki typu [ManageEngine](https://www.manageengine.com/pl/service-desk/) lub podobne?
 - czy biurowa sieć LAN wymaga autoryzacji [802.1x](http://kti.eti.pg.gda.pl/ktilab/radius/Opis%20uwierzytelniania%20metoda%20802.1x.pdf) albo ma inne zabezpieczenia? da się tak po prostu dostać IP po wpięciu do gniazdka? co "widać" z takiego IP: inne komputery obok, serwery biurowe, jakieś urządzenia typu rejestrator obrazu, dostęp do Internetu?
 - co z [szyfrowaniem dysków](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow)? firma ma jakieś zasady odgórnie nakazujące szyfrowanie np. wszystkich laptopów, albo wszystkich urządzeń wynoszonych poza biuro? a co z komputerami stacjonarnymi, które nie opuszczają biura?
-- a może firma używa bardzo prostego schematu haseł do Bitlockera? jesteś w stanie zdobyć dostęp do dokumentów (np. protokołów przekazania komputerów pracownikom), w których zapisane są hasła do poszczególnych komputerów? a jeśli masz już taki dostęp i uzyskałeś kilka realnych haseł, czy jesteś w stanie zaobserwować w nich schematy i wygenerować kolejne hasła?
+- a może firma używa bardzo prostego schematu haseł do [Bitlockera](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(Bitlocker))? jesteś w stanie zdobyć dostęp do dokumentów (np. protokołów przekazania komputerów pracownikom), w których zapisane są hasła do poszczególnych komputerów? a jeśli masz już taki dostęp i uzyskałeś kilka realnych haseł, czy jesteś w stanie zaobserwować w nich schematy i wygenerować kolejne hasła?
 
 #### Bezpieczeństwo osobowe:
 
