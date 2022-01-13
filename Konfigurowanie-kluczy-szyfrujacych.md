@@ -43,7 +43,9 @@ Funkcjonariusz wspiera 4 metody szyfrowania - wygląd klucza w każdej z nich je
 
 Hasła tworzone samodzielnie przez użytkownika, w przeciwieństwie do kluczy odzyskiwania, mogą mieć całkowicie różną postać - natomiast na podstawie samej postaci można wyciągnąć ciekawe wnioski, np.:
 
-- `August!2021` - tego typu hasła sugerują, że firma narzuca pracownikom częste zmiany haseł
+- `August!2021` - tego typu hasła sugerują dwie rzeczy:
+   - firma narzuca pracownikom częste zmiany haseł
+   - sam pracownik prawdopodobnie w innych miejscach też z przyzwyczajenia używa schematów haseł - możliwe że bardzo podobnych lub wręcz identycznych
 - `WAW.1817` - tego typu hasła sugerują trzy rzeczy:
     - hasło nie zostało wymyślone przez samego użytkownika, ale założone automatycznie (najczęściej podczas instalacji Windows na nowym komputerze)
     - poszczególne elementy tego hasła są prawdopodobnie związane z czynnikami naturalnymi (np. "WAW" może oznaczać komputer przydzielony pracownikowi w Warszawie, a "1817" jest prawdopodobnie albo numerem seryjnym komputera przydzielanym przez firmę podczas instalacji, albo numerem ewidencyjnym środka trwałego, albo wręcz fragmentem jakiegoś numeru seryjnego, który można znaleźć na obudowie komputera)
