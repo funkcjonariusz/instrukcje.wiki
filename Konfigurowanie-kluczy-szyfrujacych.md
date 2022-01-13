@@ -48,8 +48,8 @@ Hasła tworzone samodzielnie przez użytkownika, w przeciwieństwie do kluczy od
     - hasło nie zostało wymyślone przez samego użytkownika, ale założone automatycznie (najczęściej podczas instalacji Windows na nowym komputerze)
     - poszczególne elementy tego hasła są prawdopodobnie związane z czynnikami naturalnymi (np. "WAW" może oznaczać komputer przydzielony pracownikowi w Warszawie, a "1817" jest prawdopodobnie albo numerem seryjnym komputera przydzielanym przez firmę podczas instalacji, albo numerem ewidencyjnym środka trwałego, albo wręcz fragmentem jakiegoś numeru seryjnego, który można znaleźć na obudowie komputera)
     - w związku z tym, przewidzenie prawidłowego hasła dla danego komputera jest potencjalnie łatwe - tym łatwiejsze, im więcej wiedzy udało się nam zebrać o firmie, stosowanych w niej praktykach, sprzęcie komputerowym itp.
-- `MyVCBootPassword123`
-- `R3c0ve4y_p@sSw0rd`
+- `MyVCBootPassword123` - nawet nie patrząc na treść tego hasła, już sama jego budowa (brak znaków specjalnych i łatwa do zapamiętania forma) sugeruje, że jest to hasło do wpisywania ręcznego (którego nie można wkleić przez schowek)
+- `R3c0ve4y_p@sSw0rd` - jeśli treść hasła jest jakimś twierdzeniem, najprawdopodobniej jest ono prawdziwe (a przynajmniej użytkownik uznaje je za prawdziwe)
 - `mStVIozEkbCTq1KYqElbkkd3TKQGpRak` - długie i całkowicie losowe ciągi znaków sugerują dwie rzeczy:
    - pracownik najprawdopodobniej używa menedżera haseł (indywidualnego lub grupowego)
    - najprawdopodobniej nie jest to hasło do dysku (gdyż podczas uruchamiania komputera menedżer haseł nie jest jeszcze dostępny, a hasło w takiej postaci jest bardzo trudne i czasochłonne do wpisania ręcznie - ewentualnie może to być hasło do dysku maszyny wirtualnej, uruchamianej z poziomu Windows)
