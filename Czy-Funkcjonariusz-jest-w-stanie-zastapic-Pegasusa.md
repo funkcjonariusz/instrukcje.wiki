@@ -1,4 +1,4 @@
-Funkcjonariusz bywa porównywany do znanego i popularnego wśród służb specjalnych systemu <a href="https://payload.pl/czy-pegasus-jest-w-stanie-dalej-dzialac/">Pegasus</a>. W tym artykule postaramy się, nie wchodząc zbyt mocno w szczegóły techniczne, rzetelnie porównać funkcjonalności obu systemów od strony czysto użytkowej.
+Funkcjonariusz bywa porównywany do znanego i popularnego wśród służb specjalnych systemu [Pegasus](https://payload.pl/czy-pegasus-jest-w-stanie-dalej-dzialac/). W tym artykule postaramy się, nie wchodząc zbyt mocno w szczegóły techniczne, rzetelnie porównać funkcjonalności obu systemów od strony czysto użytkowej.
 
 Pegasusa na poziomie technicznym można podzielić na kilkadziesiąt osobnych modułów funkcjonalnych (głównie związanych ze zdalną infekcją oraz późniejszą analizą działań ofiary). Z punktu widzenia szeregowego operatora, można go jednak podzielić na 5 bloków funkcjonalnych:
 
@@ -10,7 +10,7 @@ Możliwość w pełni zdalnej infekcji telefonów jest tak naprawdę główną p
 
 ## 2. Lokalna infekcja
 
-Funkcjonariusz umożliwia [lokalną infekcję telefonów, nośników luzem, jak i komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Modyfikacja-systemu-plikow). Należy jednak pamiętać, że użycie tej funkcjonalności na terenie Polski możliwe jest w zasadzie tylko i wyłącznie w celach testowych (laboratoryjnych, ćwiczebnych). Funkcjonalność ta została stworzona wyłącznie na potrzeby zagraniczne, dla oryginalnego projektu <a href="https://drivebadger.com/">Drive Badger</a>, do użycia:
+Funkcjonariusz umożliwia [lokalną infekcję telefonów, nośników luzem, jak i komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Modyfikacja-systemu-plikow). Należy jednak pamiętać, że użycie tej funkcjonalności na terenie Polski możliwe jest w zasadzie tylko i wyłącznie w celach testowych (laboratoryjnych, ćwiczebnych). Funkcjonalność ta została stworzona wyłącznie na potrzeby zagraniczne, dla oryginalnego projektu [Drive Badger](https://drivebadger.com/), do użycia:
 
 - w krajach (np. Brazylia, Wietnam, Chiny itd.), w których jest to dopuszczalne przez lokalne prawo
 - przez służby specjalne, poza terytorium Polski, wobec obcokrajowców
@@ -35,7 +35,7 @@ Pomijamy tutaj narzędzia, które:
 - nie mają wersji open source, darmowej, darmowej do użytku prywatnego, trial, albo choćby komercyjnej-możliwej do użycia jednorazowo za racjonalną cenę
 - potrafią działać tylko i wyłącznie:
    - w oryginalnej sieci (np. analizatory ruchu sieciowego typu Wireshark)
-   - na oryginalnym komputerze (np. analizatory RAM typu <a href="https://www.volatilityfoundation.org/releases">Volatility Framework</a> czy świetne skądinąd narzędzia <a href="https://www.nirsoft.net/">Nirsoft</a>),
+   - na oryginalnym komputerze (np. analizatory RAM typu [Volatility Framework](https://www.volatilityfoundation.org/releases) czy świetne skądinąd narzędzia [Nirsoft](https://www.nirsoft.net/)),
    - na obrazie blokowym dysku (np. wszelkiego rodzaju narzędzia do odzyskiwania plików usuniętych)
 
 #### Magnet AXIOM
@@ -69,7 +69,7 @@ Pozostałe polecane narzędzia open source są tak naprawdę po prostu specjaliz
 
 W przypadku tych dystrybucji, główny nacisk położony jest na analizę pozyskanych danych źródłowych za pomocą indywidualnych narzędzi (zamiast jednolitego interfejsu, typowego dla rozwiązań komercyjnych) - z tą różnicą, że każda z nich dostarcza kilkadziesiąt do kilkuset dodatkowych narzędzi, już sensownie skonfigurowanych i gotowych do pracy. Zaś coś takiego jak "praca na dowodach" czy "praca na śledztwach" albo w ogóle nie istnieje (bo pracuje się zawsze w kontekście "komputera" czy "dysku"), albo istnieje w szczątkowej formie (np. w SANS SIFT poprzez automatyczne tworzenie struktur katalogów z artefaktami).
 
-- [SANS SIFT](https://www.sans.org/tools/sift-workstation/) - do pobrania gotowego obrazu maszyny w <a href="https://pliki.wiki/extension/ova">formacie OVA</a> musisz się zarejestrować, natomiast bez rejestracji pobierzesz instalatory dla Ubuntu i WSL (Windows 10)
+- [SANS SIFT](https://www.sans.org/tools/sift-workstation/) - do pobrania gotowego obrazu maszyny w [formacie OVA](https://pliki.wiki/extension/ova) musisz się zarejestrować, natomiast bez rejestracji pobierzesz instalatory dla Ubuntu i WSL (Windows 10)
 - [CAINE](https://www.caine-live.net/)
 - [CSI Linux](https://csilinux.com/)
 - [Parrot OS](https://www.parrotsec.org/)
