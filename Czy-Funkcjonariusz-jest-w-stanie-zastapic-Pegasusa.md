@@ -10,7 +10,14 @@ Możliwość w pełni zdalnej infekcji telefonów jest tak naprawdę główną p
 
 ## 2. Lokalna infekcja
 
-Funkcjonariusz umożliwia [lokalną infekcję telefonów, nośników luzem, jak i komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Modyfikacja-systemu-plikow). Należy jednak pamiętać, że użycie tej funkcjonalności na terenie Polski możliwe jest w zasadzie tylko i wyłącznie w celach testowych (laboratoryjnych, ćwiczebnych). Funkcjonalność ta została stworzona wyłącznie na potrzeby zagraniczne, dla oryginalnego projektu [Drive Badger](https://drivebadger.com/), do użycia:
+Funkcjonariusz umożliwia [lokalną infekcję telefonów, nośników luzem, jak i komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Modyfikacja-systemu-plikow), a więc np.:
+
+- podkładanie plików mogących stanowić materiał dowodowy (po ich znalezieniu już "oficjalnie")
+- podkładanie dowolnych innych plików - np. zdjęć sugerujących zdradę małżeńską itp.
+- wgrywanie wszelkiego rodzaju backdoorów, [kluczy pozwalających na dostęp zdalny](https://github.com/drivebadger/injectors-playground/tree/master/luks), podmianę lokalnych haseł itp.
+- wgrywanie oprogramowania typu spyware, pozwalającego otrzymywać dane z urządzenia również w przyszłości
+
+Należy jednak pamiętać, że użycie tej funkcjonalności na terenie Polski możliwe jest w zasadzie tylko i wyłącznie w celach testowych (laboratoryjnych, ćwiczebnych). Funkcjonalność ta została stworzona wyłącznie na potrzeby zagraniczne, dla oryginalnego projektu [Drive Badger](https://drivebadger.com/), do użycia:
 
 - w krajach (np. Brazylia, Wietnam, Chiny itd.), w których jest to dopuszczalne przez lokalne prawo
 - przez służby specjalne, poza terytorium Polski, wobec obcokrajowców
