@@ -1,6 +1,6 @@
-Funkcjonariusz bywa porównywany do znanego i popularnego wśród służb specjalnych systemu [Pegasus](https://payload.pl/czy-pegasus-jest-w-stanie-dalej-dzialac/). W tym artykule postaramy się, nie wchodząc zbyt mocno w szczegóły techniczne, rzetelnie porównać funkcjonalności obu systemów od strony czysto użytkowej.
+Funkcjonariusz bywa porównywany do znanego i popularnego wśród służb specjalnych systemu [Pegasus](https://payload.pl/czy-pegasus-jest-w-stanie-dalej-dzialac/). Poniżej porównamy funkcjonalności obu systemów od strony czysto użytkowej, nie wchodząc zbyt mocno w [szczegóły techniczne](https://tinyurl.com/pegasus-vs).
 
-Pegasusa [na poziomie technicznym](https://tinyurl.com/pegasus-vs) można podzielić na kilkadziesiąt osobnych modułów funkcjonalnych (głównie związanych ze zdalną infekcją oraz późniejszą analizą działań ofiary). Z punktu widzenia szeregowego operatora, można go jednak podzielić na 5 bloków funkcjonalnych:
+Pegasusa na poziomie technicznym można podzielić na kilkadziesiąt osobnych modułów funkcjonalnych (głównie związanych ze zdalną infekcją oraz późniejszą analizą działań ofiary). Z punktu widzenia szeregowego operatora, można go jednak podzielić na 5 bloków funkcjonalnych:
 
 <img src="https://payload.pl/wp-content/uploads/2022/01/pegasus-drawio-pl.png">
 
