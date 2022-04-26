@@ -110,7 +110,7 @@ Gdy rozpiszesz zgrubne ilości, kolejnym krokiem będzie przygotowanie roboczej 
 
 2. Naniesienie powyższych informacji o ilościach (tych, które udało się zebrać) na powyższy podział na strefy chronione.
 
-Mapa siedziby na tym etapie może wyglądać następująco:
+Mapa pojedynczego piętra przykładowej siedziby na tym etapie może wyglądać następująco:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/typologia-potockiej.png">
 
