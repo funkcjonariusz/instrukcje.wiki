@@ -69,11 +69,25 @@ Projekt architektoniczny, to nie tylko "wizja" architekta. To także projekt tec
 
 W kolejnych stuleciach wprowadzono [prawo budowlane](https://www.prawo.pl/akty/dz-u-1947-52-269,16779564.html), oraz rozmaite [normy](https://www.dnibetonu.com/wp-content/pdfs/2004/pogorzelski.pdf) i [wymogi](https://www.tooba.pl/porady/Formalnosci-przed-budowa-domu-20-punktow-ktore-musisz-poznac), jakie muszą spełniać nowo budowane budynki, co z biegiem lat jeszcze bardziej skłaniało wykonawców do tworzenia projektów uniwersalnych - stąd już w drugiej połowie XIX wieku większość nowych kamienic była w Polsce budowana w jednym z raptem kilkunastu wariantów, w tym w dużej części w tzw. [architekturze wiedeńskiej](https://uml.lodz.pl/files/public/dla_mieszkanca/o-miescie/inne_publikacje/TRYPOL_SCALONA.pdf). Stąd też w Warszawie, Łodzi, Poznaniu, czy większości innych miast, można spotkać mnóstwo budynków, których ogólny układ jest do siebie zaskakująco podobny.
 
-Uzbrojeni w taką wiedzę, dość szybko odnajdziemy w Internecie ogólny schemat pasujący do budynku w Poznaniu przy ul. Rolnej 53:
+Uzbrojeni w taką wiedzę, dość szybko odnajdziemy w Internecie ogólny plan parteru, pasujący do budynku w Poznaniu przy ul. Rolnej 53:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/typologia-rolna.png">
 
 Oczywiście już na pierwszy rzut oka widać, że ten konkretny budynek został dość mocno przerobiony, np. całe poddasze wraz z systemem kominowym jest lustrzanym odbiciem względem oryginalnego projektu. Są to jednak szczegóły, które o ile należy wziąć pod uwagę, to nie powinny jakoś istotnie przeszkadzać w planowaniu poruszania się po obiekcie w trakcie ataku.
+
+#### Podejście drugie: samodzielne odtworzenie możliwego układu pomieszczeń
+
+Czasem z jakiegoś powodu nie jesteśmy w stanie znaleźć w Internecie żadnego planu bazowego, który można by potem dostosować na potrzeby planowania ataku. Jeśli jednak dysponujemy odpowiednio wyraźnymi i kompletnymi zdjęciami, możemy spróbować taki plan sporządzić samodzielnie od zera.
+
+Przyjrzyjmy się ponownie powyższemu zdjęciu kamienicy, na początek skupiając się na oknach. Mamy tu dość standardowe okna typowe dla kamienic mieszkalnych, a więc spełniające już na etapie projektu kilka założeń:
+
+- [wysokość parapetu](http://wnetrza24.com/news-inf/34/9-rzeczy-ktore-musisz-wiedziec-budujac-dom-aby-dobrze-czuc-sie-w-jego-wnetrzach.html) 85 cm
+- różnica pomiędzy górną krawędzią okna a sufitem - co najmniej 20 cm
+- w przypadku prowadzenia drzwi na ścianach bocznych pokojów (tj. prostopadle do okna), odległość pomiędzy futryną drzwi a oknem musi być na tyle duża, aby płat okna nie był w stanie się zetknąć z płatem drzwi - konkretne odległości zależą od rozmieszczenia ścian, można jednak na początek przyjąć założenie, że drzwi umiejscowione są nie bliżej niż 1.5 metra od ściany z oknem
+
+
+http://wnetrza24.com/public/tiny_upload/images/15_s.jpg
+
 
 
 
