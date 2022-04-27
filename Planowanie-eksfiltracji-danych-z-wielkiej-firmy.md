@@ -112,7 +112,7 @@ Gdy rozpiszesz zgrubne ilości, kolejnym krokiem będzie przygotowanie roboczej 
 
 Mapa pojedynczego piętra przykładowej siedziby na tym etapie może wyglądać następująco:
 
-<img src="https://payload.pl/wp-content/uploads/2022/04/typologia-potockiej.png">
+<img src="https://payload.pl/wp-content/uploads/2022/04/typologia-legnica.png">
 
 Jeśli zebrałeś wystarczająco dużo informacji nt. atakowanej firmy, już na tym etapie powinieneś mieć zgrubną wizję ilości potrzebnego sprzętu, czasu i wielkości potrzebnej ekipy. Zanim przejdziesz dalej, zrób prosty eksperyment: pomnóż ilość sprzętu i wielkość ekipy przez 3. Jeśli zestawisz wynik tego mnożenia z publiczną wiedzą o firmie - czy **zdroworozsądkowo** te liczby są już na tyle duże, że na pewno nie zabraknie zasobów?
 - Jeśli tak - czyli jeśli rezerwa 200% od zakładanych parametrów jest zdroworozsądkowo wystarczająca, oznacza to, że idziesz w dobrym kierunku i możesz przejść dalej, stopniowo uszczegóławiając wiedzę i wyliczenia.
