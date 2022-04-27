@@ -39,7 +39,7 @@ Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
 
 Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzebujemy przyjrzeć się szerzej, niż tylko pojedynczemu budynkowi, właśnie ta dokumentacja jest nieocenionym uzupełnieniem, pokazującym proporcje budynków do siebie wzajemnie i do otoczenia, odległości, czy drogi dojazdowe.
 
-5. Trudniej dostępnym typem dokumentacji, bo rozproszonym pomiędzy lokalnymi urzędami i niedostępnym bezpośrednio przez Internet, za to bardzo szczegółowym, jest dokumentacja [budowlana](http://pinb.powiatpoznan.ibip.pl/public/?id=43219) i [przeciwpożarowa](https://strazserwis.pl/dokumentacja-ppoz/). Prezentowana wyżej mapka łódzkiej delegatury NIK została pierwotnie przygotowana właśnie na potrzeby takiej dokumentacji.
+5. Trudniej dostępnym typem dokumentacji, bo rozproszonym pomiędzy lokalnymi urzędami i niedostępnym bezpośrednio przez Internet (za to bez problemu dostępnym dla funkcjonariuszy policji i innych służb), za to bardzo szczegółowym, jest **dokumentacja [budowlana](http://pinb.powiatpoznan.ibip.pl/public/?id=43219) i [przeciwpożarowa](https://strazserwis.pl/dokumentacja-ppoz/)**. Prezentowana wyżej mapka łódzkiej delegatury NIK została pierwotnie przygotowana właśnie na potrzeby takiej dokumentacji.
 
 
 
