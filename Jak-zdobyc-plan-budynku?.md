@@ -43,7 +43,7 @@ Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzeb
 
 #### Zdjęcia, rejestry wizualne, usługi Google
 
-6. Najpopularniejszym rejestrem wizualnym jest oczywiście [Google Maps](https://www.google.com/maps/place/Rolna+53,+61-487+Pozna%C5%84/@52.3775223,16.9111833,17z/data=!3m1!4b1!4m5!3m4!1s0x47045ac4babb7323:0x3c069978ca5f3d18!8m2!3d52.377519!4d16.913372) połączone z [Google Street View](https://www.google.com/maps/place/Rolna+53,+61-487+Pozna%C5%84/@52.3776178,16.9130485,3a,75y,116.5h,90t/data=!3m7!1e1!3m5!1sS-MURpwahcx9YkTnPXYryw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DS-MURpwahcx9YkTnPXYryw%26cb_client%3Dsearch.gws-prod.gps%26w%3D360%26h%3D120%26yaw%3D116.49504%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656!4m5!3m4!1s0x47045ac4babb7323:0x3c069978ca5f3d18!8m2!3d52.377519!4d16.913372) - usługi te obejmują dziś właściwie cały świat.
+6. Najpopularniejszym rejestrem wizualnym jest oczywiście Google Maps wspomagane przez Google Street View - usługi te obejmują dziś właściwie cały świat, w tym nawet wioski, w których mieszka dosłownie po kilka osób.
 
 7. Zdjęcia budynku jak i wnętrz dostępne w Internecie - np. jako zdjęcie siedziby firmy, zdjęcia z jakichś mniej lub bardziej formalnych uroczystości lub imprez itp.
 
@@ -53,9 +53,12 @@ Zdjęcia pokazujące siedzibę tylko z zewnątrz tylko pozornie są nieprzydatne
 
 #### Przykładowy budynek
 
-Zanim przejdziemy do omówienia, czym konkretnie jest typologia budynków, zobaczmy pewien przykład. Celowo wybraliśmy taki budynek, dla którego pozornie nie ma dostępnych w Internecie żadnych materiałów poza zdjęciem z zewnątrz. Jest to bowiem budynek poznańskiej delegatury Agencji Bezpieczeństwa Wewnętrznego przy ul. Rolnej 53:
+Zanim przejdziemy do omówienia, czym konkretnie jest typologia budynków, zobaczmy pewien przykład. Celowo wybraliśmy taki budynek, dla którego pozornie nie ma dostępnych w Internecie żadnych materiałów poza zdjęciem z zewnątrz (oraz oczywiście danymi z [Google Maps](https://www.google.com/maps/place/Rolna+53,+61-487+Pozna%C5%84/@52.3775223,16.9111833,17z/data=!3m1!4b1!4m5!3m4!1s0x47045ac4babb7323:0x3c069978ca5f3d18!8m2!3d52.377519!4d16.913372) i [Google Street View](https://www.google.com/maps/place/Rolna+53,+61-487+Pozna%C5%84/@52.3776178,16.9130485,3a,75y,116.5h,90t/data=!3m7!1e1!3m5!1sS-MURpwahcx9YkTnPXYryw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DS-MURpwahcx9YkTnPXYryw%26cb_client%3Dsearch.gws-prod.gps%26w%3D360%26h%3D120%26yaw%3D116.49504%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656!4m5!3m4!1s0x47045ac4babb7323:0x3c069978ca5f3d18!8m2!3d52.377519!4d16.913372)).
+
+Jest to bowiem budynek poznańskiej delegatury Agencji Bezpieczeństwa Wewnętrznego przy ul. Rolnej 53:
 
 <img src="https://payload.pl/wp-content/uploads/2021/11/rolna53.png">
+
 
 Aby było ciekawiej, oficjalnie budynek ten udaje siedzibę Wojskowej Komendy Uzupełnień. Na oficjalnych stronach WKU można np. [znaleźć zdjęcia](https://wkupoznan.wp.mil.pl/pl/articlesaktualnosci/4-pozegnanie-z-wku-w-poznaniu/) z pożegnania ich wieloletniej pracownicy:
 
