@@ -1,1 +1,16 @@
-Aby móc sprawnie przeprowadzić [atak na dużą firmę](Planowanie-eksfiltracji-danych-z-wielkiej-firmy), wymagana jest sprawna współpraca co najmniej kilku osób. Współpraca, czyli nie tylko "ogólne zgranie" ze sobą tych osób, ale również zapoznanie z planami pomieszczeń, w których mają być prowadzone działania, oraz przećwiczenie w praktyce takich pozornie banalnych aspektów ataku, jak sprawne przechodzenie między pomieszczeniami, w których znajdują się kolejne komputery do eksfiltracji. W tym przechodzenie między strefami chronionymi (np. kartami dostępowymi), oraz w warunkach możliwego rejestrowania działań przez [kamery](Kamery,-czujki-ruchu-i-centralny-monitoring).
+Aby móc sprawnie przeprowadzić [atak na dużą firmę](Planowanie-eksfiltracji-danych-z-wielkiej-firmy), działającą w biurze większym niż pojedynczy open space, albo wręcz w kilku osobnych biurach, budynkach, miastach itp., wymagana jest sprawna współpraca co najmniej kilku osób.
+
+Sprawna współpraca, czyli nie tylko "ogólne zgranie" ze sobą tych osób, ale również zapoznanie z planami pomieszczeń, w których mają być prowadzone działania, oraz przećwiczenie w praktyce takich pozornie banalnych aspektów ataku, jak sprawne poruszanie się między pomieszczeniami, w których znajdują się kolejne komputery do eksfiltracji. Obejmuje to takie aspekty jak:
+
+- sprawne przemieszczanie się między strefami chronionymi (gdzie konieczne jest obejście zabezpieczeń, np. zdobycie kart dostępowych)
+- unikanie niepotrzebnego wzbudzania podejrzeń w warunkach możliwego rejestrowania działań przez [kamery](Kamery,-czujki-ruchu-i-centralny-monitoring)
+
+Niestety plany budynków w większości przypadków nie są dostępne tak po prostu dla każdego.
+
+## Skąd można wziąć plan budynku i/lub piętra?
+
+1. W przypadku budynków niedawno oddanych do eksploatacji, można próbować szukać w Internecie ofert sprzedaży lub wynajmu poszczególnych pięter albo powierzchni biurowych. Często jednym z załączników takiej oferty jest mniej lub bardziej dokładny rzut oferowanej powierzchni - nawet mniej dokładny rzut jest czymś, od czego można zacząć przygotowywać własną mapę.
+
+2. W przypadku budynków biurowych, wynajmowanych na mniejsze biura, firma obsługująca wynajem z pewnością dysponuje mapą piętra. Najczęściej można taką mapę pozyskać bez podpisywania żadnych umów typu NDA, po prostu udając klienta zainteresowanego wynajmem dużego biura, najlepiej całego piętra.
+
+Oczywiście należy się liczyć z tym, że aranżacja takiego piętra będzie się różnić od aranżacji piętra, na którym znajduje się nasz cel - jednak w przypadku wynajmu mało która firma inwestuje w trwałą przebudowę pomieszczeń. Najprawdopodobniej więc ewentualne różnice będą się sprowadzać do postawienia [przenośnych ścianek działowych](https://www.ajprodukty.pl/biuro-i-konferencja/scianki-dzialowe-i-dzwiekochlonne/scianki-podlogowe), oraz kwestii czysto estetycznych.
