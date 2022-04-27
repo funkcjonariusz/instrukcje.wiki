@@ -37,7 +37,7 @@ Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
 
 [Wyszukiwarka ta](https://uldk.gugik.gov.pl/) przyjmuje identyfikator działki, który z kolei można sprawdzić w rejestrze [Elektroniczne Księgi Wieczyste](https://ekw.ms.gov.pl/), albo po prostu nawigując po sąsiadujących działkach w samym Geoportalu.
 
-5. Trudniej dostępnym typem dokumentacji, bo rozproszonym pomiędzy lokalnymi urzędami i niedostępnym bezpośrednio przez Internet, za to bardzo szczegółowym, jest [dokumentacja przeciwpożarowa]{https://strazserwis.pl/dokumentacja-ppoz/). Prezentowana wyżej mapka łódzkiej delegatury NIK została pierwotnie przygotowana właśnie na potrzeby takiej dokumentacji.
+5. Trudniej dostępnym typem dokumentacji, bo rozproszonym pomiędzy lokalnymi urzędami i niedostępnym bezpośrednio przez Internet, za to bardzo szczegółowym, jest [dokumentacja przeciwpożarowa](https://strazserwis.pl/dokumentacja-ppoz/). Prezentowana wyżej mapka łódzkiej delegatury NIK została pierwotnie przygotowana właśnie na potrzeby takiej dokumentacji.
 
 
 
