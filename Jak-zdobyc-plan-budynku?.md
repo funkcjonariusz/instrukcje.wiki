@@ -83,10 +83,7 @@ Przyjrzyjmy się ponownie powyższemu zdjęciu kamienicy, na początek skupiają
 
 - [wysokość parapetu](http://wnetrza24.com/news-inf/34/9-rzeczy-ktore-musisz-wiedziec-budujac-dom-aby-dobrze-czuc-sie-w-jego-wnetrzach.html) 85 cm
 - różnica pomiędzy górną krawędzią okna a sufitem - co najmniej 20 cm
-- w przypadku prowadzenia drzwi na ścianach bocznych pokojów (tj. prostopadle do okna), odległość pomiędzy futryną drzwi a oknem musi być na tyle duża, aby płat okna nie był w stanie się zetknąć z płatem drzwi - konkretne odległości zależą od rozmieszczenia ścian, można jednak na początek przyjąć założenie, że drzwi umiejscowione są nie bliżej niż 1.5 metra od ściany z oknem
-
-
-http://wnetrza24.com/public/tiny_upload/images/15_s.jpg
+- w przypadku prowadzenia drzwi na ścianach bocznych pokojów (tj. prostopadle do okna), odległość pomiędzy futryną drzwi a oknem musi być na tyle duża, aby skrzydło okna nie było w stanie się zetknąć ze skrzydłem drzwi - konkretne odległości zależą od rozmieszczenia ścian, można jednak na początek przyjąć założenie, że drzwi umiejscowione są nie bliżej niż 1.5 metra od ściany z oknem
 
 
 
