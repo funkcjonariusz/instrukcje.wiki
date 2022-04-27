@@ -57,3 +57,8 @@ Zanim przejdziemy do omówienia, czym konkretnie jest typologia budynków, zobac
 
 <img src="https://payload.pl/wp-content/uploads/2021/11/rolna53.png">
 
+Aby było ciekawiej, oficjalnie budynek ten udaje siedzibę Wojskowej Komendy Uzupełnień. Na oficjalnych stronach WKU można np. [znaleźć zdjęcia](https://wkupoznan.wp.mil.pl/pl/articlesaktualnosci/4-pozegnanie-z-wku-w-poznaniu/) z pożegnania ich wieloletniej pracownicy:
+
+<img src="https://payload.pl/wp-content/uploads/2022/04/wku-pozegnanie-pracownicy.jpg" width="60%">
+
+
