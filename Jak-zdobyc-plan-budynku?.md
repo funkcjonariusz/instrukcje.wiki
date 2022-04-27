@@ -15,7 +15,7 @@ Niestety plany budynków w większości przypadków nie są dostępne tak po pro
 
 Oczywiście należy się liczyć z tym, że aranżacja takiego piętra będzie się różnić od aranżacji piętra, na którym znajduje się nasz cel - jednak w przypadku wynajmu mało która firma inwestuje w trwałą przebudowę pomieszczeń. Najprawdopodobniej więc ewentualne różnice będą się sprowadzać do postawienia [przenośnych ścianek działowych](https://www.ajprodukty.pl/biuro-i-konferencja/scianki-dzialowe-i-dzwiekochlonne/scianki-podlogowe), oraz kwestii czysto estetycznych.
 
-3. W przypadku urzędów, a także wielu budynków państwowych/miejskich/wojskowych, można próbować szukać w Internecie **dokumentacji przetargowej**, również związanej z przetargami zamkniętymi wiele lat temu - dokumentacja taka publikowana jest w tzw. Biuletynach Informacji Publicznej (BIP) i często jest aż nadmiernie szczegółowa - np. poniższa mapka przedstawia łódzką delegaturę NIK:
+3. W przypadku urzędów, a także wielu budynków państwowych/miejskich/wojskowych, można próbować szukać w Internecie **dokumentacji przetargowej**, również związanej z przetargami zamkniętymi wiele lat temu - dokumentacja taka publikowana jest w tzw. Biuletynach Informacji Publicznej (BIP) i często jest aż nadmiernie szczegółowa - np. poniższa mapka przedstawia [łódzką delegaturę NIK](https://bip.nik.gov.pl/zamowienia-publiczne/zakonczone/przetarg,449.html):
 
 <img src="https://payload.pl/wp-content/uploads/2022/02/nik-delegatura-w-lodzi.png">
 
