@@ -9,7 +9,7 @@ Niestety plany budynków w większości przypadków nie są dostępne tak po pro
 
 ## Skąd można wziąć plan budynku i/lub piętra?
 
-#### Oferty sprzedaży lub wynajmu
+#### Sprzedaż lub wynajem biur
 
 1. W przypadku budynków niedawno oddanych do eksploatacji, można próbować szukać w Internecie **ofert sprzedaży lub wynajmu poszczególnych pięter albo powierzchni biurowych**. Często jednym z załączników takiej oferty jest mniej lub bardziej dokładny rzut oferowanej powierzchni - nawet mniej dokładny rzut jest czymś, od czego można zacząć przygotowywać własną mapę.
 
@@ -23,10 +23,21 @@ Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
 - poddasze (w starszych budynkach mające bardzo niskie spady, co ogranicza możliwości np. ustawienia mebli, przez co również wymusza inną aranżację)
 - piwnica (często już na etapie budowy dzielona jest w inny sposób, niż pomieszczenia biurowe, najczęściej na dużo mniejsze fragmenty, które potem klient może dalej dzielić wg doraźnych potrzeb)
 
-### Przetargi
+#### Przetargi
 
-3. W przypadku siedzib urzędów, a także wielu budynków komunalnych/miejskich/wojskowych, można próbować szukać w Internecie **dokumentacji przetargowej**, również związanej z przetargami zamkniętymi wiele lat temu - dokumentacja taka publikowana jest w tzw. Biuletynach Informacji Publicznej (BIP) i często jest aż nadmiernie szczegółowa - np. poniższa mapka przedstawia [łódzką delegaturę NIK](https://bip.nik.gov.pl/zamowienia-publiczne/zakonczone/przetarg,449.html):
+3. W przypadku siedzib urzędów, a także wielu budynków komunalnych/miejskich/wojskowych, można próbować szukać w Internecie **dokumentacji przetargowej**, również związanej z przetargami zamkniętymi wiele lat temu - dokumentacja taka publikowana jest w tzw. Biuletynach Informacji Publicznej (BIP) i często jest aż nadmiernie szczegółowa - np. poniższa mapka przedstawia jedno z pięter [łódzkiej delegatury NIK](https://bip.nik.gov.pl/zamowienia-publiczne/zakonczone/przetarg,449.html):
 
 <img src="https://payload.pl/wp-content/uploads/2022/02/nik-delegatura-w-lodzi.png">
+
+#### Rejestry celowe
+
+4. W Polsce funkcjonuje całkiem sporo różnych rejestrów, w których można znaleźć dane o bardzo różnej szczegółowości. Bardzo ciekawym rejestrem jest [Ewidencja gruntów i budynków](https://www.geoportal.gov.pl/dane/dane-ewidencyjne) w [Geoportalu](https://www.geoportal.gov.pl/), pozwalająca na podejrzenie lokalizacji przestrzennej budynku na tle otoczenia, np.:
+
+<img src="https://www.geoportal.gov.pl/documents/10179/1090454/2_.PNG/b958aec4-be39-4107-8442-08074e6bbdbf?t=1628148426213">
+
+[Wyszukiwarka ta](https://uldk.gugik.gov.pl/) przyjmuje identyfikator działki, który z kolei można sprawdzić w rejestrze [Elektroniczne Księgi Wieczyste](https://ekw.ms.gov.pl/), 
+
+
+
 
 
