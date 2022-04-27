@@ -33,9 +33,9 @@ Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
 
 4. W Polsce funkcjonuje całkiem sporo różnych rejestrów, w których można znaleźć dane o bardzo różnej szczegółowości. Bardzo ciekawym rejestrem jest [Ewidencja gruntów i budynków](https://www.geoportal.gov.pl/dane/dane-ewidencyjne) w [Geoportalu](https://www.geoportal.gov.pl/), pozwalająca na podejrzenie lokalizacji przestrzennej budynku na tle otoczenia, np.:
 
-<img src="https://www.geoportal.gov.pl/documents/10179/1090454/2_.PNG/b958aec4-be39-4107-8442-08074e6bbdbf?t=1628148426213">
+<img src="https://www.geoportal.gov.pl/documents/10179/1090454/2_.PNG/b958aec4-be39-4107-8442-08074e6bbdbf?t=1628148426213" width="70%">
 
-[Wyszukiwarka ta](https://uldk.gugik.gov.pl/) przyjmuje identyfikator działki, który z kolei można sprawdzić w rejestrze [Elektroniczne Księgi Wieczyste](https://ekw.ms.gov.pl/), 
+[Wyszukiwarka ta](https://uldk.gugik.gov.pl/) przyjmuje identyfikator działki, który z kolei można sprawdzić w rejestrze [Elektroniczne Księgi Wieczyste](https://ekw.ms.gov.pl/), albo po prostu nawigując po sąsiadujących działkach w samym Geoportalu.
 
 
 
