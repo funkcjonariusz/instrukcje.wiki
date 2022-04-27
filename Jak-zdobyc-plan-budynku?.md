@@ -27,7 +27,7 @@ Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
 
 3. W przypadku siedzib urzędów, a także wielu budynków komunalnych/miejskich/wojskowych, można próbować szukać w Internecie **dokumentacji przetargowej**, również związanej z przetargami zamkniętymi wiele lat temu - dokumentacja taka publikowana jest w tzw. Biuletynach Informacji Publicznej (BIP) i często jest aż nadmiernie szczegółowa - np. poniższa mapka przedstawia jedno z pięter [łódzkiej delegatury NIK](https://bip.nik.gov.pl/zamowienia-publiczne/zakonczone/przetarg,449.html):
 
-<img src="https://payload.pl/wp-content/uploads/2022/02/nik-delegatura-w-lodzi.png">
+<img src="https://payload.pl/wp-content/uploads/2022/02/nik-delegatura-w-lodzi.png" alt="Najwyższa Izba Kontroli - Delegatura w Łodzi, ul. Kilińskiego 210">
 
 #### Rejestry celowe
 
@@ -57,7 +57,7 @@ Zanim przejdziemy do omówienia, czym konkretnie jest typologia budynków, zobac
 
 Jest to bowiem budynek poznańskiej delegatury Agencji Bezpieczeństwa Wewnętrznego przy ul. Rolnej 53:
 
-<img src="https://payload.pl/wp-content/uploads/2021/11/rolna53.png">
+<img src="https://payload.pl/wp-content/uploads/2021/11/rolna53.png" alt="Agencja Bezpieczeństwa Wewnętrznego - Delegatura w Poznaniu, ul. Rolna 53">
 
 
 Aby było ciekawiej, oficjalnie budynek ten udaje siedzibę Wojskowej Komendy Uzupełnień. Na oficjalnych stronach WKU można np. [znaleźć zdjęcia](https://wkupoznan.wp.mil.pl/pl/articlesaktualnosci/4-pozegnanie-z-wku-w-poznaniu/) z pożegnania ich wieloletniej pracownicy:
