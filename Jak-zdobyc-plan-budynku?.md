@@ -71,7 +71,7 @@ W kolejnych stuleciach wprowadzono prawo budowlane, oraz rozmaite normy i wymogi
 
 Stąd też w Warszawie, Łodzi, Poznaniu, czy większości innych miast, można spotkać mnóstwo budynków, których ogólny układ jest do siebie zaskakująco podobny. Jak się okazuje, dotyczy to również wspomnianego budynku w Poznaniu przy ul. Rolnej 53:
 
-<img src="https://payload.pl/wp-content/uploads/2022/04/typologia-rolna.jpg">
+<img src="https://payload.pl/wp-content/uploads/2022/04/typologia-rolna.png">
 
 
 
