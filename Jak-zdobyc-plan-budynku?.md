@@ -41,6 +41,12 @@ Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzeb
 
 5. Trudniej dostępnym typem dokumentacji, bo rozproszonym pomiędzy lokalnymi urzędami i niedostępnym bezpośrednio przez Internet, za to bardzo szczegółowym i bez problemu dostępnym dla mundurowych, jest **dokumentacja [budowlana](http://pinb.powiatpoznan.ibip.pl/public/?id=43219) i [przeciwpożarowa](https://strazserwis.pl/dokumentacja-ppoz/)**. Prezentowana wyżej mapka łódzkiej delegatury NIK została pierwotnie przygotowana właśnie na potrzeby takiej dokumentacji.
 
-#### Zdjęcia i rejestry wizualne
+#### Zdjęcia, rejestry wizualne, usługi Google
 
 6. Najpopularniejszym rejestrem wizualnym jest oczywiście [Google Maps](https://www.google.com/maps/place/Rolna+53,+61-487+Pozna%C5%84/@52.3775223,16.9111833,17z/data=!3m1!4b1!4m5!3m4!1s0x47045ac4babb7323:0x3c069978ca5f3d18!8m2!3d52.377519!4d16.913372) połączone z [Google Street View](https://www.google.com/maps/place/Rolna+53,+61-487+Pozna%C5%84/@52.3776178,16.9130485,3a,75y,116.5h,90t/data=!3m7!1e1!3m5!1sS-MURpwahcx9YkTnPXYryw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DS-MURpwahcx9YkTnPXYryw%26cb_client%3Dsearch.gws-prod.gps%26w%3D360%26h%3D120%26yaw%3D116.49504%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656!4m5!3m4!1s0x47045ac4babb7323:0x3c069978ca5f3d18!8m2!3d52.377519!4d16.913372) - usługi te obejmują dziś właściwie cały świat.
+
+7. Zdjęcia budynku jak i wnętrz dostępne w Internecie - np. jako zdjęcie siedziby firmy, zdjęcia z jakichś mniej lub bardziej formalnych uroczystości lub imprez itp.
+
+Zdjęcia pokazujące siedzibę tylko z zewnątrz tylko pozornie są nieprzydatne. Tak naprawdę, mając odpowiednio wyraźne zdjęcia budynku, jesteśmy w stanie z dość sporą dokładnością wyliczyć i rozrysować jego wnętrze. Służy do tego tzw. typologia budynków.
+
+## Typologia budynków
