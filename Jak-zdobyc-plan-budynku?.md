@@ -47,6 +47,12 @@ Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzeb
 
 7. Zdjęcia budynku jak i wnętrz dostępne w Internecie - np. jako zdjęcie siedziby firmy, zdjęcia z jakichś mniej lub bardziej formalnych uroczystości lub imprez itp.
 
-Zdjęcia pokazujące siedzibę tylko z zewnątrz tylko pozornie są nieprzydatne. Tak naprawdę, mając odpowiednio wyraźne zdjęcia budynku, jesteśmy w stanie z dość sporą dokładnością wyliczyć i rozrysować jego wnętrze. Służy do tego tzw. typologia budynków.
+Zdjęcia pokazujące siedzibę tylko z zewnątrz tylko pozornie są nieprzydatne. Tak naprawdę, mając odpowiednio wyraźne zdjęcia budynku, jesteśmy w stanie z dość sporą dokładnością wyliczyć i rozrysować jego wnętrze: podział na pomieszczenia, położenie ścian, drzwi, schodów itd. Służy do tego tzw. typologia budynków.
 
 ## Typologia budynków
+
+#### Poznań, Rolna 53, ukryta serwerownia ABW
+
+
+<img src="https://payload.pl/wp-content/uploads/2021/11/rolna53.png" width="70%">
+
