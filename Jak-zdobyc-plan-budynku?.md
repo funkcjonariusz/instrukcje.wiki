@@ -59,6 +59,23 @@ Jest to bowiem budynek poznańskiej delegatury Agencji Bezpieczeństwa Wewnętrz
 
 <img src="https://payload.pl/wp-content/uploads/2021/11/rolna53.png" alt="Agencja Bezpieczeństwa Wewnętrznego - Delegatura w Poznaniu, ul. Rolna 53">
 
+Na przykładzie tego właśnie budynku poniżej zaprezentujemy 2 różne podejścia do ustalenia jego planu.
+
+#### Podejście pierwsze: podobieństwo budynków
+
+Zacznijmy od uświadomienia sobie bardzo ważnego faktu: wielopoziomowych budynków nie stawia się "z głowy". Zanim zostanie wybudowany budynek, powstaje [projekt architektoniczny](https://www.extradom.pl/porady/artykul-projekty-architektoniczne-czym-roznia-sie-od-projektow-budowlanych) (czyli "wizja" budynku), który potem jest adaptowany do warunków prawnych, oraz ograniczeń fizycznych konkretnej działki budowlanej (jak np. poziom grząskości gruntu) - w efekcie czego powstaje projekt budowlany.
+
+Projekt architektoniczny, to nie tylko "wizja" architekta. To także projekt techniczny, a w nim, w przypadku wielopoziomowego budynku, setki lub nawet tysiące różnych obliczeń, związanych z nośnością i wytrzymałością. **Wykonanie takiego projektu od zera jest bardzo kosztowne** - stąd jeszcze w [epoce renesansu](http://zasoby.open.agh.edu.pl/~08tszymanski/data/chronologia.html) (!) zaczęto tworzyć pierwsze projekty uniwersalne, w oparciu o które można potem było możliwie szybko i tanio stawiać wiele podobnych do siebie budynków.
+
+W kolejnych stuleciach wprowadzono prawo budowlane, oraz rozmaite normy i wymogi, jakie muszą spełniać nowo budowane budynki, co jeszcze bardziej skłaniało wykonawców do tworzenia projektów uniwersalnych - stąd już w drugiej połowie XIX wieku większość nowych kamienic była w Polsce budowana w jednym z raptem kilku wariantów, głównie w tzw. [architekturze wiedeńskiej](https://uml.lodz.pl/files/public/dla_mieszkanca/o-miescie/inne_publikacje/TRYPOL_SCALONA.pdf).
+
+Stąd też w Warszawie, Łodzi, Poznaniu, czy większości innych miast, można spotkać mnóstwo budynków, których ogólny układ jest do siebie zaskakująco podobny. Jak się okazuje, dotyczy to również wspomnianego budynku w Poznaniu przy ul. Rolnej 53:
+
+<img src="https://payload.pl/wp-content/uploads/2022/04/typologia-rolna.jpg">
+
+
+
+
 
 Aby było ciekawiej, oficjalnie budynek ten udaje siedzibę Wojskowej Komendy Uzupełnień. Na oficjalnych stronach WKU można np. [znaleźć zdjęcia](https://wkupoznan.wp.mil.pl/pl/articlesaktualnosci/4-pozegnanie-z-wku-w-poznaniu/) z pożegnania ich wieloletniej pracownicy:
 
