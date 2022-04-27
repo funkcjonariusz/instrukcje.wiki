@@ -51,8 +51,9 @@ Zdjęcia pokazujące siedzibę tylko z zewnątrz tylko pozornie są nieprzydatne
 
 ## Typologia budynków
 
-#### Poznań, Rolna 53, ukryta serwerownia ABW
+#### Przykładowy budynek
 
+Zanim przejdziemy do omówienia, czym konkretnie jest typologia budynków, zobaczmy pewien przykład. Celowo wybraliśmy taki budynek, dla którego pozornie nie ma dostępnych w Internecie żadnych materiałów poza zdjęciem z zewnątrz. Jest to bowiem budynek poznańskiej delegatury Agencji Bezpieczeństwa Wewnętrznego przy ul. Rolnej 53:
 
-<img src="https://payload.pl/wp-content/uploads/2021/11/rolna53.png" width="70%">
+<img src="https://payload.pl/wp-content/uploads/2021/11/rolna53.png">
 
