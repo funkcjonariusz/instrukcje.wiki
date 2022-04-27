@@ -9,13 +9,23 @@ Niestety plany budynków w większości przypadków nie są dostępne tak po pro
 
 ## Skąd można wziąć plan budynku i/lub piętra?
 
+#### Oferty sprzedaży lub wynajmu
+
 1. W przypadku budynków niedawno oddanych do eksploatacji, można próbować szukać w Internecie **ofert sprzedaży lub wynajmu poszczególnych pięter albo powierzchni biurowych**. Często jednym z załączników takiej oferty jest mniej lub bardziej dokładny rzut oferowanej powierzchni - nawet mniej dokładny rzut jest czymś, od czego można zacząć przygotowywać własną mapę.
 
 2. W przypadku budynków biurowych, wynajmowanych na mniejsze biura, **firma obsługująca wynajem z pewnością dysponuje mapą piętra**. Najczęściej można taką mapę pozyskać bez podpisywania żadnych umów typu NDA, po prostu udając klienta zainteresowanego wynajmem dużego biura, najlepiej całego piętra.
 
 Oczywiście należy się liczyć z tym, że aranżacja takiego piętra będzie się różnić od aranżacji piętra, na którym znajduje się nasz cel - jednak w przypadku wynajmu mało która firma inwestuje w trwałą przebudowę pomieszczeń. Najprawdopodobniej więc ewentualne różnice będą się sprowadzać do postawienia [przenośnych ścianek działowych](https://www.ajprodukty.pl/biuro-i-konferencja/scianki-dzialowe-i-dzwiekochlonne/scianki-podlogowe), oraz kwestii czysto estetycznych.
 
-3. W przypadku urzędów, a także wielu budynków państwowych/miejskich/wojskowych, można próbować szukać w Internecie **dokumentacji przetargowej**, również związanej z przetargami zamkniętymi wiele lat temu - dokumentacja taka publikowana jest w tzw. Biuletynach Informacji Publicznej (BIP) i często jest aż nadmiernie szczegółowa - np. poniższa mapka przedstawia [łódzką delegaturę NIK](https://bip.nik.gov.pl/zamowienia-publiczne/zakonczone/przetarg,449.html):
+Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
+
+- parter (w którym znajduje się część wejściowa, co z oczywistych względów wymusza inną aranżację)
+- poddasze (w starszych budynkach mające bardzo niskie spady, co ogranicza możliwości np. ustawienia mebli, przez co również wymusza inną aranżację)
+- piwnica (często już na etapie budowy dzielona jest w inny sposób, niż pomieszczenia biurowe, najczęściej na dużo mniejsze fragmenty, które potem klient może dalej dzielić wg doraźnych potrzeb)
+
+### Przetargi
+
+3. W przypadku siedzib urzędów, a także wielu budynków komunalnych/miejskich/wojskowych, można próbować szukać w Internecie **dokumentacji przetargowej**, również związanej z przetargami zamkniętymi wiele lat temu - dokumentacja taka publikowana jest w tzw. Biuletynach Informacji Publicznej (BIP) i często jest aż nadmiernie szczegółowa - np. poniższa mapka przedstawia [łódzką delegaturę NIK](https://bip.nik.gov.pl/zamowienia-publiczne/zakonczone/przetarg,449.html):
 
 <img src="https://payload.pl/wp-content/uploads/2022/02/nik-delegatura-w-lodzi.png">
 
