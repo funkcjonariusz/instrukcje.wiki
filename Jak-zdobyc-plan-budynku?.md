@@ -35,7 +35,7 @@ Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
 
 <img src="https://www.geoportal.gov.pl/documents/10179/1090454/2_.PNG/b958aec4-be39-4107-8442-08074e6bbdbf?t=1628148426213" width="70%">
 
-[Wyszukiwarka ta](https://uldk.gugik.gov.pl/) przyjmuje identyfikator działki, który z kolei można sprawdzić w rejestrze [Elektroniczne Księgi Wieczyste](https://ekw.ms.gov.pl/), albo po prostu nawigując po sąsiadujących działkach w samym Geoportalu.
+[Wyszukiwarka ta](https://uldk.gugik.gov.pl/) przyjmuje identyfikator działki, który z kolei można sprawdzić w rejestrze [Elektroniczne Księgi Wieczyste](https://ekw.ms.gov.pl/), albo po prostu nawigując po sąsiadujących działkach w samym Geoportalu, zaczynając od jakiejś znanej po numerze, aż dojdziemy do tej właściwej.
 
 Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzebujemy przyjrzeć się szerzej, niż tylko pojedynczemu budynkowi (bo np. chcemy skoordynować wejście siłowe z zaskoczenia do kilku budynków jednocześnie), właśnie ta dokumentacja jest nieocenionym uzupełnieniem, pokazującym proporcje budynków do siebie wzajemnie i do otoczenia, odległości, czy drogi dojazdowe i kierunki podejścia.
 
