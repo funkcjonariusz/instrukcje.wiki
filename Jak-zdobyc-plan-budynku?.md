@@ -37,7 +37,7 @@ Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
 
 [Wyszukiwarka ta](https://uldk.gugik.gov.pl/) przyjmuje identyfikator działki, który z kolei można sprawdzić w rejestrze [Elektroniczne Księgi Wieczyste](https://ekw.ms.gov.pl/), albo po prostu nawigując po sąsiadujących działkach w samym Geoportalu.
 
-Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzebujemy przyjrzeć się szerzej, niż tylko pojedynczemu budynkowi, właśnie ta dokumentacja jest nieocenionym uzupełnieniem, pokazującym proporcje budynków do siebie wzajemnie i do otoczenia, odległości, czy drogi dojazdowe.
+Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzebujemy przyjrzeć się szerzej, niż tylko pojedynczemu budynkowi (bo np. chcemy skoordynować wejście siłowe z zaskoczenia do kilku budynków jednocześnie), właśnie ta dokumentacja jest nieocenionym uzupełnieniem, pokazującym proporcje budynków do siebie wzajemnie i do otoczenia, odległości, czy drogi dojazdowe i kierunki podejścia.
 
 5. Trudniej dostępnym typem dokumentacji, bo rozproszonym pomiędzy lokalnymi urzędami i niedostępnym bezpośrednio przez Internet, za to bardzo szczegółowym i bez problemu dostępnym dla mundurowych, jest **dokumentacja [budowlana](http://pinb.powiatpoznan.ibip.pl/public/?id=43219) i [przeciwpożarowa](https://strazserwis.pl/dokumentacja-ppoz/)**. Prezentowana wyżej mapka łódzkiej delegatury NIK została pierwotnie przygotowana właśnie na potrzeby takiej dokumentacji.
 
