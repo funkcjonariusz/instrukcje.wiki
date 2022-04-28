@@ -79,9 +79,11 @@ Oczywiście już na pierwszy rzut oka widać, że ten konkretny budynek został 
 
 Czasem z jakiegoś powodu nie jesteśmy w stanie znaleźć w Internecie żadnego planu bazowego, który można by potem dostosować na potrzeby planowania ataku. Jeśli jednak dysponujemy odpowiednio wyraźnymi i kompletnymi zdjęciami, możemy spróbować taki plan sporządzić samodzielnie od zera.
 
+Zasada ogólna jest bardzo prosta: rysujemy od zera bardzo prosty schemat budynku w oparciu o to, co widać na zdjęciach, po czym na podstawie wszelkiej wiedzy, którą udało się nam zebrać, **eliminujemy wszystko to, co nam do niego nie pasuje**.
+
 Przyjrzyjmy się ponownie powyższemu zdjęciu kamienicy, na początek skupiając się na oknach. Mamy tu dość standardowe okna typowe dla kamienic mieszkalnych, a więc spełniające już na etapie projektu kilka podstawowych założeń:
 
-- [wysokość parapetu](http://wnetrza24.com/news-inf/34/9-rzeczy-ktore-musisz-wiedziec-budujac-dom-aby-dobrze-czuc-sie-w-jego-wnetrzach.html) 85 cm
+- [wysokość parapetu](http://wnetrza24.com/news-inf/34/9-rzeczy-ktore-musisz-wiedziec-budujac-dom-aby-dobrze-czuc-sie-w-jego-wnetrzach.html) - najprawdopodobniej 85 cm
 - różnica pomiędzy górną krawędzią okna a sufitem - co najmniej 20 cm
 - w przypadku prowadzenia drzwi na ścianach bocznych pokojów (tj. prostopadle do okna), odległość pomiędzy futryną drzwi a oknem musi być na tyle duża, aby skrzydło okna nie było w stanie się zetknąć ze skrzydłem drzwi - konkretne odległości zależą od rozmieszczenia ścian, można jednak na początek przyjąć robocze założenie, że drzwi umiejscowione są nie bliżej niż 1.5 metra od ściany z oknem
 
