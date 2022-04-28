@@ -75,7 +75,7 @@ Uzbrojeni w taką wiedzę, dość szybko odnajdziemy w Internecie ogólny plan p
 
 Oczywiście już na pierwszy rzut oka widać, że ten konkretny budynek został dość mocno przerobiony, np. całe poddasze wraz z systemem kominowym jest lustrzanym odbiciem względem oryginalnego projektu. Są to jednak szczegóły, które o ile należy wziąć pod uwagę, to nie powinny jakoś istotnie przeszkadzać w planowaniu poruszania się po obiekcie w trakcie ataku.
 
-#### Podejście drugie: samodzielne odtworzenie możliwego układu pomieszczeń
+#### Podejście drugie: samodzielne odtworzenie możliwego układu pomieszczeń drogą eliminacji
 
 Czasem z jakiegoś powodu nie jesteśmy w stanie znaleźć w Internecie żadnego planu bazowego, który można by potem dostosować na potrzeby planowania ataku. Jeśli jednak dysponujemy odpowiednio wyraźnymi i kompletnymi zdjęciami, możemy spróbować taki plan sporządzić samodzielnie od zera.
 
@@ -90,5 +90,8 @@ Przy odrobinie szczęścia w Internecie da się czasem znaleźć zdjęcia pokazu
 <img src="https://wkupoznan.wp.mil.pl/u/img_6016.jpg" width="60%">
 
 <img src="https://wkupoznan.wp.mil.pl/u/img_6032.jpg" width="60%">
+
+Warto zwrócić uwagę nie tylko na to, co widać na tych zdjęciach, ale również na to, czego bezpośrednio nie widać - np. z [zasad eksponowania polskiej flagi państwowej](https://www.nist.gov.pl/files/zalacznik/1488379373_Broszura%20MSWiA.pdf) wynika wprost, gdzie **nie mogą** być umiejscowione drzwi w pomieszczeniu, w którym wykonano te zdjęcia. Jeśli wyeliminujemy również te fragmenty ścian, na których wprost drzwi nie widać, to zostaje nam tylko jedna ściana, a w ramach niej niecałe 1.8 metra, w ramach których musi się zmieścić futryna o szerokości co najmniej 0.8 metra.
+
 
 
