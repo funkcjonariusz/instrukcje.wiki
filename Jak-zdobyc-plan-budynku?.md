@@ -97,5 +97,11 @@ Warto zwrócić uwagę nie tylko na to, co widać na tych zdjęciach, ale równi
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/wku-pokoj-szkic.png">
 
+W analogiczny sposób należy rozrysować sobie cały budynek, w 2 lub 3 rzutach:
+
+- bocznym i/lub przednim - zależnie od zdjęć, którymi dysponujemy
+- górnym - można go stworzyć od zera, mając chociaż jeden z powyższych rzutów
+
+Punktem wyjścia powinno być to, co wprost widać, czyli okna - a następnie to, czego nie widać, czyli podłogi oraz ściany między oknami. Mając wstępny szkic, można zacząć zawężać kolejne elementy, podobnie jak powyższy przykład z lokalizacją drzwi - zdjęcia elewacji zewnętrznej nie powiedzą nam wprost, w którym dokładnie miejscu są np. jakieś drzwi, mogą jednak dość dokładnie powiedzieć, **gdzie ich być nie może** (przynajmniej zgodnie ze sztuką budowlaną). Zbierając i dokładając coraz to kolejne ograniczenia tego typu, od pewnego momentu będziemy w stanie z bardzo dużym przybliżeniem rozrysować faktyczny układ pomieszczeń.
 
 
