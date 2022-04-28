@@ -79,29 +79,37 @@ Oczywiście już na pierwszy rzut oka widać, że ten konkretny budynek został 
 
 Czasem z jakiegoś powodu nie jesteśmy w stanie znaleźć w Internecie żadnego planu bazowego, który można by potem dostosować na potrzeby planowania ataku. Jeśli jednak dysponujemy odpowiednio wyraźnymi i kompletnymi zdjęciami, możemy spróbować taki plan sporządzić samodzielnie od zera.
 
-Zasada ogólna jest bardzo prosta: rysujemy od zera bardzo prosty schemat budynku w oparciu o to, co widać na zdjęciach, po czym na podstawie wszelkiej wiedzy, którą udało się nam zebrać, **eliminujemy wszystko to, co nam do niego nie pasuje**.
+Zasada ogólna jest bardzo prosta: rysujemy od zera bardzo prosty schemat budynku w oparciu o to, co widać na zdjęciach, po czym na podstawie wszelkiej wiedzy, jaką uda się nam zebrać, po kolei **eliminujemy wszystko to, co nam do niego nie pasuje**.
 
 Przyjrzyjmy się ponownie powyższemu zdjęciu kamienicy, na początek skupiając się na oknach. Mamy tu dość standardowe okna typowe dla kamienic mieszkalnych, a więc spełniające już na etapie projektu kilka podstawowych założeń:
 
 - [wysokość parapetu](http://wnetrza24.com/news-inf/34/9-rzeczy-ktore-musisz-wiedziec-budujac-dom-aby-dobrze-czuc-sie-w-jego-wnetrzach.html) - najprawdopodobniej 85 cm
-- różnica pomiędzy górną krawędzią okna a sufitem - co najmniej 20 cm
+- różnica pomiędzy górną krawędzią okna a sufitem - co najmniej 20 cm (patrząc zaś na odległość pionową między zewnętrznymi krawędziami okien, będzie to najprawdopodobniej właśnie tyle, ew. z dokładnością do kilku dodatkowych centymetrów)
 - w przypadku prowadzenia drzwi na ścianach bocznych pokojów (tj. prostopadle do okna), odległość pomiędzy futryną drzwi a oknem musi być na tyle duża, aby skrzydło okna nie było w stanie się zetknąć ze skrzydłem drzwi - konkretne odległości zależą od rozmieszczenia ścian, można jednak na początek przyjąć robocze założenie, że drzwi umiejscowione są nie bliżej niż 1.5 metra od ściany z oknem
 
-Przy odrobinie szczęścia w Internecie da się czasem znaleźć zdjęcia pokazujące wnętrza budynku - w tym akurat przypadku, na stronie poznańskiej WKU można znaleźć zdjęcia z [pożegnania ich wieloletniej pracownicy](https://wkupoznan.wp.mil.pl/pl/articlesaktualnosci/4-pozegnanie-z-wku-w-poznaniu/):
+Przy odrobinie szczęścia w Internecie da się czasem znaleźć zdjęcia pokazujące wnętrza budynku - w tym akurat przypadku, na stronie poznańskiej WKU można znaleźć zdjęcia z [pożegnania ich wieloletniej pracownicy](https://wkupoznan.wp.mil.pl/pl/articlesaktualnosci/4-pozegnanie-z-wku-w-poznaniu/), m.in. te dwa:
 
 <img src="https://wkupoznan.wp.mil.pl/u/img_6016.jpg" width="60%">
 
 <img src="https://wkupoznan.wp.mil.pl/u/img_6032.jpg" width="60%">
 
-Warto zwrócić uwagę nie tylko na to, co widać na tych zdjęciach, ale również na to, czego bezpośrednio nie widać - np. z [zasad eksponowania polskiej flagi państwowej](https://www.nist.gov.pl/files/zalacznik/1488379373_Broszura%20MSWiA.pdf) wynika wprost, gdzie **nie mogą** być umiejscowione drzwi w pomieszczeniu, w którym wykonano te zdjęcia. Jeśli wyeliminujemy również te fragmenty ścian, na których wprost drzwi nie widać, to zostaje nam tylko jedna ściana, a w ramach niej niecałe 1.8 metra, w ramach których musi się zmieścić futryna o szerokości co najmniej 0.8 metra. Zobrazujmy to:
+Warto zwrócić uwagę nie tylko na to, co widać na tych zdjęciach, ale również na to, czego bezpośrednio nie widać - np. z [zasad eksponowania polskiej flagi państwowej](https://www.nist.gov.pl/files/zalacznik/1488379373_Broszura%20MSWiA.pdf) wynika wprost, gdzie **nie mogą** być umiejscowione drzwi w pomieszczeniu, w którym wykonano te zdjęcia. Jeśli wyeliminujemy również te fragmenty ścian, na których wprost drzwi nie widać, to zostaje nam tylko jedna ściana, a w ramach niej niecałe 1.8 metra, w ramach których musi się zmieścić futryna o szerokości co najmniej 0.8 metra.
+
+Zobrazujmy całą tą wiedzę:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/wku-pokoj-szkic.png">
 
-W analogiczny sposób należy rozrysować sobie cały budynek, w 2 lub 3 rzutach:
+Powyższy rysunek celowo wygląda niedbale - ma bowiem pokazywać również samą technikę jego wykonania, tj. na szybko, od ręki. Jest to bowiem wersja robocza, która będzie często modyfikowana w miarę ustalania nowych faktów - więc tworzenie takiego rysunku od razu na komputerze najczęściej nie ma sensu.
 
-- bocznym i/lub przednim - zależnie od zdjęć, którymi dysponujemy
-- górnym - można go stworzyć od zera, mając chociaż jeden z powyższych rzutów
+W analogiczny sposób należy rozrysować sobie cały budynek w 3 rzutach:
 
-Punktem wyjścia powinno być to, co wprost widać, czyli okna - a następnie to, czego nie widać, czyli podłogi oraz ściany między oknami. Mając wstępny szkic, można zacząć zawężać kolejne elementy, podobnie jak powyższy przykład z lokalizacją drzwi - zdjęcia elewacji zewnętrznej nie powiedzą nam wprost, w którym dokładnie miejscu są np. jakieś drzwi, mogą jednak dość dokładnie powiedzieć, **gdzie ich być nie może** (przynajmniej zgodnie ze sztuką budowlaną). Zbierając i dokładając coraz to kolejne ograniczenia tego typu, od pewnego momentu będziemy w stanie z bardzo dużym przybliżeniem rozrysować faktyczny układ pomieszczeń.
+- na początek bocznym i przednim - zgodnie ze zdjęciami elewacji zewnętrznej, którymi dysponujemy, nanosząc kolejne informacje na tak narysowane schematy
+- mając już odpowiednio uszczegółowione powyższe rzuty, dodajemy rzut górny: na początek w postaci pustego prostokąta, w który następnie wrysowujemy okna i ściany między nimi (przenosząc je z rzutu bocznego i przedniego), a potem wszelkie inne szczegóły, np. przewód kominowy, czy cokolwiek zdołaliśmy ustalić
+
+Mając już tak przygotowany rzut górny, możemy zacząć wyliczać i kolejno eliminować na nim to, czego na zdjęciach nie widać - zaczynając od ustalenia możliwego maksymalnego rozstawu drzwi pomiędzy pomieszczeniami, aby potem stopniowo ten rozstaw zawężać (wyliczając, gdzie tych drzwi zgodnie ze sztuką budowlaną być nie powinno, gdyż powodowałyby konflikt np. z oknami, bądź kolejnymi drzwiami na prostopadłej ścianie).
+
+Oczywiście tak rozrysowany układ pomieszczeń nie będzie oczywiście zawierał żadnych szczegółów dot. ich aranżacji ani konkretnego zastosowania. Jednak komputery, szczególnie ich większe skupiska, a także serwery, mają jednak kilka cech ułatwiających określenie ich lokalizacji:
+
+- pobór prądu (głównie przez serwery; w tym przypadku ABW w związku z [przetargiem 18/ZP/2020](https://bip.abw.gov.pl/bip/rejestr/485,dok.html) opublikowała [informacje o łączach energetycznych i zużyciu energii](https://sluzbyiobywatel.pl/wp-content/uploads/2021/05/Zal._nr_1_do_SIWZ-ABW.pdf) przez swoje [poszczególne siedziby](https://sluzbyiobywatel.pl/abw-ujawnia-liste-nieruchomosci))
 
 
