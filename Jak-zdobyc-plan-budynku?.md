@@ -93,13 +93,13 @@ Przy odrobinie szczęścia w Internecie da się czasem znaleźć zdjęcia pokazu
 
 <img src="https://wkupoznan.wp.mil.pl/u/img_6032.jpg" width="60%">
 
-Warto zwrócić uwagę nie tylko na to, co widać na tych zdjęciach, ale również na to, czego bezpośrednio nie widać - np. z [zasad eksponowania polskiej flagi państwowej](https://www.nist.gov.pl/files/zalacznik/1488379373_Broszura%20MSWiA.pdf) wynika wprost, gdzie **nie mogą** być umiejscowione drzwi w pomieszczeniu, w którym wykonano te zdjęcia. Jeśli wyeliminujemy również te fragmenty ścian, na których wprost drzwi nie widać, to zostaje nam tylko jedna ściana, a w ramach niej niecałe 1.8 metra, w ramach których musi się zmieścić futryna o szerokości co najmniej 0.8 metra.
+Warto zwrócić uwagę nie tylko na to, co widać na tych zdjęciach, ale również na to, czego bezpośrednio nie widać - np. z [zasad eksponowania polskiej flagi państwowej](https://www.nist.gov.pl/files/zalacznik/1488379373_Broszura%20MSWiA.pdf) oraz [godła](https://isp.policja.pl/isp/aktualnosci/4786,Zasady-oraz-dobre-praktyki-godnego-postepowania-wobec-polskich-symboli-panstwowy.html) wynika wprost, gdzie **nie mogą** być umiejscowione drzwi w pomieszczeniu, w którym wykonano te zdjęcia. Jeśli wyeliminujemy również te fragmenty ścian, na których wprost drzwi nie widać, to zostaje nam tylko jedna ściana, a w ramach niej niecałe 1.8 metra, w ramach których musi się zmieścić futryna o szerokości co najmniej 0.8 metra.
 
 Zobrazujmy całą tą wiedzę:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/wku-pokoj-szkic.png">
 
-Powyższy rysunek celowo wygląda niedbale - ma bowiem demonstrować również samą technikę jego wykonania, tj. na szybko, od ręki. Jest to bowiem wersja robocza, która będzie często modyfikowana w miarę ustalania nowych faktów - więc tworzenie takiego rysunku od razu na komputerze najczęściej nie ma sensu.
+Powyższy rysunek celowo wygląda niedbale - ma bowiem demonstrować również samą technikę jego wykonania, tj. na szybko, od ręki. Jest to bowiem wersja robocza, która będzie często modyfikowana w miarę ustalania nowych faktów - więc tworzenie takiego rysunku od razu [na komputerze](https://app.diagrams.net/) najczęściej nie ma sensu.
 
 W analogiczny sposób należy rozrysować sobie cały budynek w 3 rzutach:
 
