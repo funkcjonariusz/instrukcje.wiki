@@ -108,7 +108,13 @@ W analogiczny sposób należy rozrysować sobie cały budynek w 3 rzutach:
 
 Mając już tak przygotowany rzut górny, możemy zacząć wyliczać i kolejno eliminować na nim to, czego na zdjęciach nie widać - zaczynając od ustalenia możliwego maksymalnego rozstawu drzwi pomiędzy pomieszczeniami, aby potem stopniowo ten rozstaw zawężać (wyliczając, gdzie tych drzwi zgodnie ze sztuką budowlaną być nie powinno, gdyż powodowałyby konflikt np. z oknami, bądź kolejnymi drzwiami na prostopadłej ścianie).
 
-Tak rozrysowany układ pomieszczeń nie będzie oczywiście zawierał żadnych szczegółów dot. ich aranżacji ani konkretnego zastosowania. Jednak komputery, szczególnie ich większe skupiska, a także serwery, mają jednak kilka cech ułatwiających określenie ich lokalizacji:
+Tak rozrysowany układ pomieszczeń nie będzie oczywiście zawierał żadnych szczegółów dot. ich aranżacji ani konkretnego zastosowania. Tutaj jednak interesuje nas pewien przypadek szczególny, czyli lokalizacja komputerów i serwerów. Te zaś mają kilka cech ułatwiających określenie ich lokalizacji:
+
+- konieczność [prawidłowego ustawienia](https://www.swiat-szkla.pl/aktualnoci/139-wydanie-1-2005/2014-ochrona-przed-sloncem-w-miejscu-pracy-z-komputerem.html) względem światła słonecznego (czyli okien) - z dużym prawdopodobieństwem można założyć, że podmiot warty atakowania zarazem jest podmiotem dbającym o spełnienie podstawowych przepisów BHP, a zatem na rozrysowanym wcześniej rzucie górnym można wyeliminować obszary, na których nie należy spodziewać się stanowisk pracy z laptopem lub monitorem zewnętrznym
+- generowanie dodatkowego ciepła w pomieszczeniu (pojedynczy laptop niekoniecznie generuje zauważalną ilość ciepła, ale kilka-kilkanaście laptopów już jak najbardziej - można więc wstępnie założyć, że w pomieszczeniach bez bezpośredniej wentylacji będą co najwyżej serwery, albo pojedyncze stanowiska komputerowe, natomiast większe skupiska stanowisk będą w pomieszczeniach z uchylnym oknem, względnie klimatyzacją)
+
+
+
 
 - pobór prądu (głównie przez serwery; w tym przypadku ABW w związku z [przetargiem 18/ZP/2020](https://bip.abw.gov.pl/bip/rejestr/485,dok.html) opublikowała [informacje o łączach energetycznych i zużyciu energii](https://sluzbyiobywatel.pl/wp-content/uploads/2021/05/Zal._nr_1_do_SIWZ-ABW.pdf) przez swoje [poszczególne siedziby](https://sluzbyiobywatel.pl/abw-ujawnia-liste-nieruchomosci))
 
