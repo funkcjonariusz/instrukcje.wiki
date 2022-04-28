@@ -93,7 +93,7 @@ Przy odrobinie szczęścia w Internecie da się czasem znaleźć zdjęcia pokazu
 
 Warto zwrócić uwagę nie tylko na to, co widać na tych zdjęciach, ale również na to, czego bezpośrednio nie widać - np. z [zasad eksponowania polskiej flagi państwowej](https://www.nist.gov.pl/files/zalacznik/1488379373_Broszura%20MSWiA.pdf) wynika wprost, gdzie **nie mogą** być umiejscowione drzwi w pomieszczeniu, w którym wykonano te zdjęcia. Jeśli wyeliminujemy również te fragmenty ścian, na których wprost drzwi nie widać, to zostaje nam tylko jedna ściana, a w ramach niej niecałe 1.8 metra, w ramach których musi się zmieścić futryna o szerokości co najmniej 0.8 metra. Zobrazujmy to:
 
-<img src="https://payload.pl/wp-content/uploads/2022/04/wku-pokoj.png">
+<img src="https://payload.pl/wp-content/uploads/2022/04/wku-pokoj-szkic.png">
 
 
 
