@@ -114,11 +114,13 @@ W analogiczny sposób należy rozrysować sobie cały budynek w 3 rzutach:
 - na początek bocznym i przednim - zgodnie ze zdjęciami elewacji zewnętrznej, którymi dysponujemy, nanosząc kolejne informacje na tak narysowane schematy
 - mając już odpowiednio uszczegółowione powyższe rzuty, dodajemy rzut górny: na początek w postaci pustego prostokąta, w który następnie wrysowujemy okna i ściany między nimi (przenosząc je z rzutu bocznego i przedniego), a potem wszelkie inne szczegóły, np. przewód kominowy, czy cokolwiek zdołaliśmy ustalić
 
-Mając już tak przygotowany rzut górny, możemy zacząć wyliczać i kolejno eliminować na nim to, czego na zdjęciach nie widać - zaczynając od ustalenia możliwego maksymalnego rozstawu drzwi pomiędzy pomieszczeniami, aby potem stopniowo ten rozstaw zawężać (wyliczając, gdzie tych drzwi zgodnie ze sztuką budowlaną być nie powinno, gdyż powodowałyby konflikt np. z oknami, bądź kolejnymi drzwiami na prostopadłej ścianie). Na tym etapie dobrze jest już używać narzędzi typu [Draw.io](https://app.diagrams.net/) czy Microsoft Visio - aby na raz narysowanym rzucie móc przesuwać elementy pomieszczeń i zmieniać proporcje bez konieczności rysowania od zera.
+Mając już tak przygotowany rzut górny, możemy zacząć wyliczać i kolejno eliminować na nim to, czego na zdjęciach nie widać - zaczynając od ustalenia możliwego maksymalnego rozstawu drzwi pomiędzy pomieszczeniami, aby potem stopniowo ten rozstaw zawężać (wyliczając, gdzie tych drzwi zgodnie ze sztuką budowlaną być nie powinno, gdyż powodowałyby konflikt np. z oknami, bądź kolejnymi drzwiami na prostopadłej ścianie).
 
-#### Jak szukać komputerów i serwerów?
+Na tym etapie dobrze jest już używać narzędzi typu [Draw.io](https://app.diagrams.net/) czy Microsoft Visio - aby na raz narysowanym rzucie móc przesuwać elementy pomieszczeń i swobodnie zmieniać proporcje bez konieczności rysowania od zera. Bardzo dobrze sprawdzają się też [tablety Onyx](https://czytio.pl/czytniki-ebookow/481/onyx-boox-note-3), na których można rysować rysikiem po ekranie z plikiem PDF lub zdjęciem - jeśli masz dostęp do takiego sprzętu, warto spróbować na nim poćwiczyć.
 
-Rozrysowany wyżej układ pomieszczeń nie będzie oczywiście zawierał żadnych szczegółów dot. ich aranżacji ani konkretnego zastosowania. Tutaj jednak interesuje nas pewien przypadek szczególny, czyli lokalizacja komputerów i serwerów. Te zaś mają kilka cech ułatwiających określenie ich lokalizacji.
+## Jak szukać komputerów i serwerów?
+
+W większości przypadków (głównie z wyjątkiem dokumentacji przetargowej, o ile mamy szczęście), zdobyty lub narysowany od zera układ pomieszczeń nie będzie zawierał żadnych szczegółów dot. ich aranżacji ani konkretnego zastosowania. Nas jednak interesuje pewien przypadek szczególny, czyli lokalizacja komputerów i serwerów. Te zaś mają kilka cech ułatwiających określenie ich lokalizacji.
 
 W przypadku zwykłych komputerów (stacjonarnych jak i laptopów) będą to:
 
