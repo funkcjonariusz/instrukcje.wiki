@@ -133,7 +133,7 @@ Poniżej, jako przykład i inspiracja, realna mapka lokalu w Katowicach z 1977, 
 
 ## Jak szukać komputerów i serwerów?
 
-W większości przypadków (głównie z wyjątkiem dokumentacji przetargowej, o ile mamy szczęście), zdobyty lub narysowany od zera układ pomieszczeń nie będzie zawierał żadnych szczegółów dot. ich aranżacji ani konkretnego zastosowania. Nas jednak interesuje pewien przypadek szczególny, czyli lokalizacja komputerów i serwerów. Te zaś mają kilka cech ułatwiających określenie ich prawdopodobnej lokalizacji.
+W większości przypadków (głównie z wyjątkiem dokumentacji przetargowej, o ile mamy szczęście), zdobyty lub narysowany od zera układ pomieszczeń nie będzie na początku zawierał żadnych szczegółów dot. ich aranżacji ani konkretnego zastosowania - te musimy dołożyć samodzielnie. Nas jednak interesuje pewien przypadek szczególny, czyli lokalizacja komputerów i serwerów. Te zaś mają kilka cech ułatwiających określenie ich prawdopodobnej lokalizacji.
 
 W przypadku zwykłych komputerów (stacjonarnych jak i laptopów) będą to:
 
