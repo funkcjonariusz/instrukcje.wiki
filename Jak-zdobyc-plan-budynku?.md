@@ -118,6 +118,19 @@ Mając już tak przygotowany rzut górny, możemy zacząć wyliczać i kolejno e
 
 Na tym etapie dobrze jest już używać narzędzi typu [Draw.io](https://app.diagrams.net/) czy Microsoft Visio - aby na raz narysowanym rzucie móc przesuwać elementy pomieszczeń i swobodnie zmieniać proporcje bez konieczności rysowania od zera. Bardzo dobrze sprawdzają się też [tablety Onyx](https://czytio.pl/czytniki-ebookow/481/onyx-boox-note-3), na których można rysować rysikiem po ekranie z plikiem PDF lub zdjęciem - jeśli masz dostęp do takiego sprzętu, warto spróbować na nim poćwiczyć.
 
+##### Poziom dokładności docelowego rzutu górnego
+
+Mając już wyliczone i rozrysowane możliwie precyzyjne proporcje ścian, okien i drzwi, można się pokusić o próbę rozmieszczenia różnych elementów wystroju, o których wiemy: stoły, krzesła, szafy, sprzęt elektroniczny itp.
+
+Pracując nad finalną mapką pamiętajmy, że **nie jest ona celem samym w sobie, a jedynie narzędziem**, mającym zapewnić realizację dwóch celów:
+
+- przećwiczenia sprawnego poruszania się zespołu po lokalu w trakcie działań
+- możliwości szybkiego odnalezienia w lokalu elementów, na których nam zależy - głównie komputerów zaplanowanych do eksfilracji, ale potencjalnie również innych elementów, np. [rejestratorów](Kamery,-czujki-ruchu-i-centralny-monitoring#monitoring-centralny) od monitoringu wizyjnego
+
+Poniżej, jako przykład i inspiracja, realna mapka lokalu w Katowicach z 1977, sporządzona przez funkcjonariusza ówczesnej Służby Bezpieczeństwa, z użyciem wyłącznie linijki:
+
+<img src="https://payload.pl/wp-content/uploads/2022/04/szkic-mieszkania-figuranta-1977.jpg">
+
 ## Jak szukać komputerów i serwerów?
 
 W większości przypadków (głównie z wyjątkiem dokumentacji przetargowej, o ile mamy szczęście), zdobyty lub narysowany od zera układ pomieszczeń nie będzie zawierał żadnych szczegółów dot. ich aranżacji ani konkretnego zastosowania. Nas jednak interesuje pewien przypadek szczególny, czyli lokalizacja komputerów i serwerów. Te zaś mają kilka cech ułatwiających określenie ich prawdopodobnej lokalizacji.
