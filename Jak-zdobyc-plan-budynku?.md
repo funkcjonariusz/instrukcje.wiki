@@ -81,11 +81,15 @@ Czasem z jakiegoś powodu nie jesteśmy w stanie znaleźć w Internecie żadnego
 
 Zasada ogólna jest bardzo prosta: rysujemy od zera bardzo prosty schemat budynku w oparciu o to, co widać na zdjęciach, po czym na podstawie wszelkiej wiedzy, jaką uda się nam zebrać, po kolei **eliminujemy wszystko to, co nam do niego nie pasuje**.
 
-Przyjrzyjmy się ponownie powyższemu zdjęciu kamienicy, na początek skupiając się na oknach. Mamy tu dość standardowe okna typowe dla kamienic mieszkalnych, a więc spełniające już na etapie projektu kilka podstawowych założeń:
+##### Aplikujemy podstawowe zasady budowlane
+
+Przyjrzyjmy się ponownie powyższemu zdjęciu kamienicy, na początek skupiając się na oknach. Mamy tu dość standardowe okna typowe dla kamienic mieszkalnych z przełomu XIX i XX wieku, a więc spełniające już na etapie projektu kilka podstawowych założeń:
 
 - [wysokość parapetu](http://wnetrza24.com/news-inf/34/9-rzeczy-ktore-musisz-wiedziec-budujac-dom-aby-dobrze-czuc-sie-w-jego-wnetrzach.html) - najprawdopodobniej 85 cm
 - różnica pomiędzy górną krawędzią okna a sufitem - co najmniej 20 cm (patrząc zaś na odległość pionową między zewnętrznymi krawędziami okien, będzie to najprawdopodobniej właśnie tyle, ew. z dokładnością do kilku dodatkowych centymetrów)
 - w przypadku prowadzenia drzwi na ścianach bocznych pokojów (tj. prostopadle do okna), odległość pomiędzy futryną drzwi a oknem musi być na tyle duża, aby skrzydło okna nie było w stanie się zetknąć ze skrzydłem drzwi - konkretne odległości zależą od rozmieszczenia ścian, można jednak na początek przyjąć robocze założenie, że drzwi umiejscowione są nie bliżej niż 1.5 metra od ściany z oknem
+
+##### Szukamy w Internecie różnych nieoczywistych informacji i zdjęć
 
 Przy odrobinie szczęścia w Internecie da się czasem znaleźć zdjęcia pokazujące wnętrza budynku - w tym akurat przypadku, na stronie poznańskiej WKU można znaleźć zdjęcia z [pożegnania ich wieloletniej pracownicy](https://wkupoznan.wp.mil.pl/pl/articlesaktualnosci/4-pozegnanie-z-wku-w-poznaniu/), m.in. te dwa:
 
@@ -93,20 +97,24 @@ Przy odrobinie szczęścia w Internecie da się czasem znaleźć zdjęcia pokazu
 
 <img src="https://wkupoznan.wp.mil.pl/u/img_6032.jpg" width="60%">
 
+##### Posiłkujemy się wiedzą prawną - w Polsce mnóstwo rzeczy jest szczegółowo uregulowanych, wykorzystajmy to
+
 Warto zwrócić uwagę nie tylko na to, co widać na tych zdjęciach, ale również na to, czego bezpośrednio nie widać - np. z [zasad eksponowania polskiej flagi państwowej](https://www.nist.gov.pl/files/zalacznik/1488379373_Broszura%20MSWiA.pdf) oraz [godła](https://isp.policja.pl/isp/aktualnosci/4786,Zasady-oraz-dobre-praktyki-godnego-postepowania-wobec-polskich-symboli-panstwowy.html) wynika wprost, gdzie **nie mogą** być umiejscowione drzwi w pomieszczeniu, w którym wykonano te zdjęcia. Jeśli wyeliminujemy również te fragmenty ścian, na których wprost drzwi nie widać, to zostaje nam tylko jedna ściana, a w ramach niej niecałe 1.8 metra, w ramach których musi się zmieścić futryna o szerokości co najmniej 0.8 metra.
 
 Zobrazujmy całą tą wiedzę:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/wku-pokoj-szkic.png">
 
-Powyższy rysunek celowo wygląda niedbale - ma bowiem demonstrować również samą technikę jego wykonania, tj. na szybko, od ręki. Jest to bowiem wersja robocza, która będzie często modyfikowana w miarę ustalania nowych faktów - więc tworzenie takiego rysunku od razu [na komputerze](https://app.diagrams.net/) najczęściej nie ma sensu.
+Powyższy rysunek celowo wygląda niedbale - ma bowiem demonstrować również samą **technikę jego wykonania**, tj. na szybko, od ręki. Jest to bowiem wersja robocza, która będzie często modyfikowana (a czasem nawet porzucana i rysowana od nowa) w miarę ustalania nowych faktów - więc tworzenie takiego rysunku od razu [na komputerze](https://app.diagrams.net/) najczęściej nie ma sensu.
+
+##### Robimy finalne rysunki budynku (teraz już na komputerze)
 
 W analogiczny sposób należy rozrysować sobie cały budynek w 3 rzutach:
 
 - na początek bocznym i przednim - zgodnie ze zdjęciami elewacji zewnętrznej, którymi dysponujemy, nanosząc kolejne informacje na tak narysowane schematy
 - mając już odpowiednio uszczegółowione powyższe rzuty, dodajemy rzut górny: na początek w postaci pustego prostokąta, w który następnie wrysowujemy okna i ściany między nimi (przenosząc je z rzutu bocznego i przedniego), a potem wszelkie inne szczegóły, np. przewód kominowy, czy cokolwiek zdołaliśmy ustalić
 
-Mając już tak przygotowany rzut górny, możemy zacząć wyliczać i kolejno eliminować na nim to, czego na zdjęciach nie widać - zaczynając od ustalenia możliwego maksymalnego rozstawu drzwi pomiędzy pomieszczeniami, aby potem stopniowo ten rozstaw zawężać (wyliczając, gdzie tych drzwi zgodnie ze sztuką budowlaną być nie powinno, gdyż powodowałyby konflikt np. z oknami, bądź kolejnymi drzwiami na prostopadłej ścianie).
+Mając już tak przygotowany rzut górny, możemy zacząć wyliczać i kolejno eliminować na nim to, czego na zdjęciach nie widać - zaczynając od ustalenia możliwego maksymalnego rozstawu drzwi pomiędzy pomieszczeniami, aby potem stopniowo ten rozstaw zawężać (wyliczając, gdzie tych drzwi zgodnie ze sztuką budowlaną być nie powinno, gdyż powodowałyby konflikt np. z oknami, bądź kolejnymi drzwiami na prostopadłej ścianie). Na tym etapie dobrze jest już używać narzędzi typu [Draw.io](https://app.diagrams.net/) czy Microsoft Visio - aby na raz narysowanym rzucie móc przesuwać elementy pomieszczeń i zmieniać proporcje bez konieczności rysowania od zera.
 
 #### Jak szukać komputerów i serwerów?
 
