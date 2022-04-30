@@ -136,3 +136,7 @@ W przypadku serwerów dochodzą dodatkowo czynniki takie jak:
 - bardzo duży pobór prądu, zapasowe przyłącza energetyczne (w przypadku opisywanego wyżej budynku, ABW w związku z [przetargiem 18/ZP/2020](https://bip.abw.gov.pl/bip/rejestr/485,dok.html) opublikowała [informacje o łączach energetycznych i zużyciu energii](https://sluzbyiobywatel.pl/wp-content/uploads/2021/05/Zal._nr_1_do_SIWZ-ABW.pdf) przez swoje [poszczególne siedziby](https://sluzbyiobywatel.pl/abw-ujawnia-liste-nieruchomosci) - dane wskazują na prawdopodobną serwerownię ukrytą w tym budynku)
 
 Wszystkie powyższe informacje pozwalają ustalić prawdopodobną lokalizację sprzętu, oraz jego maksymalną ilość - natomiast realna ilość może być dużo mniejsza, zwłaszcza od 2020, w wyniku pandemii Covid-19 i wymuszonej przez nią powszechnej [pracy zdalnej](Na-co-uwazac-wchodzac-do-czyjegos-biura%3F#praca-zdalna-a-gdzie-si%C4%99-podzia%C5%82y-komputery).
+
+Więcej informacji o szacowaniu ilości komputerów do eksfiltracji znajdziesz w poradnikach:
+- [o planowaniu ataku](Planowanie-eksfiltracji-danych-z-wielkiej-firmy) - zestaw wskazówek i pytań kontrolnych odnośnie tego, czego powinieneś dowiedzieć się o celu jeszcze przed rekonesansem na miejscu
+- [co można znaleźć w biurze](Co-wartosciowego-mozna-znalezc-w-typowym-biurze%3F) - lista rzeczy, na które powinieneś zwrócić uwagę w trakcie rekonesansu osobistego na miejscu
