@@ -15,29 +15,28 @@ Niestety plany budynków w większości przypadków nie są dostępne tak po pro
 
 2. W przypadku budynków biurowych, wynajmowanych na mniejsze biura, **firma obsługująca wynajem z pewnością dysponuje mapą piętra**. Najczęściej można taką mapę pozyskać bez podpisywania żadnych umów typu NDA, po prostu udając klienta zainteresowanego wynajmem dużego biura, najlepiej całego piętra.
 
-Oczywiście należy się liczyć z tym, że aranżacja takiego piętra będzie się różnić od aranżacji piętra, na którym znajduje się nasz cel - jednak w przypadku wynajmu mało która firma inwestuje w trwałą przebudowę pomieszczeń. Najprawdopodobniej więc ewentualne różnice będą się sprowadzać do postawienia [przenośnych ścianek działowych](https://www.ajprodukty.pl/biuro-i-konferencja/scianki-dzialowe-i-dzwiekochlonne/scianki-podlogowe), oraz kwestii czysto estetycznych.
+   Oczywiście należy się liczyć z tym, że aranżacja takiego piętra będzie się różnić od aranżacji piętra, na którym znajduje się nasz cel - jednak w przypadku wynajmu mało która firma inwestuje w trwałą przebudowę pomieszczeń. Najprawdopodobniej więc ewentualne różnice będą się sprowadzać do postawienia [przenośnych ścianek działowych](https://www.ajprodukty.pl/biuro-i-konferencja/scianki-dzialowe-i-dzwiekochlonne/scianki-podlogowe), oraz kwestii czysto estetycznych.
 
-Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
-
-- parter (w którym znajduje się część wejściowa, co z oczywistych względów wymusza inną aranżację)
-- poddasze (w starszych budynkach mające bardzo niskie spady, co ogranicza możliwości np. ustawienia mebli, przez co również wymusza inną aranżację)
-- piwnica (często już na etapie budowy dzielona jest w inny sposób, niż pomieszczenia biurowe, najczęściej na dużo mniejsze fragmenty, które potem klient może dalej dzielić wg doraźnych potrzeb)
+   Wyjątkiem od powyższej zasady są najczęściej poziomy skrajne:
+   - parter (w którym znajduje się część wejściowa, co z oczywistych względów wymusza inną aranżację)
+   - poddasze (w starszych budynkach mające bardzo niskie spady, co ogranicza możliwości np. ustawienia mebli, przez co również wymusza inną aranżację)
+   - piwnica (często już na etapie budowy dzielona jest w inny sposób, niż pomieszczenia biurowe, najczęściej na dużo mniejsze fragmenty, które potem klient może dalej dzielić wg doraźnych potrzeb)
 
 #### Przetargi
 
 3. W przypadku siedzib urzędów, a także wielu budynków komunalnych/miejskich/wojskowych, można próbować szukać w Internecie **dokumentacji przetargowej**, również związanej z przetargami zamkniętymi wiele lat temu - dokumentacja taka publikowana jest w tzw. Biuletynach Informacji Publicznej (BIP) i często jest aż nadmiernie szczegółowa - np. poniższa mapka przedstawia jedno z pięter [łódzkiej delegatury NIK](https://bip.nik.gov.pl/zamowienia-publiczne/zakonczone/przetarg,449.html):
 
-<img src="https://payload.pl/wp-content/uploads/2022/02/nik-delegatura-w-lodzi.png" alt="Najwyższa Izba Kontroli - Delegatura w Łodzi, ul. Kilińskiego 210">
+   <img src="https://payload.pl/wp-content/uploads/2022/02/nik-delegatura-w-lodzi.png" alt="Najwyższa Izba Kontroli - Delegatura w Łodzi, ul. Kilińskiego 210">
 
 #### Rejestry celowe
 
 4. W Polsce funkcjonuje całkiem sporo różnych rejestrów, w których można znaleźć dane o bardzo różnej szczegółowości. Bardzo ciekawym rejestrem jest [Ewidencja gruntów i budynków](https://www.geoportal.gov.pl/dane/dane-ewidencyjne) w [Geoportalu](https://www.geoportal.gov.pl/), pozwalająca na podejrzenie lokalizacji przestrzennej budynku na tle otoczenia, np.:
 
-<img src="https://www.geoportal.gov.pl/documents/10179/1090454/2_.PNG/b958aec4-be39-4107-8442-08074e6bbdbf?t=1628148426213" width="70%">
+   <img src="https://www.geoportal.gov.pl/documents/10179/1090454/2_.PNG/b958aec4-be39-4107-8442-08074e6bbdbf?t=1628148426213" width="70%">
 
-[Wyszukiwarka ta](https://uldk.gugik.gov.pl/) przyjmuje identyfikator działki, który z kolei można sprawdzić w rejestrze [Elektroniczne Księgi Wieczyste](https://ekw.ms.gov.pl/), albo po prostu nawigując po sąsiadujących działkach w samym Geoportalu, zaczynając od jakiejś znanej po numerze, aż dojdziemy do tej właściwej.
+   [Wyszukiwarka ta](https://uldk.gugik.gov.pl/) przyjmuje identyfikator działki, który z kolei można sprawdzić w rejestrze [Elektroniczne Księgi Wieczyste](https://ekw.ms.gov.pl/), albo po prostu nawigując po sąsiadujących działkach w samym Geoportalu, zaczynając od jakiejś znanej po numerze, aż dojdziemy do tej właściwej.
 
-Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzebujemy przyjrzeć się szerzej, niż tylko pojedynczemu budynkowi (bo np. chcemy skoordynować wejście siłowe z zaskoczenia do kilku budynków jednocześnie), właśnie ta dokumentacja jest nieocenionym uzupełnieniem, pokazującym proporcje budynków do siebie wzajemnie i do otoczenia, odległości, czy drogi dojazdowe i kierunki podejścia.
+   Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzebujemy przyjrzeć się szerzej, niż tylko pojedynczemu budynkowi (bo np. chcemy skoordynować wejście siłowe z zaskoczenia do kilku budynków jednocześnie), właśnie ta dokumentacja jest nieocenionym uzupełnieniem, pokazującym proporcje budynków do siebie wzajemnie i do otoczenia, odległości, czy drogi dojazdowe i kierunki podejścia.
 
 5. Trudniej dostępnym typem dokumentacji, bo rozproszonym pomiędzy lokalnymi urzędami i niedostępnym bezpośrednio przez Internet, za to bardzo szczegółowym i bez problemu dostępnym dla mundurowych, jest **dokumentacja [budowlana](http://pinb.powiatpoznan.ibip.pl/public/?id=43219) i [przeciwpożarowa](https://strazserwis.pl/dokumentacja-ppoz/)**. Prezentowana wyżej mapka łódzkiej delegatury NIK została pierwotnie przygotowana właśnie na potrzeby takiej dokumentacji.
 
@@ -47,7 +46,7 @@ Pozornie ewidencja w Geoportalu jest mało szczegółowa - jeśli jednak potrzeb
 
 7. Zdjęcia budynku jak i wnętrz dostępne w Internecie - np. jako zdjęcie siedziby firmy, zdjęcia z jakichś mniej lub bardziej formalnych uroczystości lub imprez itp.
 
-Zdjęcia pokazujące siedzibę tylko z zewnątrz tylko pozornie są nieprzydatne. Tak naprawdę, mając odpowiednio wyraźne zdjęcia budynku, jesteśmy w stanie z dość sporą dokładnością wyliczyć i rozrysować jego wnętrze: podział na pomieszczenia, położenie ścian, drzwi, schodów itd. Służy do tego tzw. typologia budynków.
+   Zdjęcia pokazujące siedzibę tylko z zewnątrz tylko pozornie są nieprzydatne. Tak naprawdę, mając odpowiednio wyraźne zdjęcia budynku, jesteśmy w stanie z dość sporą dokładnością wyliczyć i rozrysować jego wnętrze: podział na pomieszczenia, położenie ścian, drzwi, schodów itd. Służy do tego tzw. typologia budynków.
 
 ## Typologia budynków
 
