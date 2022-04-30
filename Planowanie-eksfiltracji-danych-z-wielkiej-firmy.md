@@ -104,7 +104,7 @@ Zacznij od najważniejszych informacji nt. ilości komputerów:
    - komputerów ultraenergooszczędnych (z procesorami Intel Atom, VIA i podobnymi)
 - ile z ilością danych dużo większą od średniej (programiści, graficy, marketing, produkcja filmów, obróbka jakichś specjalistycznych danych itp.)
 
-Gdy rozpiszesz zgrubne ilości, kolejnym krokiem będzie przygotowanie roboczej mapy siedziby. Na tym etapie nie musi to być mapa jakiejś szczególnej jakości - chodzi w niej tylko o dwie rzeczy:
+Gdy rozpiszesz zgrubne ilości, kolejnym krokiem będzie [przygotowanie roboczej mapy siedziby](Jak-zdobyc-plan-budynku%3F). Na tym etapie nie musi to być mapa jakiejś szczególnej jakości - chodzi w niej tylko o dwie rzeczy:
 
 1. Odwzorowanie podziału siedziby na [strefy chronione](Na-co-uwazac-wchodzac-do-czyjegos-biura%3F) i poszczególne pokoje, do których wstęp jest chroniony kartami dostępowymi - nawet mając uprawnienia policyjne i prowadząc przeszukanie, taka ochrona dostępu najprawdopodobniej będzie spowalniać pracę całej ekipy. Stąd bardzo dobrym pomysłem jest takie zaplanowanie ścieżek i kolejności prac, aby poszczególni operatorzy poruszali się przede wszystkim **wewnątrz jednej strefy chronionej** - a do następnej przechodzili po zakończeniu prac nad wcześniejszą (zminimalizuje to straty czasu).
 
