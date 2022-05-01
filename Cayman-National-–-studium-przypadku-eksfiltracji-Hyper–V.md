@@ -20,9 +20,9 @@ Tak naprawdę w wycieku dostępne są 2 katalogi z danymi, z kopiami zapasowymi 
 - 3 pliki były [uszkodzone](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Eksfiltracja-serwer%C3%B3w-wirtualnych#rozwi%C4%85zywanie-problem%C3%B3w-z-obrazami-dysk%C3%B3w) w taki sposób, że eksfiltracja systemów plików była niemożliwa, więc musiały być eksfiltrowane jako osobne pliki (do późniejszej naprawy manualnej)
 - 1 plik był uszkodzony w bardzo specyficzny sposób (patrz niżej)
 
-Przyjrzyjmy się bliżej zawartości tych plików. Każdy obraz zawiera od 1 do 3 partycji NTFS - zawsze 1 partycję główną (widzianą w systemie jako litera dysku), a w niektórych przypadkach też dodatkowe partycje zarezerwowane i rozruchowe (bez danych, lub z minimalną ilością plików odpowiedzialnych za start systemu Windows). W poniższej tabeli dla uproszczenia zsumowaliśmy pliki i megabajty z partycji głównych i pozostałych.
+Przyjrzyjmy się bliżej zawartości tych plików. Każdy obraz zawiera od 1 do 3 partycji NTFS - zawsze 1 partycję główną (widzianą w systemie jako litera dysku), a w niektórych przypadkach też dodatkowe partycje zarezerwowane i rozruchowe (bez danych, lub z minimalną ilością plików odpowiedzialnych za start systemu Windows). W poniższej tabeli dla uproszczenia dodaliśmy do siebie pliki i megabajty z partycji głównych i pozostałych.
 
-|                                                | image size \[MB\] | total space usage \[MB\] | total space usage \[%\] | total files   |
+|                                                | powierzchnia \[MB\] | zajętość \[MB\] | zajętość \[%\] | ilość plików   |
 | ---------------------------------------------- | ----------------- | ------------------------ | ----------------------- | ------------- |
 | Athol_-_File_Application_Server/Virtual Hard Disks/Athol\_C.vhd | 71 680            | 61 522                   | 85,83                   | 301 381       |
 | Athol_-_File_Application_Server/Virtual Hard Disks/Athol\_S.vhd | 430 080           | 345 568                  | 80,35                   | 405 639       |
@@ -45,13 +45,13 @@ Przyjrzyjmy się bliżej zawartości tych plików. Każdy obraz zawiera od 1 do 
 | Primacy/Primacy\_E.vhd                         | 266 240           | 90 596                   | 34,03                   | 25 077        |
 | Primacy2016\_SQL/SQL\_C.vhdx                   | 102 404           | 93 453                   | 91,26                   | 369 913       |
 | Primacy2016\_SQL/SQL\_D.vhdx                   | 307 204           | 230 271                  | 74,96                   | 18 520        |
-|                                                | 2 920 512 (total MB) | 1 838 189 (total MB)  | 60,91 (average)         | 12 361 606 (total files) |
+|                                                | 2 920 512 (razem MB) | 1 838 189 (razem MB)  | 60,91 (średnio)         | 12 361 606 (ilość plików) |
 
-What drawn our attention, was quite high percentage of used space on several drives. This issue is shown in this diagram:
+Zastanawia nas bardzo wysoki stopień zajętości powierzchni wielu dysków, w ponad połowie przekraczający 60%, a w 6 przypadkach 85%. Może to świadczyć o problemach z bieżącą obsługą IT tych systemów. Problem ten został pokazany na poniższym wykresie:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-space-usage-pl.png">
 
-### Broken files
+### Uszkodzone pliki
 
 As we mentioned above, 4 virtual drive image files were broken, in 3 different ways:
 
