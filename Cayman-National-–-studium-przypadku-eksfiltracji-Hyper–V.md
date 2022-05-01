@@ -63,13 +63,14 @@ Poniższy wykres przedstawia współczynniki kompresji dla poszczególnych obraz
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-broken-pl.png">
 
-From our other tests, it looks that these [compression ratios](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#compression-methods) are quite representative (for `lz4 -1` compression method):
+Z naszych innych testów wynika, że ukazane wyżej [współczynniki kompresji](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Eksfiltracja-serwer%C3%B3w-wirtualnych#metody-kompresji) są dość reprezentatywne (dla metody kompresji `lz4 -1`):
 
-- for Windows and Windows Server hosts, with at least few months history of installing updates, you can expect ~40-45% ratio for main filesystem
-- for fresh Windows hosts, where free space on virtual drive was not previously allocated and still contains mostly zero bytes, you can expect much better compression ratio, even 30% (but usually rather around 35%)
-- VHD containers tend to have better compression ratios than [VHDX](https://www.altaro.com/hyper-v/understanding-working-vhdx-files/) - we are not sure, why (both these formats are very similar)
-- dynamic size containers have worse compression ratios, than fixed size containers (however still can be smaller for fresh systems)
-- containers with user data usually have worse compression ratios, than containers with Windows files, or with `Program Files` directories - and it always depends on type of data, and filesystem fragmentation (or, how much free space were previously allocated)
+- dla systemów Windows i Windows Server, z co najmniej kilkoma miesiącami historii ściągania, rozpakowywania i instalowania aktualizacji, typowy współczynnik kompresji obrazu dysku C:\ to ok. 40-45%
+- dla świeżo zainstalowanych systemów Windows, gdzie wolna przestrzeń nie była jeszcze wykorzystywana i w większości jest wyzerowana, typowy współczynnik kompresji zależy od ilości tego wolnego miejsca - w przypadku dysków tworzonych "na styk", może on zejść nawet do 30% (chociaż bardziej typowe jest ok. 35%)
+- kontenery VHD mają wg naszych obserwacji skłonność do osiągania nieco lepszych wyników kompresji od [VHDX](https://www.altaro.com/hyper-v/understanding-working-vhdx-files/) - nie jesteśmy pewni, dlaczego tak się dzieje (oba formaty są bardzo podobne do siebie)
+- dyski o dynamicznym rozmiarze (gdzie kontener rośnie w miarę zapisywania nowych danych) mają generalnie dużo gorsze współczynniki kompresji od dysków statycznych - natomiast dla świeżo instalowanych systemów, po kompresji mogą one nadal mieć mniejszy rozmiar od tych drugich
+- kontenery z danymi wytworzonymi przez użytkownika (i to prawie dowolnymi: dokumenty, zdjęcia, filmy, bazy danych itd.) najczęściej osiągają dużo gorsze współczynniki kompresji od kontenerów z samym dyskiem C:\ (a więc głównie z plikami systemowymi, np. katalogi `Windows` czy `Program Files`) - szczegółowe wyniki zależą od typu danych użytkownika (niektóre typy plików są już wewnętrznie skompresowane, inne nie), oraz ilości wolnego miejsca, które nie było wcześniej używane (a więc nadal jest wyzerowane)
+
 
 ## How much space is saved using Drive Badger?
 
