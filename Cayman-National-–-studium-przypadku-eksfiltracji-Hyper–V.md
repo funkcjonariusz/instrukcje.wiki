@@ -1,12 +1,13 @@
-## About Cayman National
+## O banku Cayman National
 
-Established in the Isle of Man, since 1985 [Cayman National](https://www.camanabay.com/things-to-do-grand-cayman/cayman-national/) offers a range of local private client wealth management services encompassing Banking, Fiduciary and Fund Custody Services. It forms part of the Cayman National Corporation group of companies, with offices located in the Isle of Man, Cayman Islands and Dubai.
+Założony na [Wyspie Man](https://pl.wikipedia.org/wiki/Wyspa_Man), [Cayman National](https://www.camanabay.com/things-to-do-grand-cayman/cayman-national/) od 1985 roku oferuje cały szereg usług zarządzania majątkiem klientów, obejmujących usługi bankowe powiernicze. Bank jest częścią grupy Cayman National Corporation, z biurami zlokalizowanymi na Wyspie Man, Kajmanach i Dubaju.
 
-Cayman National Corporation was set up in 1974 and has provided its customers with a comprehensive range of domestic and international financial services. Its portfolio of clients range from wealthy individuals and their families through to entrepreneurs, smaller companies, investment business, financial intermediaries and charitable concerns.
+Grupa Cayman National Corporation została założona w 1974 roku i zapewnia swoim klientom szeroki zakres krajowych i międzynarodowych usług finansowych. Jej portfolio klientów obejmuje osoby zamożne i ich rodziny, jak i przedsiębiorców, firmy inwestycyjne, pośredników finansowych i organizacje charytatywne.
 
-## About 2019 leak
 
-In 2019, popular hacktivist Phineas Fisher [released](https://securityaffairs.co/wordpress/94136/data-breach/cayman-national-bank-data-leak.html) about 2 terabytes of data stolen from Cayman National. That leak included, amongst other files, "October 2019" directory with 11 7-Zip archives, containing 25 virtual drive image files in [Hyper-V format](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers) (VHD and VHDX).
+## O wycieku z 2019 roku
+
+W 2019 roku popularny hacker znany jako Phineas Fisher [opublikował](https://securityaffairs.co/wordpress/94136/data-breach/cayman-national-bank-data-leak.html) około 2 terabajty danych skradzionych z Cayman National. Wyciek ten, poza samymi dokumentami, obejmował też katalog "October 2019" zawierający 11 archiwów 7-Zip, zawierających 25 plików z obrazami dysków wirtualnych w [formacie Hyper-V](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Eksfiltracja-serwer%C3%B3w-wirtualnych) (VHD i VHDX).
 
 We decided to prepare a case study based on these files, since they are **real company data**, not just some better or worse synthetic benchmark - and, at the same time, these files are publicly available, so anyone can download them and verify [all results](https://docs.google.com/spreadsheets/d/1V8HndUghdbTmZE5_dB2rGsAU511UQixW/edit?usp=sharing&ouid=107610847870080293631&rtpof=true&sd=true) presented below.
 
