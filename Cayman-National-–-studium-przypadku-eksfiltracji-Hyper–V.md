@@ -98,7 +98,7 @@ Natomiast ciemno-szare fragmenty wykresu to:
 
 Konkretnie w przypadku danych Cayman National, większość powierzchni dyskowej zajmują:
 - bazy danych Microsoft SQL Server (zarówno "żywe" bazy, jak i ich liczne kopie zapasowe rozrzucone po różnych katalogach - głównie są to bazy związane z mechanizmami [AML](https://ec.europa.eu/info/business-economy-euro/banking-and-finance/financial-supervision-and-risk-management/anti-money-laundering-and-countering-financing-terrorism_en), oraz bazy robocze specjalizowanych aplikacji bankowych, stworzonych przez [Primacy Corporation](https://www.linkedin.com/company/primacy-corporation/about/))
-- skany dokumentów - głównie z systemu [Laserfiche DMS](https://www.laserfiche.com/products/document-management/), ale też luźne pliki PDF
+- skany dokumentów - głównie z platformy do zarządzania elektronicznym obiegiem dokumentów [Laserfiche DMS](https://www.laserfiche.com/products/document-management/), ale też luźne pliki PDF
 - pliki PST od Outlooka (a ponad 300 GB kolejnej poczty w formacie Exchange 2013 znajduje się w popsutym pliku `CN-EX01_S.vhdx`, który jest kopiowany osobno i wymaga późniejszej [ręcznej naprawy](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Eksfiltracja-serwer%C3%B3w-wirtualnych#hyper-v-i-nieprawid%C5%82owo-zamkni%C4%99te-systemy))
 
 
