@@ -84,20 +84,22 @@ Przyjrzyjmy się, jak 2.92 TB oryginalnych danych (pomijając uszkodzone dyski) 
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-breakdown-pl.png">
 
-Of course, as it is shown on the diagram, the exfiltrated to excluded data ratio differs between containers.
+Oczywiście, jak widać na powyższym wykresie, konkretna oszczędność jest zależna od specyfiki dysku i jest w każdym przypadku inna.
 
-In general, a fresh installed Windows, without any user generated files, or additional installed programs, requires less than 1 GB of space for exfiltration - since most Windows internal files, and many other groups of files repeatable between computers (eg. Adobe Reader, antivirus databases etc.), are excluded by the [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules) (the yellow parts on the diagram).
+Generalnie, świeżo zainstalowany Windows, bez żadnych plików utworzonych przez użytkownika, ani zainstalowanych programów dodatkowych, po eksfiltracji zajmuje niecały 1 GB - ponieważ olbrzymia większość jego plików systemowych (a także plików związanych z typowymi programami, np. Adobe Reader, bazy programów antywirusowych itd.) jest wyłączana z eksfiltracji przez [reguły wykluczające](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Regu%C5%82y-wykluczaj%C4%85ce) (żółte fragmenty na wykresie).
 
-So, the dark grey parts of the diagram represent:
-- files generated (downloaded etc.) by user(s)
-- non-obvious installed software
-- databases
-- backup files
-- logs
-- everything that was too hard to find it repeatable/invaluable
+Natomiast ciemno-szare fragmenty wykresu to:
+- pliki wygenerowane (lub po prostu ściągnięte) przez użytkowników
+- nietypowe zainstalowane programy
+- bazy danych
+- kopie zapasowe
+- logi
+- wszystko inne, co było zbyt niepowtarzalne/nietrywialne i potencjalnie wartościowe, aby móc to bezpiecznie wykluczyć regułami
 
-Particularly in Cayman National case, most space is required for:
-- Microsoft SQL Server databases (live databases and their numerous backups stored in many directories - mainly related to [AML](https://ec.europa.eu/info/business-economy-euro/banking-and-finance/financial-supervision-and-risk-management/anti-money-laundering-and-countering-financing-terrorism_en) and other specialized banking software written by [Primacy Corporation](https://www.linkedin.com/company/primacy-corporation/about/))
+Konkretnie w przypadku danych Cayman National, większość powierzchni dyskowej zajmują:
+- bazy danych Microsoft SQL Server (zarówno "żywe" bazy, jak i ich liczne kopie zapasowe rozrzucone po różnych katalogach - głównie są to bazy związane z mechanizmami [AML](https://ec.europa.eu/info/business-economy-euro/banking-and-finance/financial-supervision-and-risk-management/anti-money-laundering-and-countering-financing-terrorism_en), oraz bazy robocze specjalizowanych aplikacji bankowych, stworzonych przez [Primacy Corporation](https://www.linkedin.com/company/primacy-corporation/about/))
+
+
 - document scans - mostly related to [Laserfiche DMS](https://www.laserfiche.com/products/document-management/), but also standalone PDF files
 - Outlook PST files (and another 300+ GB of mail data in Exchange 2013 format is stored inside broken `CN-EX01_S.vhdx` container, which needs to be exfiltrated serapately, as raw file)
 
