@@ -45,22 +45,21 @@ Przyjrzyjmy się bliżej zawartości tych plików. Każdy obraz zawiera od 1 do 
 | Primacy/Primacy\_E.vhd                         | 266 240           | 90 596                   | 34,03                   | 25 077        |
 | Primacy2016\_SQL/SQL\_C.vhdx                   | 102 404           | 93 453                   | 91,26                   | 369 913       |
 | Primacy2016\_SQL/SQL\_D.vhdx                   | 307 204           | 230 271                  | 74,96                   | 18 520        |
-|                                                | 2 920 512 (razem MB) | 1 838 189 (razem MB)  | 60,91 (średnio)         | 12 361 606 (ilość plików) |
+|                                                | 2 920 512 (razem MB) | 1 838 189 (razem MB)  | 60,91 (średnio)         | 12 361 606 (razem plików) |
 
-Zastanawia nas bardzo wysoki stopień zajętości powierzchni wielu dysków, w ponad połowie przekraczający 60%, a w 6 przypadkach 85%. Może to świadczyć o problemach z bieżącą obsługą IT tych systemów. Problem ten został pokazany na poniższym wykresie:
+Zastanawia nas bardzo wysoki stopień zajętości powierzchni wielu dysków, w ponad połowie przypadków przekraczający 60%, a w 6 przypadkach 85%. Może to świadczyć o problemach z bieżącą obsługą IT tych systemów. Problem ten został pokazany na poniższym wykresie:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-space-usage-pl.png">
 
 ### Uszkodzone pliki
 
-As we mentioned above, 4 virtual drive image files were broken, in 3 different ways:
+Jak już zostało wspomniane wyżej, 4 pliki były uszkodzone, na 3 różne sposoby:
 
-- `CN-FS01_D.vhdx` image, containing documents from internal file server, was broken in some tricky way that allowed `qemu` to mount it - which lead to unsuccessful exfiltration (from total 148 gigabytes, 0 files were exfiltrated, only some broken symbolic links)
-- `CN-DC1_C.vhdx` image containing Active Directory domain controller main filesystem, was unreadable by `qemu` (and thus exfiltrated as raw file), [partially recoverable manually using 7-Zip](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#another-generic-approach) (to get a partition image, that is still broken, not mountable, but enough to continue analysis using specialized data recovery tools)
-- other 2 images (Exchange 2013 server) were also unreadable by `qemu` (which caused their exfiltration as raw files) - but needed only [replaying journal to recover data](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#hyper-v-and-unclean-shutdown)
+- plik `CN-FS01_D.vhdx`, z obrazem dysku z dokumentami od wewnętrznego serwera plików, był uszkodzony w bardzo nietypowy sposób: dysk dało się otworzyć przez `qemu` i zamontować, a nawet podejrzeć deklarowany stopień zajętości (148 GB), jednak z całej zawartości widocznych było tylko kilka pustych katalogów i popsutych linków symbolicznych
+- plik `CN-DC1_C.vhdx`, będący obrazem głównego dysku kontrolera domeny Active Directory, nie nadawał się do zamontowania przez `qemu` (w związku z czym został eksfiltrowany jako osobny plik), natomiast nadawał się do [rozpakowania partycji programem 7-Zip](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Eksfiltracja-serwer%C3%B3w-wirtualnych#jeszcze-bardziej-generyczne-podej%C5%9Bcie) (partycja główna była nadal uszkodzona, ale po wypakowaniu można było z nią dalej pracować w specjalistycznych programach do odzyskiwania danych)
+- pozostałe 2 pliki (dyski od serwera poczty Exchange 2013) również nie nadawały się do bezpośredniego zamontowania przez `qemu` (w związku z czym zostały eksfiltrowane jako osobne pliki) - natomiast wymagały jedynie [ponowienia zmian z journala i oznaczenia jako poprawnie zamknięte](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Eksfiltracja-serwer%C3%B3w-wirtualnych#hyper-v-i-nieprawid%C5%82owo-zamkni%C4%99te-systemy)
 
-
-The below diagram shows the compression ratio of these images:
+Poniższy wykres przedstawia współczynniki kompresji dla poszczególnych obrazów dysków:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-broken-pl.png">
 
