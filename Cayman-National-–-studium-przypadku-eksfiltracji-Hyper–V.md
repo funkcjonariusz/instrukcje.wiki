@@ -9,17 +9,18 @@ Grupa Cayman National Corporation została założona w 1974 roku i zapewnia swo
 
 W 2019 roku popularny hacker znany jako Phineas Fisher [opublikował](https://securityaffairs.co/wordpress/94136/data-breach/cayman-national-bank-data-leak.html) około 2 terabajty danych skradzionych z Cayman National. Wyciek ten, poza samymi dokumentami, obejmował też katalog "October 2019" zawierający 11 archiwów 7-Zip, zawierających 25 plików z obrazami dysków wirtualnych w [formacie Hyper-V](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Eksfiltracja-serwer%C3%B3w-wirtualnych) (VHD i VHDX).
 
-We decided to prepare a case study based on these files, since they are **real company data**, not just some better or worse synthetic benchmark - and, at the same time, these files are publicly available, so anyone can download them and verify [all results](https://docs.google.com/spreadsheets/d/1V8HndUghdbTmZE5_dB2rGsAU511UQixW/edit?usp=sharing&ouid=107610847870080293631&rtpof=true&sd=true) presented below.
+Jako że dane te są od 3 lat publicznie i bardzo łatwo dostępne (więc każdy może je pobrać i [zweryfikować nasze wyniki](https://docs.google.com/spreadsheets/d/1V8HndUghdbTmZE5_dB2rGsAU511UQixW/edit?usp=sharing&ouid=107610847870080293631&rtpof=true&sd=true)), a zarazem są to **prawdziwe dane prawdziwej firmy** (w dodatku banku), a nie jakiś lepszy lub gorszy syntetyczny benchmark – postanowiliśmy oprzeć naszą analizę wydajności eksfiltracji danych z Hyper-V właśnie na nich.
 
 
-## Overview of the files
+## Omówienie plików źródłowych
 
-From 25 virtual drive image files unpacked from "October 2019" directory:
-- 21 files are complete and readable
-- 3 files are broken to the point, where nothing can be done with them during exfiltration, except of making compressed raw copy for [later manual recovery](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#hyper-v-and-unclean-shutdown)
-- 1 file is broken in some special way (this will be further discussed below)
+Tak naprawdę w wycieku dostępne są 2 katalogi z danymi, z kopiami zapasowymi tych samych systemów z czerwca i października 2019. My skupiliśmy się wyłącznie na tym drugim, o nazwie "October 2019", zawierającym łącznie 25 obrazów dysków wirtualnych:
 
-Let's take a closed look at the files. Each image has from 1 to 3 NTFS partitions inside - always exactly 1 "main" partition, and possibly some additional boot partitions. In the below table, we just added up files and megabytes from boot partitions into main ones.
+- 21 plików było kompletnych, spójnych i możliwych do eksfiltracji
+- 3 pliki były [uszkodzone](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Eksfiltracja-serwer%C3%B3w-wirtualnych#rozwi%C4%85zywanie-problem%C3%B3w-z-obrazami-dysk%C3%B3w) w taki sposób, że eksfiltracja systemów plików była niemożliwa, więc musiały być eksfiltrowane jako osobne pliki (do późniejszej naprawy manualnej)
+- 1 plik był uszkodzony w bardzo specyficzny sposób (patrz niżej)
+
+Przyjrzyjmy się bliżej zawartości tych plików. Każdy obraz zawiera od 1 do 3 partycji NTFS - zawsze 1 partycję główną (widzianą w systemie jako litera dysku), a w niektórych przypadkach też dodatkowe partycje zarezerwowane i rozruchowe (bez danych, lub z minimalną ilością plików odpowiedzialnych za start systemu Windows). W poniższej tabeli dla uproszczenia zsumowaliśmy pliki i megabajty z partycji głównych i pozostałych.
 
 |                                                | image size \[MB\] | total space usage \[MB\] | total space usage \[%\] | total files   |
 | ---------------------------------------------- | ----------------- | ------------------------ | ----------------------- | ------------- |
