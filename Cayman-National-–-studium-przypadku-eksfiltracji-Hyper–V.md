@@ -72,14 +72,15 @@ Z naszych innych testów wynika, że ukazane wyżej [współczynniki kompresji](
 - kontenery z danymi wytworzonymi przez użytkownika (i to prawie dowolnymi: dokumenty, zdjęcia, filmy, bazy danych itd.) najczęściej osiągają dużo gorsze współczynniki kompresji od kontenerów z samym dyskiem C:\ (a więc głównie z plikami systemowymi, np. katalogi `Windows` czy `Program Files`) - szczegółowe wyniki zależą od typu danych użytkownika (niektóre typy plików są już wewnętrznie skompresowane, inne nie), oraz ilości wolnego miejsca, które nie było wcześniej używane (a więc nadal jest wyzerowane)
 
 
-## How much space is saved using Drive Badger?
+## Jakiego rzędu oszczędności zapewnia Funkcjonariusz?
 
-One of the main advantages of Drive Badger over competing solutions, as well as scripts made ad-hoc, is the performance of the exfiltration process, understood as both [speed](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#why-ever-use-drive-badger-this-can-be-done-manually-or-by-ad-hoc-script), and reduced amount of data required to copy to target drive.
+Jedną z głównych przewag Funkcjonariusza nad rozwiązaniami konkurencyjnymi, jak również nad skryptami tworzonymi ad-hoc, jest wydajność procesu eksfiltracji danych, rozumiana zarówno jako [szybkość](https://github.com/funkcjonariusz/projekt/wiki/Pytania#po-co-mi-funkcjonariusz-skoro-mog%C4%99-zrobi%C4%87-to-r%C4%99cznie-albo-prostym-skryptem), jak i zmniejszenie ilości danych do skopiowania na dysk docelowy.
 
-Let's now break down 2.92 TB of the original data (excluding broken containers) into:
-- 1.36 TB of space required for data to be exfiltrated (46.6% of the overall containers size)
-- 0.48 TB of space saved by excluding less valuable data using over 400 unique [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules)
-- 1.08 TB of remaining free space inside original containers (which is also saved by exfiltrating only individual files, instead of whole virtual drives)
+Przyjrzyjmy się, jak 2.92 TB oryginalnych danych (pomijając uszkodzone dyski) rozkłada się na dane skopiowane i pominięte:
+
+- 1.36 TB danych skopiowanych (czyli **zaledwie 46.6% łącznego rozmiaru oryginalnych dysków**)
+- 0.48 TB powierzchni dyskowej zaoszczędzonej dzięki wykluczeniu bezwartościowych danych za pomocą ponad 400 [reguł wykluczających](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Regu%C5%82y-wykluczaj%C4%85ce)
+- 1.08 TB to wolne miejsce na oryginalnych dyskach (również zaoszczędzone dzięki kopiowaniu tylko plików, zamiast całych obrazów dysków)
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-breakdown-pl.png">
 
