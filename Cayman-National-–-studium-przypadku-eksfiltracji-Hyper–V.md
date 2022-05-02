@@ -125,18 +125,23 @@ Jest to szczególnie widoczne właśnie przy eksfiltracji kontenerów leżących
 
 ## Sprzęt testowy
 
-All tests were performed on [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) 2021.1 with kernel 5.10.13-1kali1 (amd64), on the following hardware:
+Wszystkie opisane testy były prowadzone na następującym sprzęcie:
 - [Dell Optiplex 9010 SFF](https://www.dell.com/support/home/en-us/product-support/product/optiplex-9010/docs)
-- CPU: [Core i7-3770](https://ark.intel.com/content/www/us/en/ark/products/65719/intel-core-i73770-processor-8m-cache-up-to-3-90-ghz.html) - 8 threads, 8 MB L3 cache, 3.40GHz, [Passmark score 6395](https://www.cpubenchmark.net/cpu.php?id=896) (as for April 2022), [AES-NI](https://en.wikipedia.org/wiki/AES_instruction_set) support
-- memory: 8 GB - DDR3 1600MHz
-- source SSD drive 1: [WD Elements SE 2TB USB 3.2 Gen. 1](https://www.x-kom.pl/p/671086-dysk-zewnetrzny-ssd-wd-elements-se-2tb-usb-32-gen-1-czarny.html)
-- source SSD drive 2: [GOODRAM HL100 1TB USB 3.2 Gen. 2](https://www.x-kom.pl/p/614959-dysk-zewnetrzny-ssd-goodram-hl100-1tb-usb-32-gen-2-szary.html)
-- source magnetic drive: [Seagate One Touch Portable 5TB USB 3.2 Gen. 1](https://www.x-kom.pl/p/601060-dysk-zewnetrzny-hdd-seagate-one-touch-portable-5tb-usb-32-gen-1-czarny.html)
-- target SSD drive: [SanDisk Extreme Portable SSD 2TB USB 3.2 Gen.1](https://www.x-kom.pl/p/417528-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-2tb-usb-32-gen1-granatowy.html) (SanDisk X600 inside)
+- CPU: [Core i7-3770](https://ark.intel.com/content/www/us/en/ark/products/65719/intel-core-i73770-processor-8m-cache-up-to-3-90-ghz.html) - 8 wątków, 8 MB L3 cache, 3.40GHz, [6395 punktów Passmark](https://www.cpubenchmark.net/cpu.php?id=896) (na kwiecień 2022), wsparcie dla [AES-NI](https://en.wikipedia.org/wiki/AES_instruction_set)
+- pamięć: 8 GB - DDR3 1600MHz
+- źródłowy dysk SSD 1: [WD Elements SE 2TB USB 3.2 Gen. 1](https://www.x-kom.pl/p/671086-dysk-zewnetrzny-ssd-wd-elements-se-2tb-usb-32-gen-1-czarny.html)
+- źródłowy dysk SSD 2: [GOODRAM HL100 1TB USB 3.2 Gen. 2](https://www.x-kom.pl/p/614959-dysk-zewnetrzny-ssd-goodram-hl100-1tb-usb-32-gen-2-szary.html)
+- źródłowy dysk magnetyczny: [Seagate One Touch Portable 5TB USB 3.2 Gen. 1](https://www.x-kom.pl/p/601060-dysk-zewnetrzny-hdd-seagate-one-touch-portable-5tb-usb-32-gen-1-czarny.html)
+- docelowy dysk SSD: [SanDisk Extreme Portable SSD 2TB USB 3.2 Gen.1](https://www.x-kom.pl/p/417528-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-2tb-usb-32-gen1-granatowy.html) (generacja oparta na SanDisk X600)
 
-Drive and encryption configuration:
-- all drives were connected to front USB 3.0 ports
-- source drives were formatted as single ext4 partition, without any encryption (hardware or software)
+z systemem operacyjnym [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) 2021.1 z jądrem 5.10.13-1kali1 (amd64) - tj. identycznym jak ten, na którym normalnie działa Funkcjonariusz.
+
+Konfiguracja dysków i szyfrowania;
+- wszystkie dyski były podłączane do portów USB 3.0 na froncie obudowy
+- wszystkie dyski źródłowe miały po jednej partycji, sformatowanej jako ext4, bez jakiegokolwiek szyfrowania danych (programowego lub sprzętowego)
+
+
+
 - target drive - [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) ext4 persistent partition (standard Drive Badger configuration + [Hyper-V exfiltration support](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#installing), prepared using [deployment-scripts](https://github.com/drivebadger/drivebadger/wiki/Installing#creating-multiple-devices))
 
 
