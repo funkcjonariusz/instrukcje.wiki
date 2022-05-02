@@ -145,15 +145,15 @@ Konfiguracja dysków i szyfrowania;
 
 ## Dostępność surowych danych
 
-[This spreadsheet](https://docs.google.com/spreadsheets/d/1V8HndUghdbTmZE5_dB2rGsAU511UQixW/edit?usp=sharing&ouid=107610847870080293631&rtpof=true&sd=true) contains all raw data regarding both source files, and exfiltration process performance.
+[Ten arkusz](https://docs.google.com/spreadsheets/d/1V8HndUghdbTmZE5_dB2rGsAU511UQixW/edit?usp=sharing&ouid=107610847870080293631&rtpof=true&sd=true) zawiera komplet surowych danych nt. plików źródłowych, jak i wydajności procesu eksfiltracji.
 
-If you want to discuss these data, or want us to clarify anything that is missing or unclear, please contact us via email in the site footer.
+Jeśli chcesz porozmawiać nt. tych danych lub metodyki testów, albo doprecyzować elementy, które nie zostały dostatecznie jasno opisane, zapraszamy do kontaktu na adres email podany w stopce strony.
 
 
-## Legal disclaimer
+## Oświadczenia prawne
 
-1. While the original files leaked in 2019 are very easy to find, we obviously cannot provide direct links to them for legal reasons.
+1. Pomimo tego, że pliki będące przedmiotem tego opracowania zostały opublikowane w Internecie w 2019 roku i są bardzo proste do znalezienia, ze względów prawnych nie możemy podać do nich bezpośrednich linków.
 
-2. We did not process data from these leaked files for any other reason, than testing and benchmarking of Drive Badger exfiltration process itself, and preparing this case study. Particularly we were not interested in any details regarding Cayman National (or their clients') business operations.
+2. Nie przetwarzaliśmy i nie zamierzamy przetwarzać danych ze wspomnianych plików w żadnym innym celu, niż testy techniczne i wydajnościowe procesu eksfiltracji danych przez Funkcjonariusza, oraz przygotowanie tego opracowania. W szczególności nie interesują nas żadne szczegóły biznesowe dotyczące działalności Cayman National, lub jego klientów.
 
-3. We were not involved in, or affiliated with the original leak in any way. We just downloaded the files, just like anyone else can do.
+3. Nie jesteśmy w żaden sposób zaangażowani ani powiązani z oryginalnym wyciekiem. Po prostu pobraliśmy udostępnione przez kogoś pliki, tak jak może to zrobić każda inna osoba.
