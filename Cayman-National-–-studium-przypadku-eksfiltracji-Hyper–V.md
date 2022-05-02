@@ -114,18 +114,16 @@ Jak to wpływa na wydajność eksfiltracji danych?
 
 Z drugiej strony, małe pliki mogą być odczytane za jednym podejściem (technicznie rzecz biorąc, za 3 wywołaniami systemowymi: `stat`, `open` i `read`), gdy większe pliki wymagają wielu dostępów do dysku. W niektórych sytuacjach, głównie przy eksfiltracji dysków magnetycznych, albo napędów podłączonych przez niewydolnie działające iSCSI, eksfiltracja dużych plików z wnętrza kontenerów VHDX może działać niewydolnie. Nasze eksperymenty pokazały, że większość chwilowych wahań wydajności (zarówno w górę jak i w dół), jak i innych anomalii wpływających na wydajność, jest powodowana przez samo oprogramowanie `qemu`, które jest bardzo wrażliwe na problemy z kontenerami VMDK/VHD/VHDX, jak również znajdującymi się w nich systemami plików - szczególnie jeśli urządzenie fizyczne pod spodem jest powolne albo wysycone wydajnościowo.
 
-
-
-In general, exfiltration performance distribution follows the distribution of file sizes within each container:
+Generalnie rozkład wydajności procesu eksfiltracji wygląda podobnie do rozkładu wielkości plików na każdym z dysków - świetnie uwidacznia to poniższy wykres, pokazujący różnicę w wydajności eksfiltracji danych z dysków SSD i magnetycznych:
 
 <img src="https://payload.pl/wp-content/uploads/2022/04/cayman-performance-pl.png">
 
-VMDK/VHD/VHDX containers are mounted using [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) library, and underlying [QEMU](https://www.qemu.org/) hypervisor. It is unfortunately not only unstable and very sensitive to many sorts of problems, but also slow. Or, more precisely, it adds huge overhead to each file/directory operation.
+Kontenery VMDK/VHD/VHDX są montowane przy użyciu biblioteki [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) i hiperwizora [QEMU](https://www.qemu.org/), który "pod spodem" uruchamia okrojoną instancję Linuxa. Całość jest niestety dość niestabilna i bardzo wrażliwa na wszelkiego rodzaju problemy z kontenerami i systemami plików. A do tego powolna - czy też, bardziej precyzyjnie, każda operacja dyskowa ma gigantyczny narzut wydajnościowy ze strony QEMU.
 
-This is especially visible for magnetic drives (yellow bars on the above diagram), where exfiltration performance is by average 11.7x lower than for SSD drives - and can be dramatically low for main Windows partitions (eg. `CN-SQL_C.vhdx` or `CD-Intranet_C.vhdx` above).
+Jest to szczególnie widoczne właśnie przy eksfiltracji kontenerów leżących na dyskach magnetycznych (żółte fragmenty na powyższym wykresie), gdzie proces eksfiltracji jest średnio 11.7x mniej wydajny, niż w przypadku dysków SSD - a patrząc na same obrazy dysków C:\ od poszczególnych serwerów, wydajność ta potrafi spaść jeszcze bardziej (np. `CN-SQL_C.vhdx` czy `CD-Intranet_C.vhdx`)
 
 
-## About test hardware
+## Sprzęt testowy
 
 All tests were performed on [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) 2021.1 with kernel 5.10.13-1kali1 (amd64), on the following hardware:
 - [Dell Optiplex 9010 SFF](https://www.dell.com/support/home/en-us/product-support/product/optiplex-9010/docs)
