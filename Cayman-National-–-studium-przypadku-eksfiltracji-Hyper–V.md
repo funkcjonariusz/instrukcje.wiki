@@ -134,18 +134,16 @@ Wszystkie opisane testy były prowadzone na następującym sprzęcie:
 - źródłowy dysk magnetyczny: [Seagate One Touch Portable 5TB USB 3.2 Gen. 1](https://www.x-kom.pl/p/601060-dysk-zewnetrzny-hdd-seagate-one-touch-portable-5tb-usb-32-gen-1-czarny.html)
 - docelowy dysk SSD: [SanDisk Extreme Portable SSD 2TB USB 3.2 Gen.1](https://www.x-kom.pl/p/417528-dysk-zewnetrzny-ssd-sandisk-extreme-portable-ssd-2tb-usb-32-gen1-granatowy.html) (generacja oparta na SanDisk X600)
 
-z systemem operacyjnym [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) 2021.1 z jądrem 5.10.13-1kali1 (amd64) - tj. identycznym jak ten, na którym normalnie działa Funkcjonariusz.
+z systemem operacyjnym [Kali Linux](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Kali-Linux) 2021.1 z jądrem 5.10.13-1kali1 (amd64) - tj. identycznym jak ten, na którym normalnie działa Funkcjonariusz.
 
 Konfiguracja dysków i szyfrowania;
 - wszystkie dyski były podłączane do portów USB 3.0 na froncie obudowy
 - wszystkie dyski źródłowe miały po jednej partycji, sformatowanej jako ext4, bez jakiegokolwiek szyfrowania danych (programowego lub sprzętowego)
+- dysk docelowy - partycja z danymi sformatowana jako ext4 z [szyfrowaniem LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Wydajnosc-LUKS), skonfigurowana jako partycja persistent dla Kali Linuxa
+- standardowa konfiguracja Funkcjonariusza + [dodatki do eksfiltracji Hyper-V](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Eksfiltracja-serwer%C3%B3w-wirtualnych#instalacja), całość skonfigurowana przy użyciu narzędzi z repozyorium [deployment-scripts](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Instalacja#konfiguracja-wi%C4%99kszej-ilo%C5%9Bci-urz%C4%85dze%C5%84))
 
 
-
-- target drive - [LUKS-encrypted](https://github.com/drivebadger/drivebadger/wiki/LUKS-performance) ext4 persistent partition (standard Drive Badger configuration + [Hyper-V exfiltration support](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers#installing), prepared using [deployment-scripts](https://github.com/drivebadger/drivebadger/wiki/Installing#creating-multiple-devices))
-
-
-## Availability of raw data
+## Dostępność surowych danych
 
 [This spreadsheet](https://docs.google.com/spreadsheets/d/1V8HndUghdbTmZE5_dB2rGsAU511UQixW/edit?usp=sharing&ouid=107610847870080293631&rtpof=true&sd=true) contains all raw data regarding both source files, and exfiltration process performance.
 
