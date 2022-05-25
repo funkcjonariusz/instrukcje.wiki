@@ -75,7 +75,7 @@ W fazie tej, niezależnie od sposobu zbierania informacji, najbardziej przydatne
    - faktury zakupowe
    - zestawienie środków trwałych (to może być prowadzone w postaci bazy danych w programach typu Symfonia, Comarch Optima, Insert GT/Nexo itp.)
    - dokumenty amortyzacyjne (jeśli nie da się dostać do bazy Środków Trwałych)
-   - rejestr umów outsourcingu IT (w dobie RODO firma zatrudniająca 250 lub więcej pracowników musi prowadzić taki rejestr)
+   - rejestr umów outsourcingu IT (w dobie [RODO](https://payload.pl/jak-ominac-gdpr/) firma zatrudniająca 250 lub więcej pracowników musi prowadzić taki rejestr)
    - dokumenty gwarancyjne (tj. związane z realizacją usług gwarancyjnych)
 - jeśli okaże się to możliwe – również i tych konkretnych danych, które w danym przypadku są właściwym celem ataku – wówczas na fazie zdalnej możemy zakończyć
 
