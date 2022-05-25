@@ -4,7 +4,7 @@ Ale czy:
 - tak jest najszybciej?
 - tak jest najbezpieczniej? albo w ogóle "bezpiecznie"?
 
-Jeśli chodzi o "najszybciej", sprawa jest prosta: kopiowanie plików z poziomu Windows (lub innego systemu), bez użycia specjalistycznych narzędzi – a więc tzw. kopiowanie naiwne – będzie zawsze wolniejsze od kopiowania przy pomocy narzędzi, które pominą niepotrzebne pliki (np. filmy ściągnięte z Internetu, sterowniki, bazy danych programów antywirusowych i dziesiątki lub setki innych rzeczy).
+Jeśli chodzi o "najszybciej", sprawa jest prosta: kopiowanie plików z poziomu Windows (lub innego systemu), bez użycia specjalistycznych narzędzi – a więc tzw. **kopiowanie naiwne** – będzie zawsze wolniejsze od kopiowania przy pomocy narzędzi, które pominą niepotrzebne pliki (np. filmy ściągnięte z Internetu, sterowniki, bazy danych programów antywirusowych i dziesiątki lub setki innych rzeczy).
 
 Oczywiście takie narzędzia istnieją również dla Windows, ale tu właśnie dochodzimy do "najbezpieczniej" (mowa oczywiście o [bezpieczeństwie operatora ataku](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna)).
 
