@@ -30,7 +30,7 @@ Da się. Można to zrobić na kilka sposobów:
 
 ...ale w zupełności wystarczający do pełnego ominięcia prostych systemów DLP i Internet security, to użycie archiwizatora typu 7-Zip lub WinRAR: po prostu **zamiast kopiować katalog z plikami, pakujemy go do archiwum z użyciem hasła**. Systemy DLP sprawdzają najczęściej dane **tylko przy operacjach zapisu do pliku** – gdyby próbowały to robić przy każdym odczycie, byłoby to zbyt obciążające dla komputera. A więc ponieważ tutaj zawartość archiwum jest szyfrowana AES-256, system DLP nie ma szans wykryć żadnych wycieków.
 
-Wady? Niestety systemów EDR i SIEM nie da się już tak prosto ogłupić. Jak również narzędzi, które dodatkowo robią periodyczne zrzuty ekranu, czy całkowicie blokują dostęp do urządzeń USB Mass Storage. Albo [wprost szukają tego typu technik](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/process_creation_susp_7z.yml).
+Wady? Niestety systemów EDR i SIEM nie da się już tak prosto ogłupić. Jak również narzędzi, które dodatkowo robią periodyczne zrzuty ekranu, czy całkowicie blokują dostęp do urządzeń USB Mass Storage. Albo [wprost szukają tego typu technik](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_susp_7z.yml).
 
 #### Najlepszy, ale i zdecydowanie najdroższy...
 
