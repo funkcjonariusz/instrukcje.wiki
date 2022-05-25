@@ -90,11 +90,11 @@ Przyjrzyjmy się ponownie powyższemu zdjęciu kamienicy, na początek skupiają
 
 ##### Szukamy w Internecie różnych nieoczywistych informacji i zdjęć
 
-Przy odrobinie szczęścia w Internecie da się czasem znaleźć zdjęcia pokazujące wnętrza budynku - w tym akurat przypadku, na stronie poznańskiej WKU można znaleźć zdjęcia z [pożegnania ich wieloletniej pracownicy](https://wkupoznan.wp.mil.pl/pl/articlesaktualnosci/4-pozegnanie-z-wku-w-poznaniu/), m.in. te dwa:
+Przy odrobinie szczęścia w Internecie da się czasem znaleźć zdjęcia pokazujące wnętrza budynku - w tym akurat przypadku, na stronie poznańskiej WKU, jeszcze do końca kwietnia 2022 można było znaleźć zdjęcia z pożegnania ich wieloletniej pracownicy](https://wkupoznan.wp.mil.pl/pl/articlesaktualnosci/4-pozegnanie-z-wku-w-poznaniu/), m.in. te dwa:
 
-<img src="https://wkupoznan.wp.mil.pl/u/img_6016.jpg" width="60%">
+<img src="https://payload.pl/wp-content/uploads/2022/05/wku-pozegnanie-pracownicy-img_6016.jpg" width="60%">
 
-<img src="https://wkupoznan.wp.mil.pl/u/img_6032.jpg" width="60%">
+<img src="https://payload.pl/wp-content/uploads/2022/05/wku-pozegnanie-pracownicy-img_6032.jpg" width="60%">
 
 ##### Posiłkujemy się wiedzą prawną - w Polsce mnóstwo rzeczy jest szczegółowo uregulowanych, wykorzystajmy to
 
