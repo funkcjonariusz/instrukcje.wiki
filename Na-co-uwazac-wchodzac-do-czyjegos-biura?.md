@@ -6,7 +6,7 @@ Na charakter biura wpływa kilka czynników, z czego najważniejsze z punktu wid
 - specyfika branży i działu – np. w biurach IT dużo częściej niż w innych znajdziemy słuchawki, a w biurach, do których fizycznie zaprasza się klientów, często można znaleźć próbki produktów firmy
 - stopień pracy zdalnej w tym konkretnym dziale (o tym również niżej)
 - płeć pracowników (chodzi o "kobiecą rękę" i maskowanie różnych przedmiotów, np. kamer)
-- instalacja elektryczna w budynku (wpływa na możliwość instalowania w różnych zakamarkach przedmiotów wymagających zasilania – rozwiniemy ten temat w poradniku o [kamerach](Kamery,-czujki-ruchu-i-centralny-monitoring))
+- instalacja elektryczna w budynku (wpływa na możliwość instalowania w różnych zakamarkach przedmiotów wymagających zasilania – rozwijamy ten temat w poradniku o [kamerach](Kamery,-czujki-ruchu-i-centralny-monitoring))
 
 Lista ta oczywiście nie wyczerpuje tematu – natomiast wymienione wyżej czynniki są odpowiedzialne za poniższe komplikacje, których jeszcze kilka-kilkanaście lat temu nie trzeba było brać pod uwagę (jeśli już występowały, to zupełnie marginalnie), dzisiaj natomiast jest to konieczne.
 
