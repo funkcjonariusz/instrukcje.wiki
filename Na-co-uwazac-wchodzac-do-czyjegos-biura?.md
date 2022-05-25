@@ -2,7 +2,7 @@ Każde biuro jest inne, a zarazem wszystkie są w pewien sposób podobne. I niem
 
 Na charakter biura wpływa kilka czynników, z czego najważniejsze z punktu widzenia planowania ataku to:
 
-- stopień odgórnego nacisku na dyscyplinę pracy – w dzisiejszych czasach, prawie 4 lata od wejścia w życie RODO, w większości biur stosuje się szereg zabezpieczeń, zaczynając od zasad czystego biura i ekranu, poprzez szyfrowanie dysków twardych, aż po wyrafinowane zabezpieczenia sieci (o wszystkim tym przeczytasz niżej)
+- stopień odgórnego nacisku na dyscyplinę pracy – w dzisiejszych czasach, prawie 4 lata od wejścia w życie [RODO](https://payload.pl/jak-ominac-gdpr/), w większości biur stosuje się szereg zabezpieczeń, zaczynając od zasad czystego biura i ekranu, poprzez szyfrowanie dysków twardych, aż po wyrafinowane zabezpieczenia sieci (o wszystkim tym przeczytasz niżej)
 - specyfika branży i działu – np. w biurach IT dużo częściej niż w innych znajdziemy słuchawki, a w biurach, do których fizycznie zaprasza się klientów, często można znaleźć próbki produktów firmy
 - stopień pracy zdalnej w tym konkretnym dziale (o tym również niżej)
 - płeć pracowników (chodzi o "kobiecą rękę" i maskowanie różnych przedmiotów, np. kamer)
