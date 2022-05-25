@@ -113,7 +113,7 @@ Funkcjonariusz jest narzędziem zaprojektowanym specjalnie do działania w takim
 - Funkcjonariusz [uruchamia się](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) i rozpoznaje podłączone do komputera nośniki
 - Funkcjonariusz rozpoczyna kopiowanie (`rsync`) plików po kolei z poszczególnych dysków na ukryty katalog na partycji persistent
 - każdy dysk jest też skanowany przez komplet [rozszerzeń](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Hooki), pod kątem:
-   - rozszyfrowywania w locie dysków zaszyfrowanych [Bitlockerem](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(Bitlocker)), [FileVaultem](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(FileVault)) czy [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS))-em
+   - rozszyfrowywania w locie dysków zaszyfrowanych [Bitlockerem](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(Bitlocker)), [VeraCryptem](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(VeraCrypt)), [FileVaultem](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(FileVault)) czy [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS))-em
    - plików potencjalnie zawierających hasła do różnych usług i udziałów sieciowych, do których można się podłączyć i eksfiltrować ich zawartość równolegle do lokalnych dysków
 - na koniec odłączamy nasz nośnik i ponownie włączamy Windows (czy generalnie doprowadzamy komputer do stanu takiego jak przed atakiem)
 
