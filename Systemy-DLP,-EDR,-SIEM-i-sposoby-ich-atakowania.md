@@ -8,6 +8,12 @@ Jeśli chodzi o "najszybciej", sprawa jest prosta: kopiowanie plików z poziomu 
 
 Oczywiście takie narzędzia istnieją również dla Windows, ale tu właśnie dochodzimy do "najbezpieczniej" (mowa oczywiście o [bezpieczeństwie operatora ataku](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna)).
 
+
+## Kwestie prawne
+
+Dla pewności: czy masz tytuł prawny do prowadzenia tego typu działań? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** przejdziesz dalej.
+
+
 ## Ewolucja programów antywirusowych...
 
 Niemal każdy użytkownik komputera słyszał o programach antywirusowych – czyli chroniących komputer (głównie system Windows) przed złośliwym oprogramowaniem. W ostatnich 10-15 latach programy antywirusowe uległy znacznej ewolucji – do tego stopnia, że funkcjonalność wyszukiwania w systemie złośliwych programów za pomocą ich sygnatur stanowi jedynie podstawę, dużo ważniejsze są dziś dodatki:
