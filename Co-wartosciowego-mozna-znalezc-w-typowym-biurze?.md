@@ -3,6 +3,11 @@ Niewykorzystane okazje lubią się mścić – to stare powiedzenie z piłki no�
 W tym poradniku zastanówmy się, co realnie możesz znaleźć. Jak to najlepiej wykorzystać, zastanowimy się w kolejnych.
 
 
+## Kwestie prawne
+
+Dla pewności: czy masz tytuł prawny do przeszukiwania czyjegoś lokalu? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** przejdziesz dalej.
+
+
 ## Dane dostępowe
 
 Typowe biuro to prawdziwa kopalnia różnego rodzaju [danych dostępowych](https://cyfrowa.rp.pl/opinie/63125-tomasz-rot-co-sie-dzieje-z-danymi-po-wycieku), zarówno na komputerach, jak i poza nimi:
