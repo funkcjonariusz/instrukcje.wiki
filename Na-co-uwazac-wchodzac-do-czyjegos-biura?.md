@@ -10,6 +10,12 @@ Na charakter biura wpływa kilka czynników, z czego najważniejsze z punktu wid
 
 Lista ta oczywiście nie wyczerpuje tematu – natomiast wymienione wyżej czynniki są odpowiedzialne za poniższe komplikacje, których jeszcze kilka-kilkanaście lat temu nie trzeba było brać pod uwagę (jeśli już występowały, to zupełnie marginalnie), dzisiaj natomiast jest to konieczne.
 
+
+## Kwestie prawne
+
+Dla pewności: czy masz tytuł prawny do przeszukiwania czyjegoś lokalu? Zerknij na [tą stronę](https://github.com/funkcjonariusz/projekt/wiki/Kwestie-prawne), **zanim** przejdziesz dalej.
+
+
 ## Polityka czystego biurka i ekranu – cóż to takiego?
 
 Polityka czystego biurka i ekranu potrafi w ekstremalnych sytuacjach rozrosnąć się do kilkunastu stron szczegółowych zasad, jak postępować z jakimi dokumentami. Generalnie jednak zasada czystego biurka sprowadza się do tego, że **na biurku nie powinny zalegać żadne niepotrzebne do bieżącej pracy dokumenty** – bo te mogą zawierać [wrażliwe dane](Co-wartosciowego-mozna-znalezc-w-typowym-biurze%3F), które przez przypadek mógłby dostrzec klient, sprzątaczka, czy inna osoba odwiedzająca biuro.
